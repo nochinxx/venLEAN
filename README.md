@@ -1,0 +1,175 @@
+# venlean — la Constitución de Venezuela como programa en Lean 4
+
+Este repositorio codifica la **Constitución de la República Bolivariana de
+Venezuela** y la cadena de cambios que ha sufrido, de forma que un computador
+pueda replicarla edición por edición y verificar que las codificaciones no se
+contradigan entre sí.
+
+Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
+(Chile, 1980–2026).
+
+> **Estado actual:** en construcción. Las fuentes de la Vía A ya están
+> establecidas y citadas (ver [`FUENTES.md`](FUENTES.md)). Todavía **no** se ha
+> formalizado ningún artículo.
+
+---
+
+## ⚠ Lo único que hay que entender antes de leer cualquier cifra
+
+**Lean no entiende de derecho. No demuestra nada sobre el significado de la ley.**
+
+Un artículo se codifica **a mano** como un enunciado formal — por ejemplo,
+`periodoPresidencial = 6`. Esa codificación es un **juicio humano**. Lo que Lean
+hace después es comprobar que las codificaciones sean mutuamente consistentes.
+Lean **nunca** comprueba que la codificación sea fiel al artículo.
+
+Por eso cada hallazgo lleva una etiqueta, y **las etiquetas no son
+intercambiables**:
+
+| Etiqueta | Qué significa |
+|---|---|
+| **Lean** | El núcleo (*kernel*) lo verificó. Normalmente: ambas citas están efectivamente en el texto vigente, dada la cadena de ediciones replicada. |
+| **Lectura** | Un humano lo interpretó así. Las citas están verificadas por máquina; la interpretación jurídica **no**. |
+
+chiLEAN marca apenas **2 de 15** contradicciones como **Lean**. Esa contención es
+la razón por la que se le toma en serio. **Exagerar aquí destruye el proyecto
+completo**: en el momento en que una supuesta "demostración" resulte ser una
+opinión, todas las demás cifras quedan bajo sospecha.
+
+### Segunda frontera: el texto no es la práctica
+
+Esto mide **lo que el documento dice**. No dice nada sobre si algún artículo se
+cumple, se respeta o se aplica. Para Venezuela esa distinción es la diferencia
+entre un aporte y un panfleto. No se difumina — ni siquiera en un titular.
+
+---
+
+## Dos vías. Son dos proyectos distintos.
+
+### Vía A — CRBV 1999 y lo que vino después *(la vía principal)*
+
+La Constitución **vigente**: 350 artículos más las disposiciones transitorias, y
+después cada cambio posterior replicado con su fundamento legal:
+
+- **Enmienda Nº 1 (2009)** — Arts. 160, 162, 174, 192 y 230 (reelección indefinida)
+- **Reforma de 2007** — *rechazada en referendo*; debe aparecer en la historia
+  como una **no-edición**, porque "lo que se propuso y se rechazó" forma parte de
+  la procedencia
+- **Constituyente de 2017** — emitió decretos constituyentes; no se promulgó
+  ninguna constitución nueva
+
+**Por qué Venezuela es un mejor caso de estudio que Chile:** el hallazgo chileno
+es desorden acumulado. El venezolano es **procedencia**. "¿Cuál es el texto
+vigente hoy, y por cuál cadena de ediciones?" es una pregunta genuinamente
+disputada aquí, y una réplica byte por byte donde cada edición cita su fundamento
+vale precisamente porque la cadena está en disputa.
+
+### Vía B — el corpus histórico *(un proyecto de datos, no de demostración)*
+
+Venezuela ha tenido más constituciones que casi cualquier otro país. Ese es el
+dato más interesante del caso — y **Lean aporta casi nada**, porque ninguno de
+esos textos está vigente, así que no hay nada que verificar.
+
+Lo que ese corpus pide es **linaje**: qué cláusulas sobreviven textualmente de una
+constitución a otra, qué heredó y qué inventó cada texto, cuánto duró cada uno.
+Eso es trabajo de *diff* y de datos, no de demostración.
+
+Las dos vías se mantienen separadas. Mezclarlas debilita ambas: la Vía A pierde su
+rigor, y la Vía B queda sepultada bajo una maquinaria que no necesita.
+
+---
+
+## El hallazgo que justifica el proyecto
+
+**El texto vigente no es un documento continuo, y la propia Gaceta lo ordena así.**
+
+El Artículo 2 de la Enmienda Nº 1 prescribe su propio formato de publicación:
+
+> *Imprímase íntegramente la Constitución de la República Bolivariana de
+> Venezuela, y publíquese a continuación de esta Constitución la Enmienda
+> sancionada y anótese al pie de los artículos 160, 162, 174, 192 y 230 del texto
+> constitucional la referencia de número y fecha de esta Enmienda.*
+
+Es decir: se imprime el cuerpo de 1999 **sin modificar**, se anexa la enmienda
+después, y se agrega una nota al pie en los cinco artículos afectados. La reforma
+**no se incorpora al texto**.
+
+Resultado: en el facsímil de la Gaceta Nº 5.908 conviven **dos Artículos 230**, y
+solo la nota al pie indica cuál rige:
+
+| | Cuerpo (texto de 1999) | Anexo (enmienda de 2009) |
+|---|---|---|
+| **Art. 230** | "El período presidencial es de seis años. El Presidente o Presidenta de la República puede ser reelegido o reelegida, **de inmediato y por una sola vez, para un nuevo período**." | "El período presidencial es de seis años. El Presidente o Presidenta de la República **puede ser reelegido o reelegida**." |
+
+La reelección presidencial indefinida es la supresión de esas cinco palabras:
+*de inmediato y por una sola vez, para un nuevo período*.
+
+Quien lee el documento oficial tiene que resolver ese reemplazo por su cuenta.
+Eso es mecánico, comprobable, y es exactamente para lo que sirve un motor de
+réplica.
+
+**Etiqueta: Lectura.** Que ambas cadenas de texto estén en el facsímil es
+comprobable por máquina y pasará a ser **Lean** cuando se codifique. Que el anexo
+*derogue* el cuerpo es una interpretación del Artículo 2 — una interpretación
+segura, porque el Artículo 2 es explícito, pero interpretación.
+
+---
+
+## Estructura prevista
+
+```
+Const/        el texto como datos, por capítulo
+Reformas/     cada cambio como un paso replicable, con su cita de Gaceta
+Casos/        hallazgos, cada uno etiquetado Lean o Lectura
+fuentes/      facsímiles de Gaceta Oficial y texto extraído
+```
+
+---
+
+## Cómo revisar este repositorio
+
+Este proyecto **depende de la revisión externa**. No hay forma de que una sola
+persona garantice que 350 artículos están codificados fielmente.
+
+Lo más útil que puede hacer alguien que lo revise:
+
+1. **Cuestionar una codificación.** Tomar un artículo de `Const/`, leer el texto
+   oficial en `fuentes/`, y decir si la traducción formal es infiel. Esto es lo
+   más valioso, porque es justo lo que Lean no puede comprobar.
+2. **Cuestionar una etiqueta.** Si algo está marcado **Lean** y en realidad
+   depende de una interpretación, es un error grave. Repórtelo.
+3. **Cuestionar una fuente.** Si una cita de *Gaceta Oficial* no corresponde, o
+   existe un facsímil mejor, abra un *issue*.
+4. **Aportar facsímiles faltantes.** Ver los pendientes al final de
+   [`FUENTES.md`](FUENTES.md) — falta sobre todo la **G.O. 36.680** del
+   30-12-1999.
+
+Las discrepancias se reportan como *issues*. No hace falta saber Lean para
+revisar lo más importante: la fidelidad entre el texto oficial y su codificación.
+
+---
+
+## Reproducibilidad
+
+Lean fija la versión exacta del compilador en el archivo `lean-toolchain`. Para
+reproducir las verificaciones hace falta `elan`, el gestor de versiones de Lean:
+
+```sh
+curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+source $HOME/.elan/env
+lake build
+```
+
+`elan` lee `lean-toolchain` y cambia automáticamente a la versión fijada. Esto no
+es un detalle administrativo: una afirmación de "el núcleo lo verificó" solo es
+reproducible si otra persona puede ejecutar el mismo núcleo.
+
+---
+
+## Licencia
+
+Código y codificaciones: MIT (ver [`LICENSE`](LICENSE)).
+
+Los textos constitucionales reproducidos en `fuentes/` son documentos oficiales
+de la República Bolivariana de Venezuela publicados en *Gaceta Oficial*, y se
+incluyen con su cita de origen con fines de verificación.

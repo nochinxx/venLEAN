@@ -1,0 +1,17 @@
+# Lean / Lake
+/.lake/
+**/.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.hash
+
+# macOS
+.DS_Store
+
+# Configuración local del entorno (no se comparte)
+.claude/settings.local.json
+
+# Figuras extraídas automáticamente de los PDF: se regeneran, no se versionan
+fuentes/**/*-figures/
