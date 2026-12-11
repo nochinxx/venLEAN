@@ -264,6 +264,26 @@ la verificación es público y no depende de la máquina de nadie.
 
 ---
 
+## Cómo sabemos que aquí no hay trampas
+
+```sh
+python3 herramientas/comprobar_fuente_lean.py
+```
+
+Corre en CI **antes** de compilar, sin necesitar Lean, y falla si aparece
+`sorry`, `admit`, `native_decide`, `axiom`, `unsafe`, `partial` u `opaque`.
+
+Eso convierte en **propiedad mecánica** lo que antes era una promesa escrita:
+que ninguna demostración está admitida sin probar y que la comprobación nunca se
+delega al compilador. Idea tomada de
+[`degrootruben/lean-dutch-law`](https://github.com/degrootruben/lean-dutch-law).
+
+Y toda cifra publicada que haya cambiado está en
+[`CORRECCIONES.md`](CORRECCIONES.md), con su valor anterior y el motivo —
+incluidas las veces que este proyecto se equivocó solo.
+
+---
+
 ## Hallazgos hasta ahora
 
 | Caso | Hallazgo | Etiqueta |
