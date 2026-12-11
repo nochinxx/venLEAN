@@ -371,3 +371,90 @@ Sin esto, los ataques de arriba no son creíbles.
 6. Borrar `hay_350_articulos` y `corroborados_son_260`, o reetiquetarlos: un enunciado generado a partir del dato que verifica no es una verificación.
 7. Renombrar `replay_articulo_230` o hacerlo real. Mientras `aplicarSupresion` ignore su segundo argumento, "se deriva, no se afirma" no se puede escribir en el README.
 8. Añadir la 18.ª referencia: Art. 205 → "artículo anterior". Es relativa, es invisible para la herramienta, y es la única que una renumeración rompería.
+
+---
+
+## Addendum: origen de los ocho truncamientos
+
+*Añadido tras la revisión, a petición del proyecto: la pregunta es si el texto se perdió en la extracción (`pdf-to-md.py`) o si falta en el PDF mismo, porque de eso depende el arreglo.*
+
+**Respuesta: falta en el PDF. La edición de la CEBM está defectuosa.** No es un problema de extracción, y volver a extraer no recupera nada.
+
+### Veredicto por artículo
+
+| Art. | Página en `cebm-reproduccion.pdf` | Mecanismo | Veredicto |
+|---|---|---|---|
+| 33 | corte 9 → 10 | salto de página | **ausente del PDF** — verificado visualmente |
+| 49 | corte 13 → 14 | salto de página | **ausente del PDF** — verificado visualmente |
+| 89 | corte 23 → 24 | salto de página | ausente del PDF — misma firma |
+| 156 | corte 38 → 39 | salto de página | ausente del PDF — misma firma |
+| 178 | corte 46 → 47 | salto de página | **ausente del PDF** — verificado visualmente |
+| 187 | corte 50 → 51 | salto de página | ausente del PDF — misma firma |
+| 270 | **p. 71, a media página** | fin de párrafo | **ausente del PDF** — verificado visualmente |
+| 293 | corte 77 → 78 | salto de página | ausente del PDF — misma firma |
+
+Verifiqué visualmente cuatro (49, 33, 178, 270), renderizando las páginas a 170 dpi y mirándolas. Los otros cuatro tienen la firma idéntica en la capa de texto y sus páginas no contienen ningún objeto donde pudieran esconderse glifos (abajo).
+
+### La evidencia visual
+
+**Art. 49 — el caso más barato de comprobar, como se pidió.** La página 13 termina impresa así:
+
+> *3. Toda persona tiene derecho a ser oída en cualquier clase de proceso, con las debidas garantías y dentro del plazo razonable determinado legalmente por un tribunal competente, **independiente***
+
+Y la página 14 **empieza impresa** así:
+
+> ***4.** Toda persona tiene derecho a ser juzgada por sus jueces naturales…*
+
+Entre una cosa y otra deberían ir 142 caracteres que no están impresos en ninguna de las dos páginas: *"e imparcial establecido con anterioridad. Quien no hable castellano, o no pueda comunicarse de manera verbal, tiene derecho a intérprete…"*. El numeral 3 del debido proceso queda cortado en el adjetivo, y **el derecho a intérprete no aparece en esta edición de la Constitución**.
+
+**Art. 33.** La página 9 termina en *"deberán tener domicilio en Venezuela con residencia"* y la página 10 empieza, impresa, en *"El tiempo de residencia se reducirá a cinco años…"*. Faltan los 109 caracteres que cierran la frase: *"ininterrumpida de, por lo menos, diez años inmediatamente anteriores a la fecha de la respectiva solicitud."* La oración no cierra en el papel.
+
+**Art. 178.** La página 46 termina en el numeral 3 (*"…en cuanto concierne a los inter"*) y la página 47 empieza, impresa, en el numeral **6**. Los numerales 4 y 5 de las competencias del Municipio —323 caracteres, incluida la educación preescolar y los servicios de integración familiar de la persona con discapacidad— no están impresos.
+
+**Art. 270 — y este es el que descarta la hipótesis del salto de página como única causa.** A media página 71, impreso, se lee:
+
+> *…para la elección de los jueces o juezas de la jurisdicción disciplinaria. **El Comité de Postulaciones***
+>
+> ***Artículo 271.** En ningún caso podrá ser negada la extradición…*
+
+El artículo termina en mitad de un sintagma nominal y arranca el siguiente. Faltan 137 caracteres —*"Judiciales estará integrado por representantes de los diferentes sectores de la sociedad, de conformidad con lo que establezca la ley."*— en medio de la página, sin ningún corte que lo explique.
+
+### Por qué no es un fallo de extracción
+
+Tres comprobaciones independientes, todas en la misma dirección:
+
+1. **La capa de texto del propio PDF tampoco los tiene.** Consultada con `page.get_text()` de PyMuPDF directamente, sin pasar por `pdf-to-md.py` ni por `pymupdf4llm`: las ocho frases no aparecen en ninguna de las 123 páginas. El fallo es anterior a cualquier herramienta de este repositorio.
+2. **No hay dónde esconderse.** Las páginas afectadas (10, 14, 24, 39, 47, 51, 71, 78, 95, 96) tienen `imágenes=0`, `XObjects=0`, `dibujos vectoriales=0`. Son texto plano. No existe el mecanismo por el que unos glifos estarían dibujados pero no serían extraíbles — que sí existiría si fueran imagen, como el cabezote de Gaceta que `PROCEDENCIA.md` documenta.
+3. **Se ven las páginas y no están.** Es la comprobación que zanja el asunto y es la que el proyecto ya aprendió a hacer cuando descubrió que su "facsímil" era un montaje.
+
+### El alcance real: no son ocho sitios, son diez
+
+Alineando el texto completo del PDF de la CEBM contra la edición del TSJ en los 122 cortes de página:
+
+```
+cortes de pagina analizados          : 122
+cortes con perdida de texto          :  11  (dos de ellos son solo numeros de pagina)
+caracteres perdidos, cortes evaluables: 1.561
+cortes no evaluables                 :  30  (portada, anexo, paginas sin anclas localizables)
+```
+
+Además de los ocho artículos, hay **dos pérdidas más en las Disposiciones Transitorias**, que en `Corpus.lean` caen dentro del mazacote de 20.284 caracteres del Art. 350 y por eso nadie las vio:
+
+- corte 94 → 95, **429 caracteres** — Transitoria Cuarta, régimen de la prestación de antigüedad. Es el origen del `"Durante este lapso, mientras no 4."` que aparece en el `texto` del Art. 350.
+- corte 95 → 96, **120 caracteres** — Transitoria Cuarta, numeral 8, control de la Contraloría sobre el BCV. Es el origen del `"…en lo que se refiere a la La ley establecerá…"`.
+
+Las 30 evaluaciones imposibles hacen que **1.561 caracteres y diez sitios sean una cota inferior**, no un total.
+
+### La edición del TSJ no pierde nada
+
+Comprobación inversa, para no acusar a la fuente equivocada: busqué todo fragmento presente en un artículo de la CEBM y ausente del mismo artículo en el TSJ. Hay tres (arts. 5, 332, 343) y **los tres existen en otro lugar del archivo del TSJ**: son desplazamientos a un artículo vecino causados por el orden de lectura a dos columnas, no pérdidas. El único artículo que no se extrae del TSJ es el **284**, y eso es un fallo del patrón de encabezado, no del documento.
+
+Es decir: de las dos reproducciones oficiales, **una pierde texto constitucional y la otra no**.
+
+### Qué implica para el arreglo
+
+1. **`cebm-reproduccion.pdf` debe perder la condición de texto base.** `PROCEDENCIA.md:38` lo llama "Texto base" y al del TSJ "Útil. Edición distinta". La jerarquía está invertida: la base debe ser la edición que no pierde texto. O se cambia la base al TSJ, o se repara la CEBM desde el TSJ dejando cada reparación anotada y citada — pero entonces el "texto base" es un híbrido y hay que decirlo en todas partes donde hoy dice CEBM.
+2. **Re-extraer no sirve de nada.** Ninguna mejora de `pdf-to-md.py`, ningún `--no-images`, ninguna versión de `pymupdf4llm` recupera glifos que no están dibujados.
+3. **Esto es un hallazgo publicable sobre la propia fuente, y pertenece a `FUENTES.md`.** Una edición publicada por un organismo oficial del Estado venezolano, que es hoy uno de los dos PDF más accesibles de la Constitución, **omite el derecho a intérprete del Art. 49, el plazo de diez años del Art. 33 y dos competencias municipales del Art. 178**. Eso no es un detalle de procedencia: es el tipo de cosa para la que este proyecto dice existir. Etiqueta **Lectura**: las ausencias están verificadas por máquina y a la vista, pero afirmar que la *Gaceta Oficial* 5.908 sí trae ese texto se apoya en la edición del TSJ, y no hay facsímil que lo dirima.
+4. **Y hay que decir lo que esto salva.** Los 260 (296 bien medidos) artículos `identico` no están tocados: el defecto vive exactamente donde las dos ediciones discrepaban, y el cotejo señaló los ocho sin excepción. El método funcionó. Lo que falló fue la capa que convirtió su veredicto en `sinResolver` y siguió adelante.
+

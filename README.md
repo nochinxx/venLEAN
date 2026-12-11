@@ -12,6 +12,11 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 
 > **Estado actual:** en construcción.
 >
+> - ⚠ **Hallazgo del 10-12-2026:** a una de las dos ediciones oficiales cotejadas
+>   **le falta texto constitucional** — el Art. 49 sin el derecho a intérprete.
+>   Ver [`Casos/006`](Casos/006-una-edicion-oficial-defectuosa.md). El texto base
+>   del proyecto se cambió por ello.
+>
 > - Las fuentes de la Vía A están establecidas y citadas (ver [`FUENTES.md`](FUENTES.md)),
 >   y cotejadas contra copias independientes (ver [`COTEJO.md`](fuentes/go-5908-2009/COTEJO.md)).
 > - La cadena de herramientas compila: Lean **4.36.0**, `lake build` en verde.
@@ -268,6 +273,7 @@ la verificación es público y no depende de la máquina de nadie.
 | [003](Casos/003-corpus-completo.md) | Los 350 artículos codificados, numeración completa sin huecos, 260 corroborados por dos ediciones | **Lean** + Lectura |
 | [004](Casos/004-la-no-edicion.md) | El texto vigente se **deriva** de la cadena de ediciones; la reforma rechazada de 2007 ocupa un lugar en ella | **Lean** + Lectura |
 | [005](Casos/005-la-enmienda-fue-exhaustiva.md) | La Enmienda de 2009 **agotó** los cinco límites de reelección del texto; el sexto artículo ya no tenía ninguno | **Lean** + Lectura |
+| [006](Casos/006-una-edicion-oficial-defectuosa.md) | A una edición oficial en `.gob.ve` **le falta texto**: el Art. 49 sin el derecho a intérprete, el Art. 33 sin el plazo de residencia | **Lectura** |
 
 Y una crítica encargada contra el propio proyecto:
 [`Analisis/revision-adversarial.md`](Analisis/revision-adversarial.md) — encontró

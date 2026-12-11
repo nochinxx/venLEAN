@@ -1,6 +1,6 @@
-ERROR conda.cli.main_run:execute(148): `conda run python herramientas/cotejar.py --base fuentes/go-5908-2009/cebm-texto.md --contra fuentes/go-5908-2009/tsj-texto.md --articulos 160 162 174 192 230` failed. (See above for error)
+ERROR conda.cli.main_run:execute(148): `conda run python herramientas/cotejar.py --base fuentes/go-5908-2009/tsj-texto.md --contra fuentes/go-5908-2009/cebm-texto.md --articulos 160 162 174 192 230` failed. (See above for error)
 ==============================================================================
-COTEJO  —  base: cebm-texto.md
+COTEJO  —  base: tsj-texto.md
 ==============================================================================
 
 Apariciones encontradas en el texto base:
@@ -11,7 +11,7 @@ Apariciones encontradas en el texto base:
   Art. 230: 2 aparición(es)
 
 ------------------------------------------------------------------------------
-CONTRA: tsj-texto.md
+CONTRA: cebm-texto.md
 ------------------------------------------------------------------------------
 
   Art. 160  (base: 2, contra: 2)
@@ -19,122 +19,122 @@ CONTRA: tsj-texto.md
     similitud: 99.8%
     [replace] pos 460
       contexto: ..., para un nuevo período. (Ver Enmienda N<<<
-      base     : 'º'
-      contra   : '°'
+      base     : '°'
+      contra   : 'º'
     [anexo] DIFIERE
     similitud: 97.68%
     [replace] pos 37
       contexto: ...El gobierno y administración de cada <<<
-      base     : 'E'
-      contra   : 'e'
+      base     : 'e'
+      contra   : 'E'
     [replace] pos 61
-      contexto: ...tración de cada Estado corresponde a un <<<
-      base     : 'G'
-      contra   : 'g'
+      contexto: ...tración de cada estado corresponde a un <<<
+      base     : 'g'
+      contra   : 'G'
     [replace] pos 74
-      contexto: ...da Estado corresponde a un Gobernador o <<<
-      base     : 'G'
-      contra   : 'g'
+      contexto: ...da estado corresponde a un gobernador o <<<
+      base     : 'g'
+      contra   : 'G'
     [replace] pos 96
-      contexto: ...a un Gobernador o Gobernadora. Para ser <<<
-      base     : 'G'
-      contra   : 'g'
+      contexto: ...a un gobernador o gobernadora. Para ser <<<
+      base     : 'g'
+      contra   : 'G'
     [replace] pos 109
-      contexto: ...or o Gobernadora. Para ser Gobernador o <<<
-      base     : 'G'
-      contra   : 'g'
+      contexto: ...or o gobernadora. Para ser gobernador o <<<
+      base     : 'g'
+      contra   : 'G'
     [replace] pos 211
       contexto: ...veinticinco años y de estado seglar. El <<<
-      base     : 'G'
-      contra   : 'g'
+      base     : 'g'
+      contra   : 'G'
     [replace] pos 224
-      contexto: ...ños y de estado seglar. El Gobernador o <<<
-      base     : 'G'
-      contra   : 'g'
+      contexto: ...ños y de estado seglar. El gobernador o <<<
+      base     : 'g'
+      contra   : 'G'
     [replace] pos 331
       contexto: ...r mayoría de las personas que voten. El <<<
-      base     : 'G'
-      contra   : 'g'
+      base     : 'g'
+      contra   : 'G'
     [replace] pos 344
-      contexto: ...las personas que voten. El Gobernador o <<<
-      base     : 'G'
-      contra   : 'g'
+      contexto: ...las personas que voten. El gobernador o <<<
+      base     : 'g'
+      contra   : 'G'
 
   Art. 162  (base: 2, contra: 2)
     [cuerpo] DIFIERE
     similitud: 99.91%
     [replace] pos 1047
       contexto: ...del Consejo Legislativo. (Ver Enmienda N<<<
-      base     : 'º'
-      contra   : '°'
+      base     : '°'
+      contra   : 'º'
     [anexo] DIFIERE
     similitud: 99.65%
     [replace] pos 41
       contexto: ...l Poder Legislativo se ejercerá en cada <<<
-      base     : 'E'
-      contra   : 'e'
+      base     : 'e'
+      contra   : 'E'
     [replace] pos 209
       contexto: ...lmente representarán a la población del <<<
-      base     : 'E'
-      contra   : 'e'
+      base     : 'e'
+      contra   : 'E'
     [replace] pos 225
-      contexto: ...arán a la población del Estado y de los <<<
-      base     : 'M'
-      contra   : 'm'
-    [delete] pos 607
+      contexto: ...arán a la población del estado y de los <<<
+      base     : 'm'
+      contra   : 'M'
+    [insert] pos 607
       contexto: ...inmunidad en su jurisdicción territorial<<<
-      base     : ','
-      contra   : ''
+      base     : ''
+      contra   : ','
 
   Art. 174  (base: 2, contra: 2)
     [cuerpo] DIFIERE
     similitud: 99.8%
     [replace] pos 469
       contexto: ..., para un nuevo período. (Ver Enmienda N<<<
-      base     : 'º'
-      contra   : '°'
+      base     : '°'
+      contra   : 'º'
     [anexo] DIFIERE
     similitud: 98.11%
     [replace] pos 36
       contexto: ...El gobierno y la administración del <<<
-      base     : 'M'
-      contra   : 'm'
+      base     : 'm'
+      contra   : 'M'
     [replace] pos 64
-      contexto: ...tración del Municipio corresponderán al <<<
-      base     : 'A'
-      contra   : 'a'
+      contexto: ...tración del municipio corresponderán al <<<
+      base     : 'a'
+      contra   : 'A'
     [replace] pos 74
-      contexto: ...l Municipio corresponderán al Alcalde o <<<
-      base     : 'A'
-      contra   : 'a'
+      contexto: ...l municipio corresponderán al alcalde o <<<
+      base     : 'a'
+      contra   : 'A'
     [replace] pos 141
       contexto: ...én la primera autoridad civil. Para ser <<<
-      base     : 'A'
-      contra   : 'a'
+      base     : 'a'
+      contra   : 'A'
     [replace] pos 151
-      contexto: ...era autoridad civil. Para ser Alcalde o <<<
-      base     : 'A'
-      contra   : 'a'
+      contexto: ...era autoridad civil. Para ser alcalde o <<<
+      base     : 'a'
+      contra   : 'A'
     [replace] pos 251
       contexto: ...veinticinco años y de estado seglar. El <<<
-      base     : 'A'
-      contra   : 'a'
+      base     : 'a'
+      contra   : 'A'
     [replace] pos 261
-      contexto: ...o años y de estado seglar. El Alcalde o <<<
-      base     : 'A'
-      contra   : 'a'
-    [delete] pos 361
+      contexto: ...o años y de estado seglar. El alcalde o <<<
+      base     : 'a'
+      contra   : 'A'
+    [insert] pos 361
       contexto: ...os por mayoría de las personas que votan<<<
-      base     : ','
-      contra   : ''
+      base     : ''
+      contra   : ','
 
   Art. 192  (base: 2, contra: 2)
     [cuerpo] DIFIERE
-    similitud: 99.66%
+    similitud: 99.57%
     [replace] pos 197
       contexto: ...onsecutivos como máximo. (Ver Enmienda N<<<
-      base     : 'º'
-      contra   : '°'
+      base     : '°'
+      contra   : 'º'
     [anexo] IDÉNTICO (139 car.)
 
   Art. 230  (base: 2, contra: 2)

@@ -33,12 +33,22 @@ Constitución de la República Bolivariana de Venezuela, con la Enmienda Nº 1.
 
 ## Archivos
 
+> ## ⚠ La edición de la CEBM está defectuosa — no usarla como base
+>
+> Le **falta texto constitucional**: al menos 1.561 caracteres en 10 sitios,
+> casi todos en saltos de página. El Art. 49 aparece **sin el derecho a
+> intérprete**. Ver [`../../Casos/006-una-edicion-oficial-defectuosa.md`](../../Casos/006-una-edicion-oficial-defectuosa.md).
+>
+> **El texto base del proyecto es la edición del TSJ**, que no pierde texto.
+> Hasta el 10-12-2026 era al revés, y el repositorio publicaba el Art. 49
+> truncado.
+
 | Archivo | Qué es | MD5 |
 |---|---|---|
-| `cebm-reproduccion.pdf` | Reproducción tipográfica con el cabezote de Gaceta como imagen. 108 pp., 1,0 MB. De `cebm.gob.ve`. | `bb3651edcaae36e47087138de91a3921` |
-| `cebm-texto.md` | Extracción de la anterior. 2.668 líneas, 357 encabezados de artículo. | — |
-| `tsj-edicion.pdf` | Edición en libro del TSJ, composición en serif a dos páginas por hoja. 201 pp., 2,4 MB. | `2061c4e5f79816b1c0ed96fe44c04ff0` |
-| `tsj-texto.md` | Extracción de la anterior. 4.390 líneas. | — |
+| `tsj-edicion.pdf` | **TEXTO BASE.** Edición en libro del TSJ, serif a dos páginas por hoja. 201 pp., 2,4 MB. No pierde texto. | `2061c4e5f79816b1c0ed96fe44c04ff0` |
+| `cebm-reproduccion.pdf` | ⚠ **Defectuosa.** Reproducción tipográfica con el cabezote como imagen. 108 pp. De `cebm.gob.ve`. Se conserva como segunda copia y como evidencia del Caso 006. | `bb3651edcaae36e47087138de91a3921` |
+| `tsj-texto.md` | Extracción del texto base. 4.390 líneas. | — |
+| `cebm-texto.md` | Extracción de la edición defectuosa. 2.668 líneas. | — |
 | `cotejo-informe.txt` | Salida literal de `herramientas/cotejar.py`. | — |
 
 El PDF de `sapi.gob.ve` **no se incluye**: es byte a byte el mismo archivo que

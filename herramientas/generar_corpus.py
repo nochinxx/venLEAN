@@ -32,8 +32,22 @@ from referencias import CORTE_FINAL  # noqa: E402
 NOTA_ENMIENDA = re.compile(r"\(\s*Ver\s+Enmienda\s+N[º°]?\s*1[^)]*\)", re.IGNORECASE)
 
 RAIZ = Path(__file__).resolve().parent.parent
-BASE = RAIZ / "fuentes/go-5908-2009/cebm-texto.md"
-CONTRA = RAIZ / "fuentes/go-5908-2009/tsj-texto.md"
+# TEXTO BASE: la edición del TSJ.
+#
+# Hasta el 10-12-2026 la base era la reproducción de la CEBM. Se cambió al
+# descubrirse que **a esa edición le falta texto constitucional**: pierde al
+# menos 1.561 caracteres en 10 sitios, casi todos en saltos de página. El
+# Art. 49 aparece sin el derecho a intérprete y el Art. 33 sin el plazo de diez
+# años. Comprobado en la capa de texto del propio PDF y visualmente: las líneas
+# no están impresas. Ver `Casos/006-una-edicion-oficial-defectuosa.md`.
+#
+# La edición del TSJ no pierde texto. Es la base correcta.
+BASE = RAIZ / "fuentes/go-5908-2009/tsj-texto.md"
+CONTRA = RAIZ / "fuentes/go-5908-2009/cebm-texto.md"
+# Artículos cuyo ENCABEZADO no se extrae del texto base (el cuerpo sí está en el
+# documento, pero el patrón no lo encuentra). Se toman de la otra edición y se
+# marcan como tales, en vez de publicarlos ausentes.
+RESPALDO = {284}
 SALIDA = RAIZ / "VenLEAN/Const/Corpus.lean"
 TOTAL = 350
 
@@ -70,6 +84,12 @@ def main() -> int:
     for n in range(1, TOTAL + 1):
         ab = base.get(n) or []
         ao = otro.get(n) or []
+        if not ab and n in RESPALDO and ao:
+            # El cuerpo está en el documento base pero su encabezado no se
+            # extrae. Se usa la otra edición y queda registrado.
+            print(f"AVISO: artículo {n} tomado de la edición de respaldo",
+                  file=sys.stderr)
+            ab, ao = ao, []
         if not ab:
             print(f"AVISO: artículo {n} no se extrajo del texto base", file=sys.stderr)
             continue

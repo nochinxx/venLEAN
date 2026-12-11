@@ -1,26 +1,18 @@
 ======================================================================
-REFERENCIAS CRUZADAS — cebm-texto.md
+REFERENCIAS CRUZADAS — tsj-texto.md
 ======================================================================
 
-Artículos extraídos           : 350
+Artículos extraídos           : 349
 Artículos que citan a otros   : 3
-Referencias totales           : 17
+Referencias totales           : 3
   en artículos numerados      : 3
-  en disposiciones transitorias: 14
+  en disposiciones transitorias: 0
 Referencias problemáticas     : 0
 
 ✔ Todas las referencias apuntan a artículos existentes.
 
 ARTÍCULOS MÁS CITADOS:
-  Art.  33 citado 3 veces
-  Art. 113 citado 2 veces
+  Art.  33 citado 2 veces
   Art. 236 citado 1 veces
-  Art.  18 citado 1 veces
-  Art.  38 citado 1 veces
-  Art.  32 citado 1 veces
-  Art.  36 citado 1 veces
-  Art.  45 citado 1 veces
-  Art.  92 citado 1 veces
-  Art. 125 citado 1 veces
 
 JSON -> fuentes/go-5908-2009/referencias.json
