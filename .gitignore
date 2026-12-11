@@ -23,3 +23,6 @@ NOTAS-INTERNAS.md
 # Python
 __pycache__/
 *.pyc
+
+# Intermedios de extraccion: se regeneran
+fuentes/historico/.crudo/
