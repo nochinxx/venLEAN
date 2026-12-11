@@ -41,10 +41,19 @@ Lean **nunca** comprueba que la codificación sea fiel al artículo.
 Por eso cada hallazgo lleva una etiqueta, y **las etiquetas no son
 intercambiables**:
 
-| Etiqueta | Qué significa |
-|---|---|
-| **Lean** | El núcleo (*kernel*) lo verificó. Normalmente: ambas citas están efectivamente en el texto vigente, dada la cadena de ediciones replicada. |
-| **Lectura** | Un humano lo interpretó así. Las citas están verificadas por máquina; la interpretación jurídica **no**. |
+| Etiqueta | Qué significa | Quién responde |
+|---|---|---|
+| **Lean** | El núcleo (*kernel*) lo verificó. | La máquina |
+| **Lectura** | Un humano interpretó el documento así. Las citas están verificadas por máquina; la interpretación **no**. | Un humano, sobre el texto |
+| **Ensayo** | Interpretación, opinión o análisis. **No es un hallazgo.** Puede ser discutible, provocador o equivocado. | Un humano, sobre el mundo |
+
+La tercera etiqueta existe porque el corpus histórico invita a interpretar — qué
+valores perduran, qué dice de un país tener 26 constituciones — y esa clase de
+afirmación es valiosa pero **no es del mismo tipo** que "el núcleo verificó que
+la numeración no tiene huecos". Mezclarlas destruiría las dos.
+
+Un texto etiquetado **Ensayo** no cita Gaceta ni compila. Se le pide otra cosa:
+que diga desde qué supuesto habla.
 
 chiLEAN marca apenas **2 de 15** contradicciones como **Lean**. Esa contención es
 la razón por la que se le toma en serio. **Exagerar aquí destruye el proyecto
@@ -59,40 +68,67 @@ entre un aporte y un panfleto. No se difumina — ni siquiera en un titular.
 
 ---
 
-## Dos vías. Son dos proyectos distintos.
+## De dónde viene esto y en qué se convirtió
 
-### Vía A — CRBV 1999 y lo que vino después *(la vía principal)*
+Empezó con una pregunta estrecha: **¿se puede escribir la Constitución vigente
+como un programa y comprobar que su lógica cierra?**
 
-La Constitución **vigente**: 350 artículos más las disposiciones transitorias, y
-después cada cambio posterior replicado con su fundamento legal:
+Esa parte funciona y es el corazón del proyecto. El núcleo de Lean ya verifica
+que la numeración del articulado va de 1 a 350 sin huecos, que ninguna
+referencia cruzada apunta a un artículo inexistente, y que el texto vigente del
+Artículo 230 se **deriva** del de 1999 aplicándole la Enmienda de 2009 — no se
+afirma, se reproduce.
 
-- **Enmienda Nº 1 (2009)** — Arts. 160, 162, 174, 192 y 230 (reelección indefinida)
-- **Reforma de 2007** — *rechazada en referendo*; debe aparecer en la historia
-  como una **no-edición**, porque "lo que se propuso y se rechazó" forma parte de
-  la procedencia
-- **Constituyente de 2017** — emitió decretos constituyentes; no se promulgó
-  ninguna constitución nueva
+Pero al construirlo apareció algo que no estaba en la pregunta original: **el
+material es más interesante que el método**. Venezuela ha tenido unas 26
+constituciones desde 1811, más que casi cualquier país del mundo. Esa pila de
+textos es un registro de doscientos años de discusiones sobre el poder, y casi
+nadie la ha leído como un conjunto.
 
-**Por qué Venezuela es un mejor caso de estudio que Chile:** el hallazgo chileno
-es desorden acumulado. El venezolano es **procedencia**. "¿Cuál es el texto
-vigente hoy, y por cuál cadena de ediciones?" es una pregunta genuinamente
-disputada aquí, y una réplica byte por byte donde cada edición cita su fundamento
-vale precisamente porque la cadena está en disputa.
+Así que el proyecto tiene dos partes que se alimentan entre sí:
 
-### Vía B — el corpus histórico *(un proyecto de datos, no de demostración)*
+### La verificación — el texto vigente como programa
 
-Venezuela ha tenido más constituciones que casi cualquier otro país. Ese es el
-dato más interesante del caso — y **Lean aporta casi nada**, porque ninguno de
-esos textos está vigente, así que no hay nada que verificar.
+La Constitución **en vigor**: 350 artículos, las disposiciones transitorias, y
+cada cambio posterior reproducido con su fundamento legal.
 
-Lo que ese corpus pide es **linaje**: qué cláusulas sobreviven textualmente de una
-constitución a otra, qué heredó y qué inventó cada texto, cuánto duró cada uno.
-Eso es trabajo de *diff* y de datos, no de demostración.
+- **Enmienda Nº 1 (2009)** — Arts. 160, 162, 174, 192 y 230
+- **Reforma de 2007** — *rechazada en referendo*: aparece en la cadena como una
+  **no-edición**, porque lo que se propuso y se rechazó también es procedencia
+- **Constituyente de 2017** — emitió decretos; **enumeración pendiente**
 
-Las dos vías se mantienen separadas. Mezclarlas debilita ambas: la Vía A pierde su
-rigor, y la Vía B queda sepultada bajo una maquinaria que no necesita.
+Aquí Lean gana su sitio: hay un texto en vigor, y "qué dice exactamente, y por
+qué cadena de ediciones" es una pregunta disputada en Venezuela. Una
+reproducción byte a byte donde cada paso cita su Gaceta vale precisamente porque
+la cadena está en disputa.
 
----
+### El corpus histórico — 26 constituciones como datos
+
+Las 26 constituciones anteriores no están vigentes, así que no hay nada que
+"verificar" en ellas en el sentido del núcleo. Lo que sí hay es **linaje**:
+
+- ¿Qué cláusulas sobreviven textualmente de un texto a otro, y cuáles mueren?
+- ¿Qué heredó y qué inventó cada constitución?
+- ¿Cuánto duró cada una, y qué tienen en común las que duraron?
+- ¿Cuáles son los valores que **nunca** cambian, a través de dictaduras y
+  repúblicas?
+
+Eso es trabajo de *diff* y de datos. Usa las mismas herramientas de cotejo que
+la otra parte —`herramientas/cotejar.py` no sabe qué año está comparando— y
+produce hallazgos de otra naturaleza: no "esto está verificado", sino "esto es
+lo que el país ha dicho de sí mismo durante dos siglos".
+
+### Por qué ahora
+
+Venezuela está reconstruyendo instituciones. Cuando un país rehace su Tribunal
+Supremo y discute reglas, la pregunta "¿qué dice exactamente el texto, y desde
+cuándo?" deja de ser académica.
+
+Una herramienta que reproduzca el texto vigente con su procedencia, y que sepa
+qué se intentó antes y cómo terminó, es infraestructura para verificar lo que se
+afirma en público. **Este repositorio no opina sobre política. Comprueba
+afirmaciones sobre documentos**, que es una cosa mucho más pequeña y mucho más
+útil.
 
 ## El hallazgo que justifica el proyecto
 
