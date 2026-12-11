@@ -3,9 +3,22 @@
 Estado al 10-12-2026. Este archivo responde a la pregunta que condiciona todo lo
 demás: *¿existen textos autorizados, y se pueden citar?*
 
-**Respuesta: sí, para la Vía A.** Toda edición al texto vigente es rastreable a un
-número y fecha de *Gaceta Oficial*, y se obtuvo al menos un facsímil escaneado.
-La formalización puede proceder.
+**Respuesta: parcialmente.** Toda edición al texto vigente es rastreable a un
+número y fecha de *Gaceta Oficial*. Pero **no se posee ningún facsímil de Gaceta**
+— ni de la 36.680 de 1999 ni de la 5.908 de 2009. Lo que hay son reproducciones
+tipográficas oficiales, y **las dos de 2009 no coinciden entre sí** en el texto
+de la enmienda (ver [`fuentes/go-5908-2009/COTEJO.md`](fuentes/go-5908-2009/COTEJO.md)).
+
+La formalización puede proceder para el **Art. 230**, cuyo texto está corroborado
+por dos ediciones distintas. Los otros cuatro artículos enmendados quedan a la
+espera.
+
+> ⚠ **Corrección del 10-12-2026.** Una versión anterior de este archivo decía que
+> se había obtenido "un facsímil escaneado". **Era falso.** El documento es una
+> reproducción compuesta digitalmente que pega el cabezote de la Gaceta como
+> imagen. Se detectó abriendo las páginas en vez de confiar en la extracción de
+> texto. Queda registrado aquí porque un proyecto cuyo argumento es la
+> procedencia no puede borrar sus propios errores de procedencia.
 
 Nada en este archivo es una interpretación jurídica. Registra qué documentos
 existen y qué dicen de sí mismos.
@@ -47,14 +60,23 @@ de primera clase, con un tipo de cita distinto al de todos los demás pasos.
 Las fuentes aquí son secundarias (prensa, resultados del CNE según lo reportado).
 Grado **Lectura**, no grado **Lean**.
 
-### Paso 3: Enmienda Nº 1 — verificada contra facsímil de Gaceta
+### Paso 3: Enmienda Nº 1 — dos reproducciones, sin facsímil
 
-Se obtuvo un PDF escaneado que conserva el encabezado textual:
+Se obtuvieron **dos reproducciones tipográficas oficiales**, de `cebm.gob.ve` y
+del TSJ. Ambas reproducen el cabezote:
 
 > **AÑO CXXXVI—MES V  Caracas, jueves 19 de febrero de 2009  N°5.908 Extraordinario**
 
+pero en la primera ese cabezote es una **imagen pegada** sobre una página de
+texto digital. **Ninguna es un escaneo de la Gaceta impresa.**
+
 Sancionada por la Asamblea Nacional el 14-01-2009, aprobada en referendo el
 15-02-2009, promulgada el 19-02-2009.
+
+**Las dos reproducciones difieren** en el uso de mayúsculas dentro del texto de
+la enmienda (`Gobernador` frente a `gobernador`, `Municipio` frente a
+`municipio`). El Art. 230 sí coincide exactamente en ambas. Detalle completo en
+[`fuentes/go-5908-2009/COTEJO.md`](fuentes/go-5908-2009/COTEJO.md).
 
 ---
 
@@ -73,8 +95,10 @@ Entonces el documento oficial imprime el cuerpo de 1999 **sin modificar**, anexa
 la enmienda a continuación, y agrega una nota al pie en los cinco artículos
 afectados. La reforma deliberadamente **no** se incorpora al texto.
 
-Confirmado en el facsímil: ambas versiones de cada artículo modificado aparecen en
-el mismo documento.
+Confirmado en **ambas** reproducciones: las dos versiones de cada artículo
+modificado aparecen en el mismo documento, y tras el texto de 1999 se imprime
+literalmente la nota `(Ver Enmienda N° 1 de fecha 15 de febrero de 2009)` que el
+Artículo 2 ordena.
 
 | | Cuerpo (texto de 1999) | Anexo (enmienda de 2009) |
 |---|---|---|
@@ -89,8 +113,9 @@ una misma Gaceta, y solo la nota al pie indica cuál rige. Resolver eso es
 mecánico, comprobable, y es exactamente la función de un motor de réplica — que es
 el argumento más fuerte disponible a favor de construir la Vía A.
 
-**Etiqueta: Lectura.** Que ambas cadenas estén en el facsímil es comprobable por
-máquina y será **Lean** cuando se codifique. Que el anexo *derogue* el cuerpo es
+**Etiqueta: Lectura.** Que ambas cadenas estén en el documento es comprobable por
+máquina — y ya se comprobó, en dos ediciones distintas. Será **Lean** cuando se
+codifique. Que el anexo *derogue* el cuerpo es
 una interpretación del Artículo 2 — segura, porque el Artículo 2 es explícito,
 pero interpretación.
 
@@ -98,15 +123,21 @@ pero interpretación.
 
 ## Fuentes obtenidas
 
-Primaria (facsímil):
-- [G.O. 5.908 Extraordinario, 19-02-2009 — CRBV con Enmienda Nº 1](https://www.cebm.gob.ve/wp-content/uploads/2025/07/1.-CONSTITUCION-DE-VENEZUELA-2009.pdf) — Gaceta escaneada, encabezado íntegro, 357 encabezados de artículo, 108 pp. Extraída localmente a `fuentes/go-5908-2009/`.
+Reproducciones oficiales del texto de 2009 (**no** facsímiles):
+- [CEBM — CRBV con Enmienda Nº 1](https://www.cebm.gob.ve/wp-content/uploads/2025/07/1.-CONSTITUCION-DE-VENEZUELA-2009.pdf) — reproducción tipográfica con cabezote de Gaceta en imagen, 108 pp. En `fuentes/go-5908-2009/cebm-reproduccion.pdf`.
+- [TSJ, Escuela Nacional de la Magistratura](https://enm.tsj.gob.ve/pluginfile.php/687/mod_folder/content/0/CONSTITUCI%C3%93N%20DE%20LA%20REP%C3%9ABLICA%20BOLIVARIANA%20DE%20VENEZUELA.pdf) — edición en libro, 201 pp. En `fuentes/go-5908-2009/tsj-edicion.pdf`.
 
-Espejos oficiales (texto, sin encabezado de Gaceta — para contrastar, no para citar):
+⚠ **Estas dos no son independientes de forma ilimitada, y otras no lo son en
+absoluto.** El PDF de SAPI tiene el **mismo MD5** que el del TSJ: es el mismo
+archivo en dos dominios. El de FAOLEX es OCR degradado e inservible. Ver
+[`COTEJO.md`](fuentes/go-5908-2009/COTEJO.md).
+
+Otros espejos (texto, para contrastar, **no** para citar):
 - [TSJ — Constitución](https://www.tsj.gob.ve/en/constitucion)
-- [TSJ, Escuela Nacional de la Magistratura — CRBV PDF](https://enm.tsj.gob.ve/pluginfile.php/687/mod_folder/content/0/CONSTITUCI%C3%93N%20DE%20LA%20REP%C3%9ABLICA%20BOLIVARIANA%20DE%20VENEZUELA.pdf)
-- [SAPI — CRBV con Exposición de Motivos y Enmienda Nº 1](https://sapi.gob.ve/wp-content/uploads/2020/11/CONSTITUCION.pdf)
-- [MPPP — reimpresión "GO 5453 Ext."](https://www.mppp.gob.ve/wp-content/uploads/2023/07/01-CONSTITUCION-NACIONAL-Reimpresion.pdf)
-- [FAOLEX — escaneo de Gaceta](https://faolex.fao.org/docs/pdf/ven127787.pdf)
+- [SAPI](https://sapi.gob.ve/wp-content/uploads/2020/11/CONSTITUCION.pdf) — **mismo archivo que el del TSJ** (MD5 idéntico). Sin valor para cotejar.
+- [MPPP — reimpresión "GO 5453 Ext."](https://www.mppp.gob.ve/wp-content/uploads/2023/07/01-CONSTITUCION-NACIONAL-Reimpresion.pdf) — del texto de 2000; sin cotejar todavía.
+- [FAOLEX](https://faolex.fao.org/docs/pdf/ven127787.pdf) — **OCR degradado, inservible** (`rn`→`m`, `ñ`→`ft`, tildes perdidas).
+- [Wikisource (1999)](https://es.wikisource.org/wiki/Constituci%C3%B3n_de_la_Rep%C3%BAblica_Bolivariana_de_Venezuela_(1999)) — transcripción humana, 350 artículos sin huecos. **Tiene errores reales** (omite "o reelegida" en el Art. 230 del anexo). Útil como tercera señal, nunca como autoridad.
 
 Secundarias:
 - [ConstitutionNet — registro de la G.O. 5.453](https://constitutionnet.org/vl/item/constitucion-de-la-republic-de-venezuela-publicada-en-gaceta-oficial-extraordinaria-no-5453)
@@ -127,9 +158,13 @@ reintentarse desde otra red antes de considerar completo este registro.
    verificable.
 2. Fijar el texto base: la reimpresión de 2000, con la 36.680 registrada como
    antecedente.
-3. Contrastar el texto extraído de 2009 contra una segunda copia independiente —
-   el error de OCR/extracción es el riesgo real, y un byte equivocado en el texto
-   base invalida toda afirmación posterior.
+3. ~~Contrastar el texto extraído de 2009 contra una segunda copia
+   independiente.~~ **Hecho el 10-12-2026** — ver
+   [`COTEJO.md`](fuentes/go-5908-2009/COTEJO.md). Resultado: el Art. 230 queda
+   corroborado; los otros cuatro artículos enmendados difieren en mayúsculas
+   entre ediciones y quedan sin dirimir.
+3b. **Obtener un facsímil de la G.O. 5.908** para dirimir esas mayúsculas. No se
+   posee ninguno.
 4. Confirmar si algún decreto constituyente de 2017 pretendió alterar texto
    constitucional. Registrado por ahora como "no se promulgó constitución nueva";
    **no verificado**.

@@ -12,7 +12,8 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 
 > **Estado actual:** en construcción.
 >
-> - Las fuentes de la Vía A están establecidas y citadas (ver [`FUENTES.md`](FUENTES.md)).
+> - Las fuentes de la Vía A están establecidas y citadas (ver [`FUENTES.md`](FUENTES.md)),
+>   y cotejadas contra copias independientes (ver [`COTEJO.md`](fuentes/go-5908-2009/COTEJO.md)).
 > - La cadena de herramientas compila: Lean **4.36.0**, `lake build` en verde.
 > - Todavía **no** se ha formalizado ningún artículo. `VenLEAN/Prueba.lean` es
 >   desechable: solo comprueba que el núcleo acepta demostraciones válidas y
@@ -100,8 +101,9 @@ Es decir: se imprime el cuerpo de 1999 **sin modificar**, se anexa la enmienda
 después, y se agrega una nota al pie en los cinco artículos afectados. La reforma
 **no se incorpora al texto**.
 
-Resultado: en el facsímil de la Gaceta Nº 5.908 conviven **dos Artículos 230**, y
-solo la nota al pie indica cuál rige:
+Resultado: en el documento conviven **dos Artículos 230**, y solo la nota al pie
+— `(Ver Enmienda N° 1 de fecha 15 de febrero de 2009)`, impresa tras el texto de
+1999 — indica cuál rige:
 
 | | Cuerpo (texto de 1999) | Anexo (enmienda de 2009) |
 |---|---|---|
@@ -114,10 +116,18 @@ Quien lee el documento oficial tiene que resolver ese reemplazo por su cuenta.
 Eso es mecánico, comprobable, y es exactamente para lo que sirve un motor de
 réplica.
 
-**Etiqueta: Lectura.** Que ambas cadenas de texto estén en el facsímil es
-comprobable por máquina y pasará a ser **Lean** cuando se codifique. Que el anexo
-*derogue* el cuerpo es una interpretación del Artículo 2 — una interpretación
-segura, porque el Artículo 2 es explícito, pero interpretación.
+**Etiqueta: Lectura.** Que ambas cadenas estén en el documento es comprobable por
+máquina, y ya se comprobó en **dos ediciones oficiales distintas**
+(ver [`COTEJO.md`](fuentes/go-5908-2009/COTEJO.md)). Pasará a ser **Lean** cuando
+se codifique. Que el anexo *derogue* el cuerpo es una interpretación del
+Artículo 2 — segura, porque el Artículo 2 es explícito, pero interpretación.
+
+> ⚠ **Lo que todavía no se puede afirmar.** No se posee ningún **facsímil** de la
+> Gaceta: solo reproducciones tipográficas oficiales. Y las dos reproducciones de
+> 2009 **no coinciden en el uso de mayúsculas** dentro del anexo (`Gobernador`
+> frente a `gobernador`). El Art. 230 sí coincide exactamente en ambas; los otros
+> cuatro artículos enmendados quedan sin dirimir. La sustancia del hallazgo no
+> está en duda; la forma exacta del texto vigente, todavía sí.
 
 ---
 
@@ -128,7 +138,7 @@ VenLEAN/
   Const/      el texto como datos, por capítulo
   Reformas/   cada cambio como un paso replicable, con su cita de Gaceta
   Casos/      hallazgos, cada uno etiquetado Lean o Lectura
-fuentes/      facsímiles de Gaceta Oficial y texto extraído
+fuentes/      reproducciones oficiales, texto extraído y cotejos
 
 VenLEAN.lean  raíz de la biblioteca
 lakefile.toml configuración de Lake

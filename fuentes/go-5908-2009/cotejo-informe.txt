@@ -1,0 +1,665 @@
+==============================================================================
+COTEJO  —  base: texto.md
+==============================================================================
+
+Apariciones encontradas en el texto base:
+  Art. 160: 2 aparición(es)
+  Art. 162: 2 aparición(es)
+  Art. 174: 2 aparición(es)
+  Art. 192: 2 aparición(es)
+  Art. 230: 2 aparición(es)
+
+------------------------------------------------------------------------------
+CONTRA: tsj.md
+------------------------------------------------------------------------------
+
+  Art. 160  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 99.8%
+    [replace] pos 460
+      contexto: ..., para un nuevo período. (Ver Enmienda N<<<
+      base     : 'º'
+      contra   : '°'
+    [anexo] DIFIERE
+    similitud: 97.68%
+    [replace] pos 37
+      contexto: ...El gobierno y administración de cada <<<
+      base     : 'E'
+      contra   : 'e'
+    [replace] pos 61
+      contexto: ...tración de cada Estado corresponde a un <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 74
+      contexto: ...da Estado corresponde a un Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 96
+      contexto: ...a un Gobernador o Gobernadora. Para ser <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 109
+      contexto: ...or o Gobernadora. Para ser Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 211
+      contexto: ...veinticinco años y de estado seglar. El <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 224
+      contexto: ...ños y de estado seglar. El Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 331
+      contexto: ...r mayoría de las personas que voten. El <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 344
+      contexto: ...las personas que voten. El Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+
+  Art. 162  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 99.91%
+    [replace] pos 1047
+      contexto: ...del Consejo Legislativo. (Ver Enmienda N<<<
+      base     : 'º'
+      contra   : '°'
+    [anexo] DIFIERE
+    similitud: 99.29%
+    [replace] pos 41
+      contexto: ...l Poder Legislativo se ejercerá en cada <<<
+      base     : 'E'
+      contra   : 'e'
+    [replace] pos 209
+      contexto: ...lmente representarán a la población del <<<
+      base     : 'E'
+      contra   : 'e'
+    [replace] pos 225
+      contexto: ...arán a la población del Estado y de los <<<
+      base     : 'M'
+      contra   : 'm'
+    [insert] pos 400
+      contexto: ...cionar la Ley de Presupuesto del Estado.<<<
+      base     : ''
+      contra   : ' ######'
+    [delete] pos 607
+      contexto: ...inmunidad en su jurisdicción territorial<<<
+      base     : ','
+      contra   : ''
+
+  Art. 174  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 99.8%
+    [replace] pos 469
+      contexto: ..., para un nuevo período. (Ver Enmienda N<<<
+      base     : 'º'
+      contra   : '°'
+    [anexo] DIFIERE
+    similitud: 98.11%
+    [replace] pos 36
+      contexto: ...El gobierno y la administración del <<<
+      base     : 'M'
+      contra   : 'm'
+    [replace] pos 64
+      contexto: ...tración del Municipio corresponderán al <<<
+      base     : 'A'
+      contra   : 'a'
+    [replace] pos 74
+      contexto: ...l Municipio corresponderán al Alcalde o <<<
+      base     : 'A'
+      contra   : 'a'
+    [replace] pos 141
+      contexto: ...én la primera autoridad civil. Para ser <<<
+      base     : 'A'
+      contra   : 'a'
+    [replace] pos 151
+      contexto: ...era autoridad civil. Para ser Alcalde o <<<
+      base     : 'A'
+      contra   : 'a'
+    [replace] pos 251
+      contexto: ...veinticinco años y de estado seglar. El <<<
+      base     : 'A'
+      contra   : 'a'
+    [replace] pos 261
+      contexto: ...o años y de estado seglar. El Alcalde o <<<
+      base     : 'A'
+      contra   : 'a'
+    [delete] pos 361
+      contexto: ...os por mayoría de las personas que votan<<<
+      base     : ','
+      contra   : ''
+
+  Art. 192  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 99.33%
+    [replace] pos 197
+      contexto: ...onsecutivos como máximo. (Ver Enmienda N<<<
+      base     : 'º'
+      contra   : '°'
+    [insert] pos 233
+      contexto: ...da Nº 1 de fecha 15 de febrero de 2009) <<<
+      base     : ''
+      contra   : '##'
+    [anexo] IDÉNTICO (139 car.)
+
+  Art. 230  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 99.56%
+    [insert] pos 176
+      contexto: ...una sola vez, para un nuevo período. ###<<<
+      base     : ''
+      contra   : '##'
+    [anexo] IDÉNTICO (116 car.)
+
+------------------------------------------------------------------------------
+CONTRA: faolex.md
+------------------------------------------------------------------------------
+
+  Art. 160  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 98.69%
+    [replace] pos 270
+      contexto: ...adora será elegido o elegida por un perí<<<
+      base     : 'od'
+      contra   : 'OO'
+    [replace] pos 439
+      contexto: ...to y por una sola vez, para un nuevo per<<<
+      base     : 'í'
+      contra   : 'i'
+    [replace] pos 459
+      contexto: ...z, para un nuevo período. (Ver Enmienda <<<
+      base     : 'Nº'
+      contra   : '/V°'
+    [replace] pos 462
+      contexto: ...para un nuevo período. (Ver Enmienda Nº <<<
+      base     : '1'
+      contra   : 'I'
+    [anexo] DIFIERE
+    similitud: 94.28%
+    [replace] pos 33
+      contexto: ...El gobierno y administración de c<<<
+      base     : 'ad'
+      contra   : 'áil'
+    [replace] pos 44
+      contexto: ...obierno y administración de cada Estado <<<
+      base     : 'co'
+      contra   : 'CQ'
+    [replace] pos 48
+      contexto: ...rno y administración de cada Estado corr<<<
+      base     : 'es'
+      contra   : 'OS'
+    [replace] pos 51
+      contexto: ... y administración de cada Estado corresp<<<
+      base     : 'o'
+      contra   : 'O'
+    [replace] pos 100
+      contexto: ... Gobernador o Gobernadora. Para ser Gobe<<<
+      base     : 'rn'
+      contra   : 'm'
+    [insert] pos 136
+      contexto: ...Gobernador o Gobernadora se requiere ser<<<
+      base     : ''
+      contra   : ' ;'
+    [replace] pos 180
+      contexto: ...ezolano o venezolana, mayor de veinticin<<<
+      base     : 'co'
+      contra   : 'C{J'
+    [replace] pos 184
+      contexto: ...ano o venezolana, mayor de veinticinco a<<<
+      base     : 'ñ'
+      contra   : 'ft'
+    [insert] pos 186
+      contexto: ...o o venezolana, mayor de veinticinco año<<<
+      base     : ''
+      contra   : '.'
+    [replace] pos 238
+      contexto: ...o seglar. El Gobernador o Gobernadora se<<<
+      base     : 'rá'
+      contra   : 'd'
+    [replace] pos 269
+      contexto: ...nadora será elegido o elegida por un per<<<
+      base     : 'í'
+      contra   : 'i'
+    [replace] pos 285
+      contexto: ...ido o elegida por un período de cuatro a<<<
+      base     : 'ñ'
+      contra   : 'll'
+
+  Art. 162  (base: 2, contra: 1)
+    [cuerpo] DIFIERE
+    similitud: 15.66%
+    [replace] pos 30
+      contexto: ...El Poder Legislativo se ejerce<<<
+      base     : 'rá'
+      contra   : 'nl'
+    [insert] pos 63
+      contexto: ... ejercerá en cada Estado por un Consejo <<<
+      base     : ''
+      contra   : ', '
+    [replace] pos 80
+      contexto: ... Estado por un Consejo Legislativo confo<<<
+      base     : 'rm'
+      contra   : 'nn'
+    [replace] pos 84
+      contexto: ...ado por un Consejo Legislativo conformad<<<
+      base     : 'o'
+      contra   : 'Q'
+    [replace] pos 90
+      contexto: ...r un Consejo Legislativo conformado por <<<
+      base     : 'u'
+      contra   : '~.'
+    [replace] pos 92
+      contexto: ...un Consejo Legislativo conformado por un<<<
+      base     : ' núm'
+      contra   : 'ÚID¡'
+    [replace] pos 98
+      contexto: ...sejo Legislativo conformado por un númer<<<
+      base     : 'o '
+      contra   : '(?,'
+    [replace] pos 101
+      contexto: ...o Legislativo conformado por un número n<<<
+      base     : 'o'
+      contra   : '9'
+    [replace] pos 179
+      contexto: ...tegrantes, quienes proporcionalmente rep<<<
+      base     : 're'
+      contra   : 'm'
+    [replace] pos 182
+      contexto: ...rantes, quienes proporcionalmente repres<<<
+      base     : 'e'
+      contra   : 'c'
+    [replace] pos 185
+      contexto: ...tes, quienes proporcionalmente represent<<<
+      base     : 'ar'
+      contra   : '.v'
+    [insert] pos 217
+      contexto: ...epresentarán a la población del Estado y<<<
+      base     : ''
+      contra   : '.'
+    [anexo] DIFIERE
+    similitud: 15.04%
+    [replace] pos 30
+      contexto: ...El Poder Legislativo se ejerce<<<
+      base     : 'rá'
+      contra   : 'nl'
+    [insert] pos 63
+      contexto: ... ejercerá en cada Estado por un Consejo <<<
+      base     : ''
+      contra   : ', '
+    [replace] pos 80
+      contexto: ... Estado por un Consejo Legislativo confo<<<
+      base     : 'rm'
+      contra   : 'nn'
+    [replace] pos 84
+      contexto: ...ado por un Consejo Legislativo conformad<<<
+      base     : 'o'
+      contra   : 'Q'
+    [replace] pos 90
+      contexto: ...r un Consejo Legislativo conformado por <<<
+      base     : 'u'
+      contra   : '~.'
+    [replace] pos 92
+      contexto: ...un Consejo Legislativo conformado por un<<<
+      base     : ' núm'
+      contra   : 'ÚID¡'
+    [replace] pos 98
+      contexto: ...sejo Legislativo conformado por un númer<<<
+      base     : 'o '
+      contra   : '(?,'
+    [replace] pos 101
+      contexto: ...o Legislativo conformado por un número n<<<
+      base     : 'o'
+      contra   : '9'
+    [replace] pos 179
+      contexto: ...tegrantes, quienes proporcionalmente rep<<<
+      base     : 're'
+      contra   : 'm'
+    [replace] pos 182
+      contexto: ...rantes, quienes proporcionalmente repres<<<
+      base     : 'e'
+      contra   : 'c'
+    [replace] pos 185
+      contexto: ...tes, quienes proporcionalmente represent<<<
+      base     : 'ar'
+      contra   : '.v'
+    [insert] pos 217
+      contexto: ...epresentarán a la población del Estado y<<<
+      base     : ''
+      contra   : '.'
+
+  Art. 174  (base: 2, contra: 1)
+    [cuerpo] DIFIERE
+    similitud: 99.11%
+    [replace] pos 8
+      contexto: ...El gobie<<<
+      base     : 'rno'
+      contra   : 'mll'
+    [replace] pos 43
+      contexto: ...gobierno y la administración del Municip<<<
+      base     : 'i'
+      contra   : 'l'
+    [insert] pos 479
+      contexto: ...nuevo período. (Ver Enmienda Nº 1 de fec<<<
+      base     : ''
+      contra   : ':'
+    [anexo] DIFIERE
+    similitud: 87.14%
+    [replace] pos 8
+      contexto: ...El gobie<<<
+      base     : 'rno'
+      contra   : 'mll'
+    [replace] pos 43
+      contexto: ...gobierno y la administración del Municip<<<
+      base     : 'i'
+      contra   : 'l'
+    [insert] pos 396
+      contexto: ...votan, y podrá ser reelegido o reelegida<<<
+      base     : ''
+      contra   : ', de inmediato y por una sola vez, para un nuevo período'
+    [insert] pos 397
+      contexto: ...otan, y podrá ser reelegido o reelegida.<<<
+      base     : ''
+      contra   : ' (Ver Enmienda Nº 1 de fec:ha 15 de febrero de 2009)'
+
+  Art. 192  (base: 2, contra: 0)
+    AUSENTE: no se encontró en esta copia.
+
+  Art. 230  (base: 2, contra: 1)
+    [cuerpo] DIFIERE
+    similitud: 97.36%
+    [replace] pos 36
+      contexto: ...El período presidencial es de seis a<<<
+      base     : 'ñ'
+      contra   : 'fl.'
+    [replace] pos 115
+      contexto: ...epública puede ser reelegido o reelegida<<<
+      base     : ','
+      contra   : '.'
+    [replace] pos 173
+      contexto: ...or una sola vez, para un nuevo período. <<<
+      base     : '###'
+      contra   : '.'
+    [replace] pos 222
+      contexto: ...Enmienda N° 1 de fecha 15 de febrero de <<<
+      base     : '2'
+      contra   : '1'
+    [anexo] DIFIERE
+    similitud: 67.06%
+    [replace] pos 36
+      contexto: ...El período presidencial es de seis a<<<
+      base     : 'ñ'
+      contra   : 'fl.'
+    [insert] pos 116
+      contexto: ...pública puede ser reelegido o reelegida.<<<
+      base     : ''
+      contra   : ' de inmediato y por una sola vez, para un nuevo período. . (Ver Enmienda N° 1 de fecha 15 de febrero de 1009)'
+
+------------------------------------------------------------------------------
+CONTRA: wikisource.txt
+------------------------------------------------------------------------------
+
+  Art. 160  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 98.51%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [insert] pos 445
+      contexto: ...or una sola vez, para un nuevo período. <<<
+      base     : ''
+      contra   : "'''"
+    [insert] pos 495
+      contexto: ...nda Nº 1 de fecha 15 de febrero de 2009)<<<
+      base     : ''
+      contra   : "''' '''"
+    [anexo] DIFIERE
+    similitud: 94.85%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [replace] pos 3
+      contexto: ...El <<<
+      base     : 'g'
+      contra   : 'G'
+    [replace] pos 61
+      contexto: ...tración de cada Estado corresponde a un <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 74
+      contexto: ...da Estado corresponde a un Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 96
+      contexto: ...a un Gobernador o Gobernadora. Para ser <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 109
+      contexto: ...or o Gobernadora. Para ser Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 171
+      contexto: ...e ser venezolano o venezolana, mayor de <<<
+      base     : 'veinticinco'
+      contra   : '25'
+    [replace] pos 211
+      contexto: ...veinticinco años y de estado seglar. El <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 224
+      contexto: ...ños y de estado seglar. El Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 331
+      contexto: ...r mayoría de las personas que voten. El <<<
+      base     : 'G'
+      contra   : 'g'
+    [replace] pos 344
+      contexto: ...las personas que voten. El Gobernador o <<<
+      base     : 'G'
+      contra   : 'g'
+    [insert] pos 388
+      contexto: ...rnadora podrá ser reelegido o reelegida.<<<
+      base     : ''
+      contra   : " '''"
+
+  Art. 162  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 98.99%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [replace] pos 218
+      contexto: ...presentarán a la población del Estado y <<<
+      base     : 'de'
+      contra   : 'a'
+    [insert] pos 296
+      contexto: ...ivo tendrá las atribuciones siguientes: <<<
+      base     : ''
+      contra   : ':'
+    [insert] pos 354
+      contexto: ...las materias de la competencia estadal. <<<
+      base     : ''
+      contra   : ':'
+    [insert] pos 401
+      contexto: ...ionar la Ley de Presupuesto del Estado. <<<
+      base     : ''
+      contra   : ':'
+    [delete] pos 850
+      contexto: ...o elegidas por un período de cuatro años<<<
+      base     : ','
+      contra   : ''
+    [insert] pos 1032
+      contexto: ...funcionamiento del Consejo Legislativo. <<<
+      base     : ''
+      contra   : "'''"
+    [insert] pos 1082
+      contexto: ...nda Nº 1 de fecha 15 de febrero de 2009)<<<
+      base     : ''
+      contra   : "''' '''"
+    [anexo] DIFIERE
+    similitud: 98.44%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [replace] pos 218
+      contexto: ...presentarán a la población del Estado y <<<
+      base     : 'de'
+      contra   : 'a'
+    [delete] pos 418
+      contexto: ...resupuesto del Estado. 3. Las demás que <<<
+      base     : 'estab'
+      contra   : ''
+    [replace] pos 425
+      contexto: ...sto del Estado. 3. Las demás que estable<<<
+      base     : 'zc'
+      contra   : ' '
+    [replace] pos 428
+      contexto: ... del Estado. 3. Las demás que establezca<<<
+      base     : 'n'
+      contra   : 'tribuya'
+    [replace] pos 770
+      contexto: ...o les sean aplicables. Los legisladores <<<
+      base     : 'o'
+      contra   : 'y'
+    [delete] pos 850
+      contexto: ...o elegidas por un período de cuatro años<<<
+      base     : ','
+      contra   : ''
+    [insert] pos 989
+      contexto: ... funcionamiento del Consejo Legislativo.<<<
+      base     : ''
+      contra   : " '''"
+
+  Art. 174  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 98.24%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [delete] pos 13
+      contexto: ...El gobierno y<<<
+      base     : ' la'
+      contra   : ''
+    [insert] pos 454
+      contexto: ...or una sola vez, para un nuevo período. <<<
+      base     : ''
+      contra   : "'''"
+    [insert] pos 504
+      contexto: ...nda Nº 1 de fecha 15 de febrero de 2009)<<<
+      base     : ''
+      contra   : "''' '''"
+    [anexo] DIFIERE
+    similitud: 98.5%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [delete] pos 13
+      contexto: ...El gobierno y<<<
+      base     : ' la'
+      contra   : ''
+    [insert] pos 397
+      contexto: ...otan, y podrá ser reelegido o reelegida.<<<
+      base     : ''
+      contra   : " '''"
+
+  Art. 192  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 94.58%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [replace] pos 150
+      contexto: ... ser reelegidos o reelegidas por dos per<<<
+      base     : 'í'
+      contra   : 'i'
+    [insert] pos 182
+      contexto: ... dos períodos consecutivos como máximo. <<<
+      base     : ''
+      contra   : "'''"
+    [insert] pos 232
+      contexto: ...nda Nº 1 de fecha 15 de febrero de 2009)<<<
+      base     : ''
+      contra   : "'''"
+    [replace] pos 233
+      contexto: ...da Nº 1 de fecha 15 de febrero de 2009) <<<
+      base     : '### '
+      contra   : '==='
+    [replace] pos 245
+      contexto: ...echa 15 de febrero de 2009) ### Sección <<<
+      base     : 's'
+      contra   : 'S'
+    [replace] pos 254
+      contexto: ...e febrero de 2009) ### Sección segunda: <<<
+      base     : 'd'
+      contra   : 'D'
+    [replace] pos 260
+      contexto: ...ero de 2009) ### Sección segunda: de la <<<
+      base     : 'o'
+      contra   : 'O'
+    [insert] pos 296
+      contexto: ... la organización de la Asamblea Nacional<<<
+      base     : ''
+      contra   : "=== '''"
+    [anexo] DIFIERE
+    similitud: 96.86%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [insert] pos 139
+      contexto: ...s, pudiendo ser reelegidos o reelegidas.<<<
+      base     : ''
+      contra   : " '''"
+
+  Art. 230  (base: 2, contra: 2)
+    [cuerpo] DIFIERE
+    similitud: 95.48%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [replace] pos 173
+      contexto: ...or una sola vez, para un nuevo período. <<<
+      base     : '### '
+      contra   : "'''"
+    [replace] pos 192
+      contexto: ...ra un nuevo período. ### (Ver Enmienda N<<<
+      base     : '°'
+      contra   : 'º'
+    [insert] pos 227
+      contexto: ...nda N° 1 de fecha 15 de febrero de 2009)<<<
+      base     : ''
+      contra   : "''' '''"
+    [anexo] DIFIERE
+    similitud: 90.83%
+    [insert] pos 0
+      contexto: ...<<<
+      base     : ''
+      contra   : "'''. "
+    [insert] pos 103
+      contexto: ...enta de la República puede ser reelegido<<<
+      base     : ''
+      contra   : '.'
+    [replace] pos 104
+      contexto: ...nta de la República puede ser reelegido <<<
+      base     : 'o reelegida.'
+      contra   : "'''"
+
+==============================================================================
+RESUMEN: 2 idénticos, 26 con diferencias, 1 ausentes
+==============================================================================
+
+Recordatorio: 'IDÉNTICO' significa idéntico TRAS normalizar espacios,
+énfasis de Markdown, comillas y guiones. No significa idéntico byte a
+byte en el PDF original. Toda diferencia de letras, tildes o puntuación
+sustantiva aparece arriba como DIFIERE.
+ERROR conda.cli.main_run:execute(148): `conda run python herramientas/cotejar.py --base fuentes/go-5908-2009/texto.md --contra /private/tmp/claude-501/-Users-marios-agent-code-venlean/e35abc7e-ebe2-4050-8016-19f843680b63/scratchpad/cotejo/tsj.md /private/tmp/claude-501/-Users-marios-agent-code-venlean/e35abc7e-ebe2-4050-8016-19f843680b63/scratchpad/cotejo/faolex.md /private/tmp/claude-501/-Users-marios-agent-code-venlean/e35abc7e-ebe2-4050-8016-19f843680b63/scratchpad/cotejo/wikisource.txt --articulos 160 162 174 192 230` failed. (See above for error)
