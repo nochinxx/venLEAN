@@ -1,4 +1,4 @@
-# Caso 001 — La reelección indefinida es la supresión de cinco palabras
+# Caso 001 — La reelección indefinida es la supresión de once palabras
 
 | Campo | Valor |
 |---|---|
@@ -13,15 +13,15 @@
 
 ## El hallazgo
 
-La Enmienda Nº 1 de 2009 no reescribió el Artículo 230. Le **quitó cinco
-palabras y una coma**:
+La Enmienda Nº 1 de 2009 no reescribió el Artículo 230. Le quitó **once palabras**:
 
 | | Texto |
 |---|---|
 | **1999** | El período presidencial es de seis años. El Presidente o Presidenta de la República puede ser reelegido o reelegida**, de inmediato y por una sola vez, para un nuevo período**. |
 | **2009** | El período presidencial es de seis años. El Presidente o Presidenta de la República puede ser reelegido o reelegida. |
 
-Eso es, textualmente, toda la reelección presidencial indefinida.
+Eso es, textualmente, toda la reelección presidencial indefinida: **11 palabras,
+56 caracteres**, de un documento de 220.582.
 
 El **período de seis años no cambió**. Lo único que se tocó fue el límite al
 número de reelecciones.
@@ -38,7 +38,7 @@ theorem hubo_supresion : suprimido ≠ ""
 ```
 
 Tomadas juntas: las dos redacciones comparten **exactamente** el mismo prefijo y
-el mismo sufijo, y difieren **exactamente** en `suprimido`. No es un parecido
+el mismo sufijo, y difieren **exactamente** en `suprimido` — 11 palabras, 56 caracteres. No es un parecido
 aproximado ni una comparación por similitud — es igualdad de cadenas comprobada
 por el núcleo de Lean.
 

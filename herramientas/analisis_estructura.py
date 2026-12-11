@@ -42,8 +42,12 @@ ENMENDADOS = [160, 162, 174, 192, 230]
 CORTE_FINAL = re.compile(
     r"DISPOSICI[ÓO]N(?:ES)?\s+(?:DEROGATORIA|TRANSITORIAS|FINAL)", re.IGNORECASE)
 
-PAT_TITULO = re.compile(r"T[ÍI]TULO\s+([IVXLC]+)", re.IGNORECASE)
-PAT_CAPITULO = re.compile(r"Cap[íi]tulo\s+([IVXLC]+)", re.IGNORECASE)
+# Sin IGNORECASE y con \\b final: con IGNORECASE y sin \\b, "[IVXLC]+" casaba
+# dentro de palabras en prosa ("título civil" -> "C"), y eso reasignaba
+# artículos a títulos que no son los suyos.
+ROMANO = r"(I{1,3}|IV|VI{0,3}|IX|XI{0,2})"
+PAT_TITULO = re.compile(r"T[ÍI]TULO\s+" + ROMANO + r"\b")
+PAT_CAPITULO = re.compile(r"Cap[íi]tulo\s+" + ROMANO + r"\b")
 
 
 # --------------------------------------------------------------------------
@@ -207,8 +211,15 @@ def main() -> int:
     for n in range(1, TOTAL + 1):
         t = arts[n]["titulo"] or "?"
         por_titulo.setdefault(t, []).append(len(arts[n]["texto"]))
+    rangos_t = {}
+    for n in range(1, TOTAL + 1):
+        t = arts[n]["titulo"] or "?"
+        rangos_t.setdefault(t, []).append(n)
     R["por_titulo"] = {t: {"n": len(v), "mediana": float(np.median(v)),
-                           "media": float(np.mean(v)), "max": int(max(v))}
+                           "media": float(np.mean(v)), "max": int(max(v)),
+                           "chars": int(sum(v)),
+                           "frac_chars": float(sum(v) / L.sum()),
+                           "rango": [min(rangos_t[t]), max(rangos_t[t])]}
                        for t, v in por_titulo.items()}
     # ANOVA de Kruskal-Wallis entre títulos con >= 5 artículos.
     grupos = [v for v in por_titulo.values() if len(v) >= 5]
@@ -238,7 +249,7 @@ def main() -> int:
         "de acuerdo con la ley": re.compile(r"de acuerdo con (?:la|las) ley(?:es)?", re.IGNORECASE),
         "que establezca la ley": re.compile(r"que (?:establezca|determine|disponga|se.ale|fije)\s+la ley", re.IGNORECASE),
         "en los terminos": re.compile(r"en los t[ée]rminos", re.IGNORECASE),
-        "ley (cualquiera)": re.compile(r"\bleyes?\b", re.IGNORECASE),
+        "ley/leyes": re.compile(r"\bley(?:es)?\b", re.IGNORECASE),
         "reglamento": re.compile(r"\breglamentos?\b", re.IGNORECASE),
         "tratados": re.compile(r"\btratados?\b", re.IGNORECASE),
     }
@@ -250,7 +261,7 @@ def main() -> int:
         R["remisiones"][k] = {"ocurrencias": ocur, "articulos": cubre}
 
     # Artículos autocontenidos: ni número de artículo, ni "ley", ni "Constitución".
-    pat_abierto = re.compile(r"\bleyes?\b|\bConstituci[óo]n\b|art[íi]culos?\s+\d+|\breglamento",
+    pat_abierto = re.compile(r"\bley(?:es)?\b|\bConstituci[óo]n\b|art[íi]culos?\s+\d+|\breglamento",
                              re.IGNORECASE)
     autocont = [n for n in range(1, TOTAL + 1) if not pat_abierto.search(arts[n]["texto"])]
 
@@ -270,7 +281,7 @@ def main() -> int:
 
     # Razón remisión/referencia.
     R["grafo"]["razon_ley_sobre_numero"] = (
-        R["remisiones"]["ley (cualquiera)"]["ocurrencias"] / max(1, len(aristas)))
+        R["remisiones"]["ley/leyes"]["ocurrencias"] / max(1, len(aristas)))
 
     # ---------------- 3. Léxico ----------------
     toks = palabras(cuerpo_todo)

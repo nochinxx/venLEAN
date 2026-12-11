@@ -89,6 +89,21 @@ theorem la_enmienda_cambia_el_texto : texto1999 ≠ texto2009 := by
   intro h
   simp [texto1999, texto2009] at h
 
+/--
+**La medida exacta de lo suprimido: 56 caracteres.**
+
+Este enunciado existe por una razón concreta. El proyecto afirmó durante un
+tiempo que la enmienda quitó "cinco palabras", y lo repitió en seis archivos
+incluido el título de un Caso. Eran **once**. El error se propagó porque era
+prosa: nadie lo comprobaba al escribirlo.
+
+Ahora el recuento es un teorema. Si alguien vuelve a cambiar la cifra en la
+prosa sin cambiar el texto, el núcleo no lo detecta — pero si cambia la cadena,
+esto rompe. Ver `Analisis/README.md`, fe de erratas.
+-/
+theorem longitud_de_lo_suprimido : suprimido.length = 56 := by
+  rfl
+
 /-- Lo suprimido no es vacío: hubo una supresión real. -/
 theorem hubo_supresion : suprimido ≠ "" := by
   intro h
@@ -99,7 +114,7 @@ theorem hubo_supresion : suprimido ≠ "" := by
 
 Tomadas juntas, `descomposicion_1999` y `descomposicion_2009` dicen que la
 Enmienda Nº 1 modificó el Artículo 230 **únicamente** suprimiendo la cadena
-`suprimido`. No reescribió el artículo: le quitó cinco palabras.
+`suprimido`. No reescribió el artículo: le quitó **11 palabras, 56 caracteres**.
 
 La reelección presidencial indefinida es, textualmente, esa supresión.
 
@@ -129,5 +144,6 @@ etiqueta está mal puesta. Es comprobación, no adorno: déjela en su sitio.
 #print axioms descomposicion_2009
 #print axioms la_enmienda_cambia_el_texto
 #print axioms hubo_supresion
+#print axioms longitud_de_lo_suprimido
 
 end VenLEAN.Const.Art230

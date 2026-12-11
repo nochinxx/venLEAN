@@ -1,0 +1,410 @@
+{
+ "poblaciones": {
+  "listas_n": 33,
+  "prosa_n": 317,
+  "listas_chars": 52700,
+  "prosa_chars": 167533,
+  "listas_frac_texto": 0.2392920225397647,
+  "listas_mediana": 1185.0,
+  "prosa_mediana": 450.0,
+  "listas_max": 5243,
+  "prosa_max": 1651,
+  "mw_p": 1.0217709904243857e-14,
+  "shapiro_log_prosa_p": 0.11035337168981217,
+  "shapiro_log_listas_p": 0.7406155364925304,
+  "asimetria_prosa": 1.201836722038104,
+  "asimetria_listas": 1.6378188519534647,
+  "top10_largos_son_lista": 10,
+  "listas": [
+   21,
+   32,
+   33,
+   44,
+   46,
+   49,
+   89,
+   156,
+   162,
+   164,
+   167,
+   168,
+   178,
+   179,
+   183,
+   184,
+   187,
+   188,
+   189,
+   196,
+   204,
+   236,
+   239,
+   263,
+   266,
+   281,
+   285,
+   289,
+   293,
+   332,
+   336,
+   341,
+   343
+  ],
+  "items_enumerados": 265
+ },
+ "nominal": {
+  "Asamblea Nacional": {
+   "ocurrencias": 126,
+   "articulos": 82
+  },
+  "Presidente/a de la República": {
+   "ocurrencias": 68,
+   "articulos": 46
+  },
+  "Tribunal Supremo de Justicia": {
+   "ocurrencias": 38,
+   "articulos": 33
+  },
+  "Consejo Nacional Electoral": {
+   "ocurrencias": 8,
+   "articulos": 4
+  },
+  "Ministerio Público": {
+   "ocurrencias": 9,
+   "articulos": 8
+  },
+  "Defensoría del Pueblo": {
+   "ocurrencias": 14,
+   "articulos": 9
+  },
+  "Contraloría General": {
+   "ocurrencias": 17,
+   "articulos": 12
+  },
+  "Banco Central de Venezuela": {
+   "ocurrencias": 12,
+   "articulos": 3
+  },
+  "Fuerza Armada Nacional": {
+   "ocurrencias": 15,
+   "articulos": 11
+  },
+  "Consejo Moral Republicano": {
+   "ocurrencias": 12,
+   "articulos": 9
+  },
+  "Poder Ciudadano": {
+   "ocurrencias": 20,
+   "articulos": 12
+  },
+  "Procuraduría General": {
+   "ocurrencias": 10,
+   "articulos": 9
+  },
+  "Consejo Federal de Gobierno": {
+   "ocurrencias": 6,
+   "articulos": 3
+  },
+  "Consejo de Estado": {
+   "ocurrencias": 3,
+   "articulos": 3
+  },
+  "Vicepresidente/a Ejecutivo/a": {
+   "ocurrencias": 31,
+   "articulos": 21
+  },
+  "Gobernador/a de Estado": {
+   "ocurrencias": 9,
+   "articulos": 5
+  },
+  "Alcalde/sa": {
+   "ocurrencias": 19,
+   "articulos": 8
+  },
+  "Consejo Legislativo": {
+   "ocurrencias": 11,
+   "articulos": 8
+  },
+  "Concejo Municipal": {
+   "ocurrencias": 1,
+   "articulos": 1
+  }
+ },
+ "nominal_total_ocurrencias": 429,
+ "nominal_articulos_con_alguna": 150,
+ "nominal_aristas": 287,
+ "formulas": {
+  "n=3": {
+   "ngramas_distintos": 24552,
+   "repetidos": 3364,
+   "cobertura_tokens": 0.5974492545356566,
+   "top5": [
+    [
+     "de la república",
+     145
+    ],
+    [
+     "la asamblea nacional",
+     130
+    ],
+    [
+     "presidente o presidenta",
+     83
+    ],
+    [
+     "presidenta de la",
+     72
+    ],
+    [
+     "o presidenta de",
+     70
+    ]
+   ]
+  },
+  "n=4": {
+   "ngramas_distintos": 28673,
+   "repetidos": 2183,
+   "cobertura_tokens": 0.4094365606849889,
+   "top5": [
+    [
+     "presidente o presidenta de",
+     70
+    ],
+    [
+     "o presidenta de la",
+     69
+    ],
+    [
+     "presidenta de la república",
+     68
+    ],
+    [
+     "de la asamblea nacional",
+     51
+    ],
+    [
+     "el presidente o presidenta",
+     47
+    ]
+   ]
+  },
+  "n=5": {
+   "ngramas_distintos": 30695,
+   "repetidos": 1421,
+   "cobertura_tokens": 0.2806418777318723,
+   "top5": [
+    [
+     "presidente o presidenta de la",
+     69
+    ],
+    [
+     "o presidenta de la república",
+     65
+    ],
+    [
+     "el presidente o presidenta de",
+     39
+    ],
+    [
+     "de conformidad con la ley",
+     35
+    ],
+    [
+     "vicepresidente ejecutivo o vicepresidenta ejecutiva",
+     29
+    ]
+   ]
+  },
+  "n=6": {
+   "ngramas_distintos": 31755,
+   "repetidos": 951,
+   "cobertura_tokens": 0.19864079995209868,
+   "top5": [
+    [
+     "presidente o presidenta de la república",
+     65
+    ],
+    [
+     "el presidente o presidenta de la",
+     39
+    ],
+    [
+     "del presidente o presidenta de la",
+     21
+    ],
+    [
+     "en esta constitución y en la",
+     15
+    ],
+    [
+     "esta constitución y en la ley",
+     15
+    ]
+   ]
+  },
+  "n=8": {
+   "ngramas_distintos": 32747,
+   "repetidos": 475,
+   "cobertura_tokens": 0.10415543979402431,
+   "top5": [
+    [
+     "por el presidente o presidenta de la república",
+     10
+    ],
+    [
+     "presidente o presidenta de la república en consejo",
+     7
+    ],
+    [
+     "o presidenta de la república en consejo de",
+     7
+    ],
+    [
+     "presidenta de la república en consejo de ministros",
+     7
+    ],
+    [
+     "de las dos terceras partes de sus integrantes",
+     7
+    ]
+   ]
+  }
+ },
+ "dobletes": {
+  "total": 378,
+  "distintos": 91,
+  "articulos_con_doblete": 142,
+  "chars_femenino": 3301,
+  "chars_femenino_mas_o": 4435,
+  "frac_documento": 0.020105901660153594,
+  "chars_total_dobletes": 7669,
+  "top15": [
+   [
+    "Presidente o Presidenta",
+    83
+   ],
+   [
+    "los o las",
+    23
+   ],
+   [
+    "Ministros o Ministras",
+    20
+   ],
+   [
+    "funcionarios o funcionarias",
+    14
+   ],
+   [
+    "diputados o diputadas",
+    13
+   ],
+   [
+    "designado o designada",
+    12
+   ],
+   [
+    "Contralor o Contralora",
+    9
+   ],
+   [
+    "Defensor o Defensora",
+    8
+   ],
+   [
+    "elegidos o elegidas",
+    8
+   ],
+   [
+    "Los o las",
+    8
+   ],
+   [
+    "extranjeros o extranjeras",
+    7
+   ],
+   [
+    "Procurador o Procuradora",
+    7
+   ],
+   [
+    "Alcalde o Alcaldesa",
+    7
+   ],
+   [
+    "Gobernador o Gobernadora",
+    7
+   ],
+   [
+    "Ministro o Ministra",
+    7
+   ]
+  ],
+  "lzma_con": 51164,
+  "lzma_sin": 50752,
+  "chars_ahorrados": 4435,
+  "lzma_ahorrados": 412,
+  "coste_comprimido_por_char": 0.09289740698985344
+ },
+ "orden": {
+  "autocorr_lag1_log": 0.10384876902633713,
+  "nulo_media": -0.0026219584792593247,
+  "nulo_sd": 0.05329753268937011,
+  "p_una_cola": 0.024,
+  "spearman_num_vs_long": 0.059694570557480064,
+  "spearman_p": 0.26537290687501464
+ },
+ "enmienda_diff": {
+  "160": {
+   "borrado": [
+    "reelegida, de inmediato y por una sola vez, para un nuevo período. (Ver Enmienda Nº 1 de fecha 15 de febrero de 2009)"
+   ],
+   "insertado": [
+    "reelegida."
+   ],
+   "palabras_1999": 84,
+   "palabras_2009": 62
+  },
+  "162": {
+   "borrado": [
+    "reelegidas por dos períodos consecutivos como máximo.",
+    "(Ver Enmienda Nº 1 de fecha 15 de febrero de 2009)"
+   ],
+   "insertado": [
+    "reelegidas."
+   ],
+   "palabras_1999": 168,
+   "palabras_2009": 151
+  },
+  "174": {
+   "borrado": [
+    "reelegida, de inmediato y por una sola vez, para un nuevo período. (Ver Enmienda Nº 1 de fecha 15 de febrero de 2009)"
+   ],
+   "insertado": [
+    "reelegida."
+   ],
+   "palabras_1999": 87,
+   "palabras_2009": 65
+  },
+  "192": {
+   "borrado": [
+    "reelegidas por dos períodos consecutivos como máximo. (Ver Enmienda Nº 1 de fecha 15 de febrero de 2009) Sección segunda: de la organización de la Asamblea Nacional"
+   ],
+   "insertado": [
+    "reelegidas."
+   ],
+   "palabras_1999": 48,
+   "palabras_2009": 22
+  },
+  "230": {
+   "borrado": [
+    "reelegida, de inmediato y por una sola vez, para un nuevo período. (Ver Enmienda N° 1 de fecha 15 de febrero de 2009)"
+   ],
+   "insertado": [
+    "reelegida."
+   ],
+   "palabras_1999": 41,
+   "palabras_2009": 19
+  }
+ }
+}

@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import unicodedata
 from pathlib import Path
@@ -47,7 +48,12 @@ def sin_tildes(t: str) -> str:
 
 
 def sin_puntuacion(t: str) -> str:
-    return "".join(c for c in t if c not in PUNTUACION)
+    # Hay que recolapsar espacios después de quitar puntuación. Si no, "- "
+    # pierde el guion y deja el espacio sobrante, las cadenas no coinciden, y
+    # el artículo cae a SUSTANTIVA saltándose la categoría PUNTUACION — que por
+    # eso no se asignaba nunca a nadie.
+    limpio = "".join(c for c in t if c not in PUNTUACION)
+    return re.sub(r"\s+", " ", limpio).strip()
 
 
 def clasificar(a: str, b: str) -> str:

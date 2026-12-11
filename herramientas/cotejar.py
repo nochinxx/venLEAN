@@ -65,6 +65,9 @@ def normalizar(texto: str) -> str:
     t = re.sub(r"(\*\*|__|\*|_)", "", t)
     # Imágenes/enlaces de Markdown que mete el extractor.
     t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", t)
+    # Viñetas de lista que `pymupdf4llm` emite de forma distinta según el PDF.
+    # No son texto del documento. Causaban 29 de los 47 "sin resolver".
+    t = re.sub(r"^[ \t]*[-*+][ \t]+", " ", t, flags=re.MULTILINE)
     # Marcadores de encabezado de Markdown (#, ##, ...) que el extractor
     # intercala según el tamaño de letra del PDF. No son texto del documento.
     t = re.sub(r"(?:^|\s)#{1,6}(?=\s|$)", " ", t, flags=re.MULTILINE)
@@ -73,6 +76,23 @@ def normalizar(texto: str) -> str:
     # Espacios.
     t = re.sub(r"\s+", " ", t)
     return t.strip()
+
+
+# Un artículo termina donde empieza el siguiente encabezado de artículo — pero
+# entre medias puede haber un TÍTULO, Capítulo, Sección o DISPOSICIÓN, que NO
+# son parte del artículo anterior. Sin recortarlos, 57 de los 350 artículos
+# arrastraban un encabezado ajeno, y 33 de los 38 veredictos "sólo difieren
+# mayúsculas" eran artefactos de comparar `Capítulo II` contra `capítulo II`.
+CORTE_ESTRUCTURA = re.compile(
+    r"(?:T[ÍI]TULO\s+[IVXLC]+|Cap[íi]tulo\s+[IVXLC]+|Secci[óo]n\s+\w+"
+    r"|DISPOSICI[ÓO]N(?:ES)?\s+(?:DEROGATORIA|TRANSITORIAS|FINAL))",
+    re.IGNORECASE)
+
+
+def recortar_estructura(cuerpo: str) -> str:
+    """Corta el cuerpo del artículo donde empieza un encabezado estructural."""
+    m = CORTE_ESTRUCTURA.search(cuerpo)
+    return cuerpo[:m.start()].strip() if m else cuerpo
 
 
 def extraer_articulos(ruta: Path, numeros: set[int]) -> dict[int, list[str]]:
@@ -96,6 +116,7 @@ def extraer_articulos(ruta: Path, numeros: set[int]) -> dict[int, list[str]]:
         cuerpo = normalizar(texto[m.end():fin])
         # Algunos documentos separan el punto del encabezado: "**_Artículo 1_** ."
         cuerpo = cuerpo.lstrip(". ").strip()
+        cuerpo = recortar_estructura(cuerpo)
         if cuerpo:
             resultado[num].append(cuerpo)
 

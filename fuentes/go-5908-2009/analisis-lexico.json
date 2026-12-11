@@ -1,0 +1,169 @@
+{
+ "heaps_por_tamano": {
+  "2000": {
+   "beta": 0.8271,
+   "K": 1.283,
+   "r2": 0.99936,
+   "tipos": 698
+  },
+  "5000": {
+   "beta": 0.8141,
+   "K": 1.383,
+   "r2": 0.99932,
+   "tipos": 1357
+  },
+  "10000": {
+   "beta": 0.7964,
+   "K": 1.539,
+   "r2": 0.9987,
+   "tipos": 2161
+  },
+  "20000": {
+   "beta": 0.7753,
+   "K": 1.756,
+   "r2": 0.99758,
+   "tipos": 3211
+  },
+  "33402": {
+   "beta": 0.7547,
+   "K": 2.006,
+   "r2": 0.99567,
+   "tipos": 4100
+  }
+ },
+ "listas_vs_prosa": {
+  "tokens_listas": 7866,
+  "tokens_prosa": 25536,
+  "a_pozo_igualado": {
+   "P": 7866,
+   "N": 3933,
+   "remuestreos": 400,
+   "ttr_listas": [
+    0.2902,
+    0.0042
+   ],
+   "ttr_prosa": [
+    0.3073,
+    0.0052
+   ],
+   "hapax_listas": 0.6315,
+   "hapax_prosa": 0.6572,
+   "cohen_d": -3.65
+  },
+  "b_bloques_de_articulos": {
+   "N": 3000,
+   "remuestreos": 500,
+   "ttr_listas": [
+    0.3035,
+    0.0131
+   ],
+   "ttr_prosa": [
+    0.3203,
+    0.0099
+   ],
+   "hapax_listas": 0.6406,
+   "hapax_prosa": 0.6576,
+   "cohen_d": -1.45,
+   "mw_p": 1.4928551784908368e-80
+  },
+  "long_palabra_listas": 5.479,
+  "long_palabra_prosa": 5.474
+ },
+ "bits_por_char": {
+  "0.05": {
+   "chars": 11029,
+   "bits_por_char": 3.061
+  },
+  "0.1": {
+   "chars": 22058,
+   "bits_por_char": 2.6563
+  },
+  "0.25": {
+   "chars": 55145,
+   "bits_por_char": 2.3055
+  },
+  "0.5": {
+   "chars": 110291,
+   "bits_por_char": 2.1029
+  },
+  "1.0": {
+   "chars": 220582,
+   "bits_por_char": 1.8556
+  }
+ },
+ "nulos_bits_por_char": {
+  "texto": 1.8556,
+  "palabras_permutadas": 2.2899,
+  "caracteres_permutados": 4.4373
+ },
+ "reeleccion": {
+  "articulos": [
+   160,
+   162,
+   174,
+   192,
+   230,
+   273
+  ],
+  "n": 6,
+  "enmendados": [
+   160,
+   162,
+   174,
+   192,
+   230
+  ],
+  "no_enmendados": [
+   273
+  ],
+  "detalle": [
+   {
+    "art": 160,
+    "enmendado_2009": true,
+    "frases": [
+     "El Gobernador o Gobernadora podrá ser reelegido o reelegida, de inmediato y por una sola vez, para un nuevo período."
+    ]
+   },
+   {
+    "art": 162,
+    "enmendado_2009": true,
+    "frases": [
+     "Los legisladores o legisladoras estadales serán elegidos o elegidas por un período de cuatro años, pudiendo ser reelegidos o reelegidas por dos períodos consecutivos como máximo."
+    ]
+   },
+   {
+    "art": 174,
+    "enmendado_2009": true,
+    "frases": [
+     "El Alcalde o Alcaldesa será elegido o elegida por un período de cuatro años por mayoría de las personas que votan, y podrá ser reelegido o reelegida, de inmediato y por una sola vez, para un nuevo per"
+    ]
+   },
+   {
+    "art": 192,
+    "enmendado_2009": true,
+    "frases": [
+     "Los diputados o diputadas a la Asamblea Nacional durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas por dos períodos consecutivos como máximo."
+    ]
+   },
+   {
+    "art": 230,
+    "enmendado_2009": true,
+    "frases": [
+     "El Presidente o Presidenta de la República puede ser reelegido o reelegida, de inmediato y por una sola vez, para un nuevo período."
+    ]
+   },
+   {
+    "art": 273,
+    "enmendado_2009": false,
+    "frases": [
+     "Los órganos del Poder Ciudadano son la Defensoría del Pueblo, el Ministerio Público y la Contraloría General de la República, uno o una de cuyos o cuyas titulares será designado o designada por el Con"
+    ]
+   }
+  ],
+  "prohibicion_expresa": [],
+  "unico_periodo": [
+   264,
+   280
+  ]
+ }
+}

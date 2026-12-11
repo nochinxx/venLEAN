@@ -105,7 +105,8 @@ Artículo 2 ordena.
 | **Art. 230** | "El período presidencial es de seis años. El Presidente o Presidenta de la República puede ser reelegido o reelegida, **de inmediato y por una sola vez, para un nuevo período**." | "El período presidencial es de seis años. El Presidente o Presidenta de la República **puede ser reelegido o reelegida**." |
 
 La supresión de *de inmediato y por una sola vez, para un nuevo período* es la
-totalidad de la reelección presidencial indefinida: cinco palabras eliminadas.
+totalidad de la reelección presidencial indefinida: **11 palabras y 56
+caracteres** eliminados.
 
 **Por qué importa para el diseño:** quien lee el documento oficial tiene que
 aplicar el reemplazo por su cuenta. Dos artículos con el mismo número coexisten en

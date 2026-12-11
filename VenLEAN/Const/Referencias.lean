@@ -13,13 +13,26 @@ Nadie revisa a mano 350 artículos buscando referencias rotas.
 Extraído con `herramientas/referencias.py` del texto cotejado
 `fuentes/go-5908-2009/cebm-texto.md`.
 
-Cobertura comprobada: el texto contiene **17** ocurrencias del patrón
-`artículo <número>` en prosa (minúscula inicial, para distinguirlas de los 357
-encabezados en mayúscula). La herramienta encontró las 17. No se escapó ninguna.
+El texto contiene **17** ocurrencias del patrón `artículo <número>` en prosa, y
+la herramienta encontró las 17.
+
+⚠ **Eso no es cobertura.** Contar las ocurrencias del patrón X con el patrón X y
+celebrar "17 de 17" mide la coherencia de una expresión regular consigo misma.
+La cobertura real es menor: existen al menos **dos referencias más** que el
+patrón no puede ver, y están abajo en `refsNoNumericas`.
 
 ## El resultado, por adelantado
 
-**Cero referencias rotas.**
+**Cero referencias rotas** — pero léase con la cautela que merece.
+
+Observar 0 fallos en 17 intentos solo descarta, al 95 % de confianza, tasas de
+rotura superiores al **16 %**. Sobre las 3 referencias del cuerpo, la cota sube
+al **63 %**. No es evidencia de que el texto esté bien referenciado: es
+evidencia de que **casi no se referencia por número**.
+
+chiLEAN pudo informar 8 referencias rotas en Chile porque el texto chileno sí
+usa referencias numéricas. Aquí esta comprobación es casi vacía, y decirlo
+importa: es el tipo de cifra que se puede exhibir como logro sin serlo.
 
 Y una observación estructural más interesante que el propio recuento: la CRBV de
 1999 **casi no usa referencias numéricas**. Solo 3 en 350 artículos; las otras 14
@@ -66,8 +79,31 @@ def refsEnTransitorias : List Ref :=
   , { desde := 0, hacia := 164 }, { desde := 0, hacia := 105 }
   , { desde := 0, hacia := 113 }, { desde := 0, hacia := 113 } ]
 
+/--
+**Referencias que NO son numéricas**, y que por tanto la herramienta no ve.
+
+Las encontró una revisión adversarial (`Analisis/revision-adversarial.md`). La
+primera es la importante:
+
+  - **Art. 205 → "el artículo anterior"** — referencia **posicional**. Su
+    destino depende del ORDEN del articulado, no de un número. Es la única
+    referencia del texto que una renumeración rompería en silencio, y es
+    invisible para cualquier patrón que busque dígitos.
+  - **Disposición Transitoria Decimoséptima → "artículo uno"**, escrito en
+    palabras.
+
+Que `referencias.py` informe "17 de 17" es coherencia de una expresión regular
+consigo misma, no cobertura de referencias. Estas dos lo demuestran.
+-/
+def refsNoNumericas : List Ref :=
+  [ { desde := 205, hacia := 204 }   -- "el artículo anterior"
+  , { desde := 0,   hacia := 1 } ]   -- "artículo uno", en Transitoria Decimoséptima
+
 /-- Todas las referencias numéricas del texto. -/
 def todas : List Ref := refsEnArticulos ++ refsEnTransitorias
+
+/-- Todas las referencias, numéricas y no numéricas. -/
+def todasIncluidasNoNumericas : List Ref := todas ++ refsNoNumericas
 
 /-- Una referencia resuelve si su destino es un artículo que existe. -/
 def resuelve (r : Ref) : Bool := 1 ≤ r.hacia && r.hacia ≤ totalArticulos
@@ -94,6 +130,18 @@ theorem solo_tres_en_articulos : refsEnArticulos.length = 3 := by
 theorem catorce_en_transitorias : refsEnTransitorias.length = 14 := by
   decide
 
+/--
+También resuelven las dos referencias no numéricas. **19**, no 17.
+-/
+theorem tambien_resuelven_las_no_numericas :
+    todasIncluidasNoNumericas.all resuelve = true := by
+  decide
+
+/-- Existe una referencia **posicional**, que una renumeración rompería. -/
+theorem hay_una_referencia_posicional :
+    refsNoNumericas.any (fun r => r.desde == 205 && r.hacia == 204) = true := by
+  decide
+
 /-- El artículo 33 es el más citado del texto. -/
 theorem art33_citado_tres_veces :
     (todas.filter (fun r => r.hacia == 33)).length = 3 := by
@@ -112,7 +160,10 @@ La cadena completa de confianza es:
 
   1. PDF → texto      `pdf-to-md.py`         ← puede fallar
   2. texto → cotejo   `cotejar.py`           ← cotejado contra 2ª edición
-  3. texto → refs     `referencias.py`       ← cobertura comprobada: 17 de 17
+  3. texto → refs     `referencias.py`       ← cobertura NO comprobada: el
+                                                patrón no ve las referencias
+                                                posicionales ni las escritas
+                                                en palabras
   4. refs → Lean      transcripción a mano   ← **Lectura**
   5. propiedades      núcleo de Lean         ← **Lean**
 

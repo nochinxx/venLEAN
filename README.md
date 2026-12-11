@@ -20,7 +20,11 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 > - **Cuerpo completo codificado:** los 350 artículos, cada uno con el veredicto
 >   de su cotejo. Verificado por el núcleo que la numeración va de 1 a 350 **sin
 >   huecos ni repeticiones**.
-> - **Cero referencias cruzadas rotas** en todo el texto.
+> - **Cero referencias cruzadas rotas** entre las 17 numéricas — pero el texto
+>   casi no usa referencias numéricas, así que la comprobación dice menos de lo
+>   que parece. Ver [`Casos/002`](Casos/002-referencias-cruzadas.md).
+> - **La Enmienda de 2009 fue exhaustiva:** agotó los cinco artículos del texto
+>   de 1999 que imponían un límite de reelección. Verificado por el núcleo.
 > - **La cadena de ediciones reproduce el Art. 230**: el texto vigente se deriva
 >   del de 1999 aplicando la Enmienda, no se afirma por separado.
 > - Los otros cuatro artículos enmendados (160, 162, 174, 192) **no** se
@@ -153,7 +157,8 @@ Resultado: en el documento conviven **dos Artículos 230**, y solo la nota al pi
 |---|---|---|
 | **Art. 230** | "El período presidencial es de seis años. El Presidente o Presidenta de la República puede ser reelegido o reelegida, **de inmediato y por una sola vez, para un nuevo período**." | "El período presidencial es de seis años. El Presidente o Presidenta de la República **puede ser reelegido o reelegida**." |
 
-La reelección presidencial indefinida es la supresión de esas cinco palabras:
+La reelección presidencial indefinida es la supresión de esas **11 palabras (56
+caracteres)**:
 *de inmediato y por una sola vez, para un nuevo período*.
 
 Quien lee el documento oficial tiene que resolver ese reemplazo por su cuenta.
@@ -249,10 +254,16 @@ la verificación es público y no depende de la máquina de nadie.
 
 | Caso | Hallazgo | Etiqueta |
 |---|---|---|
-| [001](Casos/001-reeleccion-indefinida.md) | La reelección presidencial indefinida es la supresión de cinco palabras del Art. 230 | **Lean** + Lectura |
+| [001](Casos/001-reeleccion-indefinida.md) | La reelección presidencial indefinida es la supresión de 11 palabras del Art. 230 | **Lean** + Lectura |
 | [002](Casos/002-referencias-cruzadas.md) | El texto casi no se cita a sí mismo: 17 referencias numéricas, **ninguna rota** | **Lean** + Lectura |
 | [003](Casos/003-corpus-completo.md) | Los 350 artículos codificados, numeración completa sin huecos, 260 corroborados por dos ediciones | **Lean** + Lectura |
 | [004](Casos/004-la-no-edicion.md) | El texto vigente se **deriva** de la cadena de ediciones; la reforma rechazada de 2007 ocupa un lugar en ella | **Lean** + Lectura |
+| [005](Casos/005-la-enmienda-fue-exhaustiva.md) | La Enmienda de 2009 **agotó** los cinco límites de reelección del texto; el sexto artículo ya no tenía ninguno | **Lean** + Lectura |
+
+Y una crítica encargada contra el propio proyecto:
+[`Analisis/revision-adversarial.md`](Analisis/revision-adversarial.md) — encontró
+ocho artículos a los que les faltaba texto, un recuento equivocado repetido en
+seis archivos, y dos teoremas sin poder refutatorio. Publicada sin editar.
 
 ---
 

@@ -17,12 +17,19 @@ Uso de la salida: `VenLEAN/Const/Corpus.lean`.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from cotejar import extraer_articulos  # noqa: E402
 from clasificar import clasificar  # noqa: E402
+from referencias import CORTE_FINAL  # noqa: E402
+
+# La nota al pie que el Artículo 2 de la Enmienda ordenó imprimir bajo los cinco
+# artículos enmendados. Es aparato editorial de 2009, NO texto del artículo de
+# 1999, y no debe ir dentro del campo `texto`.
+NOTA_ENMIENDA = re.compile(r"\(\s*Ver\s+Enmienda\s+N[º°]?\s*1[^)]*\)", re.IGNORECASE)
 
 RAIZ = Path(__file__).resolve().parent.parent
 BASE = RAIZ / "fuentes/go-5908-2009/cebm-texto.md"
@@ -31,15 +38,19 @@ SALIDA = RAIZ / "VenLEAN/Const/Corpus.lean"
 TOTAL = 350
 
 # Veredicto del cotejo -> constructor de Lean.
+# Cada veredicto va a su propio constructor. Mapear SUSTANTIVA a "sinResolver"
+# —como hacía la primera versión— borraba el veredicto de la herramienta y hacía
+# pasar un dato incómodo por una limitación técnica. Una revisión adversarial lo
+# señaló como el defecto más grave del repositorio. Ver Analisis/revision-adversarial.md.
 CTOR = {
     "IDENTICO": "Cotejo.identico",
     "TIPOGRAFIA": "Cotejo.tipografia",
     "MAYUSCULAS": "Cotejo.mayusculas",
     "TILDES": "Cotejo.tildes",
     "PUNTUACION": "Cotejo.puntuacion",
-    "SUSTANTIVA": "Cotejo.sinResolver",
-    "AUSENTE": "Cotejo.sinResolver",
-    "SIN_BASE": "Cotejo.sinResolver",
+    "SUSTANTIVA": "Cotejo.difiereSustantiva",
+    "AUSENTE": "Cotejo.ausente",
+    "SIN_BASE": "Cotejo.ausente",
 }
 
 
@@ -55,6 +66,7 @@ def main() -> int:
 
     filas = []
     conteo: dict[str, int] = {}
+    ultimo = max(k for k, v in base.items() if v)
     for n in range(1, TOTAL + 1):
         ab = base.get(n) or []
         ao = otro.get(n) or []
@@ -62,7 +74,27 @@ def main() -> int:
             print(f"AVISO: artículo {n} no se extrajo del texto base", file=sys.stderr)
             continue
         # Primera aparición = cuerpo de 1999.
-        cat = clasificar(ab[0], ao[0]) if ao else "AUSENTE"
+        cuerpo_base = ab[0]
+        cuerpo_otro = ao[0] if ao else ""
+        # El último artículo absorbe el pie del documento: disposición derogatoria,
+        # transitorias, final, firmas y el comienzo de la Enmienda de 2009. Nada de
+        # eso es el artículo. `referencias.py` ya cortaba aquí; el generador no, y
+        # publicaba un Art. 350 de 20.284 caracteres.
+        if n == ultimo:
+            for quien in ("base", "otro"):
+                txt = cuerpo_base if quien == "base" else cuerpo_otro
+                m = CORTE_FINAL.search(txt)
+                if m:
+                    if quien == "base":
+                        cuerpo_base = txt[:m.start()].strip()
+                    else:
+                        cuerpo_otro = txt[:m.start()].strip()
+        # Fuera la nota al pie editorial de 2009.
+        cuerpo_base = NOTA_ENMIENDA.sub("", cuerpo_base).strip()
+        cuerpo_otro = NOTA_ENMIENDA.sub("", cuerpo_otro).strip()
+        ab = [cuerpo_base] + ab[1:]
+        ao = [cuerpo_otro] + ao[1:] if ao else []
+        cat = clasificar(cuerpo_base, cuerpo_otro) if ao else "AUSENTE"
         conteo[cat] = conteo.get(cat, 0) + 1
         if not ab[0].strip():
             print(f"ERROR: artículo {n} con texto vacío", file=sys.stderr)
@@ -125,8 +157,10 @@ inductive Cotejo where
   | tildes
   /-- Solo difiere la puntuación. -/
   | puntuacion
-  /-- El cotejo automático no concluye. NO significa que difieran. -/
-  | sinResolver
+  /-- Las palabras difieren entre las dos ediciones. NO está corroborado. -/
+  | difiereSustantiva
+  /-- El artículo no se extrajo de la segunda edición. Sin corroboración alguna. -/
+  | ausente
   deriving Repr, DecidableEq
 
 /-- Un artículo del cuerpo de 1999. -/
@@ -159,16 +193,15 @@ Se evita `native_decide` a propósito.
 
 set_option maxRecDepth 100000
 
-/-- El cuerpo tiene exactamente {total} artículos. -/
-theorem hay_{total}_articulos : corpus.length = {total} := by
-  rfl
+/--
+Están numerados de 1 a {total}, **sin huecos y sin repeticiones**.
 
-/-- Están numerados de 1 a {total}, **sin huecos y sin repeticiones**. -/
+Este es el único enunciado de este archivo con poder refutatorio real: si la
+extracción se saltara o duplicara un artículo, `numeros` dejaría de ser
+`List.range'` y la compilación **rompería**. Es una comprobación de integridad
+que ninguna revisión humana haría sobre 350 elementos.
+-/
 theorem numeracion_completa : numeros = List.range' 1 {total} := by
-  rfl
-
-/-- {identicos} artículos están corroborados por las dos ediciones. -/
-theorem corroborados_son_{identicos} : corroborados.length = {identicos} := by
   rfl
 
 /-!
@@ -182,9 +215,27 @@ Se deja constancia en vez de disimularlo. Es un límite real de la herramienta, 
 esa comprobación es por tanto **Lectura**, no **Lean**.
 -/
 
-#print axioms hay_{total}_articulos
+/-!
+### Dos enunciados que se borraron, y por qué
+
+Versiones anteriores incluían:
+
+    theorem hay_{total}_articulos    : corpus.length = {total}
+    theorem corroborados_son_{identicos} : corroborados.length = {identicos}
+
+Los dos los **generaba este script a partir del mismo dato que verificaban**.
+Si la extracción hubiera producido 341 artículos, el generador habría escrito
+`corpus.length = 341` y habrían compilado igual. Poder refutatorio: **cero**.
+
+Eran tautologías con nombre variable presentadas como verificación. Las señaló
+una revisión adversarial encargada por el proyecto
+(`Analisis/revision-adversarial.md`) y se eliminaron en vez de reetiquetarse.
+
+Los recuentos siguen publicándose — en la cabecera de este archivo y en
+`fuentes/go-5908-2009/COTEJO.md` — como lo que son: **medidas**, no teoremas.
+-/
+
 #print axioms numeracion_completa
-#print axioms corroborados_son_{identicos}
 
 end VenLEAN.Const.Corpus
 '''

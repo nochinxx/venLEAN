@@ -1,0 +1,216 @@
+{
+ "fuente": "CIDEP — Centro para la Integración y el Derecho Público",
+ "url_base": "https://cidep.online/constituciones",
+ "procedencia": "Recopilación de Leyes y Decretos de Venezuela (1821-1922) y Gaceta Oficial; transcripción electrónica con OCR y revisión manual. La fuente los declara NO OFICIALES, con cambios menores de forma.",
+ "advertencia": "Transcripción, no facsímil. No tiene el estatus del texto vigente cotejado. Ver fuentes/go-5908-2009/COTEJO.md.",
+ "documentos": [
+  {
+   "anio": 1811,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1811.pdf",
+   "bytes": 1047131,
+   "sha256": "473aa2aac66434ee5a83792603f28b085850a6d7e77c82588b0ca3c9cc32bb49",
+   "contexto": "Primera constitución de Hispanoamérica"
+  },
+  {
+   "anio": 1819,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1819.pdf",
+   "bytes": 1001327,
+   "sha256": "6fe2e78a6f0816589d353b86343cffe9e484f96b194f2847f528c02a35c8f9ac",
+   "contexto": "Congreso de Angostura (Bolívar)"
+  },
+  {
+   "anio": 1821,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1821.pdf",
+   "bytes": 965115,
+   "sha256": "f83c1c31bc7b4e5244580be6a7f625b16f2c715ffc1ba9bb321993f47fe1c394",
+   "contexto": "Constitución de Cúcuta (Gran Colombia)"
+  },
+  {
+   "anio": 1830,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1830.pdf",
+   "bytes": 1033186,
+   "sha256": "878d8a2164dd8b7969b271e38a52cf4e39f6a9d45fc65bb8a0f66e146aaf2522",
+   "contexto": "Separación de la Gran Colombia"
+  },
+  {
+   "anio": 1857,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1857.pdf",
+   "bytes": 943713,
+   "sha256": "0e225d66bc864a9ffe1430faae7d37d5f02dde3d9c23c24954e7dc82bb2d56ff",
+   "contexto": "José Tadeo Monagas"
+  },
+  {
+   "anio": 1858,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1858.pdf",
+   "bytes": 952340,
+   "sha256": "8e02868b29b2f53adfb8af4252db246607a23a1f68fa437da1daa5ba06ae1701",
+   "contexto": "Convención de Valencia"
+  },
+  {
+   "anio": 1864,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1864.pdf",
+   "bytes": 939303,
+   "sha256": "9dcc50c132ffcc13c4c493146f6a6589d313320d22be03b85757252a434f3fa5",
+   "contexto": "Funda el federalismo"
+  },
+  {
+   "anio": 1874,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1874.pdf",
+   "bytes": 945451,
+   "sha256": "497f9b22b85406f0135f87425038e8e96a68edc76e894cfc8b381d0afca9327e",
+   "contexto": "Guzmán Blanco"
+  },
+  {
+   "anio": 1881,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1881.pdf",
+   "bytes": 957395,
+   "sha256": "53821a05195485dc9d2203f08af16bee3a2abaeba287cb565b53253d30379e13",
+   "contexto": "Guzmán Blanco, Consejo Federal"
+  },
+  {
+   "anio": 1891,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1891.pdf",
+   "bytes": 952503,
+   "sha256": "b3e12a714da0b26742c1da40524f30c6bed2716c03d543bd02db78f98c4cd98f",
+   "contexto": "Andueza Palacio"
+  },
+  {
+   "anio": 1893,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1893.pdf",
+   "bytes": 979785,
+   "sha256": "2677a90b5e49ca5c3d711df8f7415779b3e8f4a26349fd7ad7368bac21d34386",
+   "contexto": "Crespo, Revolución Legalista"
+  },
+  {
+   "anio": 1901,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1901.pdf",
+   "bytes": 992234,
+   "sha256": "4ec68649aee5a651c262fdc6a024b0b8afbf71bfbd787338d14a6bc3ec7c919d",
+   "contexto": "Cipriano Castro"
+  },
+  {
+   "anio": 1904,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1904.pdf",
+   "bytes": 977935,
+   "sha256": "bda813c64e928d47376cf5b457eef0a3f26afdc0a986cff98c0faf0f10b84968",
+   "contexto": "Castro"
+  },
+  {
+   "anio": 1909,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1909.pdf",
+   "bytes": 993100,
+   "sha256": "ef0626be20c7cd39912190e10484260eb22e7da118ede6e6b8322048f4163583",
+   "contexto": "Inicio del gomecismo"
+  },
+  {
+   "anio": 1914,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1914.pdf",
+   "bytes": 1077093,
+   "sha256": "f4549c4711c51e31a89f6fe27916241d7e7f566b1bc91ee22ba685bfec315a22",
+   "contexto": "Estatuto Constitucional Provisorio y Constitución de junio"
+  },
+  {
+   "anio": 1922,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1922.pdf",
+   "bytes": 987481,
+   "sha256": "1dc29a39cdfa7cb01e34ab488e6395fc72248520fb255729594459fd748e696c",
+   "contexto": "Gómez"
+  },
+  {
+   "anio": 1925,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1925.pdf",
+   "bytes": 1002932,
+   "sha256": "0bc6206fa9501d80a85dbb59f6171be6a12124b0491f94d6135a31dadeb31bf0",
+   "contexto": "Gómez, centralización"
+  },
+  {
+   "anio": 1928,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1928.pdf",
+   "bytes": 1006737,
+   "sha256": "97228216f7c44a4b02da2659b764c6da90bf08dd0136b6e540958358fbf6fef6",
+   "contexto": "Prohibición de propaganda comunista"
+  },
+  {
+   "anio": 1929,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1929.pdf",
+   "bytes": 1008577,
+   "sha256": "1812b9f3a4fe886198948c402b4d9e0d5d778459ba566bd70061bbdfdf3848cd",
+   "contexto": "Reforma gomecista"
+  },
+  {
+   "anio": 1931,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1931.pdf",
+   "bytes": 1009135,
+   "sha256": "9d43c0fbeb3c7d5e247b563f8f5252f829efbfefb03dc3492824f7ed801335ef",
+   "contexto": "Última reforma de Gómez"
+  },
+  {
+   "anio": 1936,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1936.pdf",
+   "bytes": 1030315,
+   "sha256": "29fd325965946b89527f4c8ddf37e5516919093c76b34b54a896961e4e07fc49",
+   "contexto": "López Contreras"
+  },
+  {
+   "anio": 1945,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1945.pdf",
+   "bytes": 1025833,
+   "sha256": "4fcfce47c416ed3323d27e0ad12c52f25f7c841bced32b84e111889f88f9e077",
+   "contexto": "Reforma de Medina Angarita"
+  },
+  {
+   "anio": 1947,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1947.pdf",
+   "bytes": 1122206,
+   "sha256": "f9758d465aa63e54d287a895e2e1d0c6288718a7e1591a534941aec918450485",
+   "contexto": "Primera con sufragio universal"
+  },
+  {
+   "anio": 1953,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1953.pdf",
+   "bytes": 981420,
+   "sha256": "c660dd6adc47fb2b647b5f6d3d64616e84a4dbd49b4ab4c68958b3e469d91c48",
+   "contexto": "Pérez Jiménez"
+  },
+  {
+   "anio": 1961,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1961.pdf",
+   "bytes": 1131441,
+   "sha256": "54260f37ca5411b1cc32a29df89757390d80d132018355a0e19315f0e86d9930",
+   "contexto": "Puntofijismo; vigente 38 años, la más longeva"
+  },
+  {
+   "anio": 1999,
+   "estado": "OK",
+   "url": "https://cidep.online/files/constituciones/1999.pdf",
+   "bytes": 1339326,
+   "sha256": "b2fbf80983fa9cd62efc755958eaceaf617ba4c9e2f813fd2f73c6e78842585b",
+   "contexto": "CRBV, vigente"
+  }
+ ]
+}
