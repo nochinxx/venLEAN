@@ -8,4 +8,5 @@
 
 import VenLEAN.Prueba
 import VenLEAN.Const.Articulo230
+import VenLEAN.Const.Corpus
 import VenLEAN.Const.Referencias

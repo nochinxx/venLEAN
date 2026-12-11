@@ -17,9 +17,10 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 > - La cadena de herramientas compila: Lean **4.36.0**, `lake build` en verde.
 > - **Primer artículo formalizado:** el **230**, con cuatro enunciados
 >   verificados por el núcleo. Ver [`Casos/001-reeleccion-indefinida.md`](Casos/001-reeleccion-indefinida.md).
-> - **Cotejo completo del cuerpo:** 259 de los 350 artículos coinciden
->   exactamente entre dos ediciones oficiales. **Cero referencias cruzadas
->   rotas** — ver [`Casos/002-referencias-cruzadas.md`](Casos/002-referencias-cruzadas.md).
+> - **Cuerpo completo codificado:** los 350 artículos, cada uno con el veredicto
+>   de su cotejo. Verificado por el núcleo que la numeración va de 1 a 350 **sin
+>   huecos ni repeticiones**.
+> - **Cero referencias cruzadas rotas** en todo el texto.
 > - Los otros cuatro artículos enmendados (160, 162, 174, 192) **no** se
 >   codifican todavía: las ediciones oficiales disponibles discrepan entre sí y
 >   no hay facsímil que dirima ([issue #5](https://github.com/nochinxx/venLEAN/issues/5)).
@@ -142,7 +143,10 @@ Artículo 2 — segura, porque el Artículo 2 es explícito, pero interpretació
 Casos/        hallazgos en prosa, cada uno etiquetado Lean o Lectura
 herramientas/ utilidades de cotejo y verificación
 VenLEAN/
-  Const/      el texto como datos, por artículo
+  Const/      el texto como datos
+    Corpus.lean       los 350 artículos (generado)
+    Articulo230.lean  el artículo enmendado, en detalle
+    Referencias.lean  las referencias cruzadas
   Reformas/   cada cambio como un paso replicable, con su cita de Gaceta
 fuentes/      reproducciones oficiales, texto extraído y cotejos
 
@@ -208,6 +212,7 @@ la verificación es público y no depende de la máquina de nadie.
 |---|---|---|
 | [001](Casos/001-reeleccion-indefinida.md) | La reelección presidencial indefinida es la supresión de cinco palabras del Art. 230 | **Lean** + Lectura |
 | [002](Casos/002-referencias-cruzadas.md) | El texto casi no se cita a sí mismo: 17 referencias numéricas, **ninguna rota** | **Lean** + Lectura |
+| [003](Casos/003-corpus-completo.md) | Los 350 artículos codificados, numeración completa sin huecos, 260 corroborados por dos ediciones | **Lean** + Lectura |
 
 ---
 
