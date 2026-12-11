@@ -33,7 +33,7 @@ existen y qué dicen de sí mismos.
 | 1 | Reimpresión "por error del ente emisor" | 24-03-2000 | **G.O. 5.453 Extraordinario** | Texto base |
 | 2 | Reforma constitucional propuesta | 02-12-2007 | — | **Rechazada en referendo — una no-edición** |
 | 3 | Enmienda Nº 1 | 19-02-2009 | **G.O. 5.908 Extraordinario** | Vigente; modifica Arts. 160, 162, 174, 192 y 230 |
-| 4 | Asamblea Nacional Constituyente | 2017 | decretos constituyentes | No se promulgó constitución nueva |
+| 4 | Asamblea Nacional Constituyente | 2017-2020 | decretos constituyentes | No se promulgó constitución nueva. **Enumeración incompleta** |
 
 ### Paso 0→1: el texto base ya son dos documentos
 

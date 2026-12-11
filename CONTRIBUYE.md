@@ -8,13 +8,19 @@ No hace falta saber Lean para hacer la contribución más valiosa.
 
 ---
 
-## Las cuatro formas de ayudar, en orden de utilidad
+## Las cinco formas de ayudar, en orden de utilidad
 
 ### 1. Cuestionar una codificación *(la más valiosa)*
 
-Tome un artículo codificado, abra el texto oficial correspondiente en `fuentes/`,
-y compare. Si la traducción formal dice algo que el artículo no dice — o deja de
-decir algo que el artículo sí dice — eso es un error real.
+Tome un artículo de [`VenLEAN/Const/Corpus.lean`](VenLEAN/Const/Corpus.lean),
+abra el texto oficial correspondiente en `fuentes/`, y compare. Si el texto
+codificado dice algo que el artículo no dice — o deja de decir algo que el
+artículo sí dice — eso es un error real.
+
+Los artículos marcados `Cotejo.sinResolver` son los más probables: el cotejo
+automático no concluyó sobre ellos. Los marcados `Cotejo.identico` están
+corroborados por dos ediciones, pero eso no los hace infalibles: las dos podrían
+compartir el mismo error.
 
 Abra un *issue* con la etiqueta `codificación` e incluya:
 
