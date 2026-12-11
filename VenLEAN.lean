@@ -12,3 +12,4 @@ import VenLEAN.Const.Corpus
 import VenLEAN.Const.Referencias
 import VenLEAN.Const.Reeleccion
 import VenLEAN.Reformas.Cadena
+import VenLEAN.Reformas.Enmienda2009

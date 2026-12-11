@@ -73,12 +73,24 @@ def aplicadas : List Edicion := cadena.filter (·.aplicada)
 /-- Pasos registrados que **no** cambiaron el texto. -/
 def noAplicadas : List Edicion := cadena.filter (fun e => !e.aplicada)
 
-/--
-Aplicar una supresión: el texto resultante es el prefijo seguido del sufijo.
-La parte suprimida simplemente no aparece.
+/-!
+### La réplica de verdad está en `Enmienda2009.lean`
+
+Aquí hubo una función `aplicarSupresion prefijo _suprimido sufijo` que
+**ignoraba su segundo argumento** —el guion bajo lo declaraba— y se limitaba a
+concatenar dos cadenas que un humano ya había separado a mano. El teorema que
+la acompañaba era `descomposicion_2009` con un `.symm` puesto: el mismo
+enunciado presentado dos veces como dos hallazgos.
+
+Una revisión adversarial encargada por el proyecto lo señaló
+(`Analisis/revision-adversarial.md`, §4), y tenía razón: **eso no reproducía
+nada.**
+
+La réplica real está en `VenLEAN/Reformas/Enmienda2009.lean`. Allí el núcleo
+recibe el texto de 1999, ejecuta la supresión en la posición declarada, y
+comprueba que el resultado es el texto vigente. Si la posición fuera falsa o la
+edición no aplicara, la compilación rompe.
 -/
-def aplicarSupresion (prefijo _suprimido sufijo : String) : String :=
-  prefijo ++ sufijo
 
 /-!
 ## Enunciados verificados por el núcleo
@@ -104,18 +116,6 @@ theorem la_enmienda_afecta_cinco :
     (aplicadas.map (fun e => e.afecta.length)) = [5] := by
   decide
 
-/--
-**Reproducción del Art. 230.** Aplicar la supresión de la Enmienda Nº 1 al texto
-de 1999 produce exactamente el texto vigente.
-
-Esto es la cadena funcionando: no se afirma el texto vigente, se **deriva** del
-texto de 1999 más la edición.
--/
-theorem replay_articulo_230 :
-    aplicarSupresion Const.Art230.prefijo Const.Art230.suprimido
-                     Const.Art230.sufijo = Const.Art230.texto2009 :=
-  Const.Art230.descomposicion_2009.symm
-
 /-!
 ## Qué NO está verificado
 
@@ -128,12 +128,11 @@ theorem replay_articulo_230 :
 - Que el anexo de 2009 derogue el cuerpo de 1999. Lectura del Artículo 2 de la
   Enmienda.
 
-La reproducción del Art. 230 **sí** es grado **Lean**: se deriva de las
-descomposiciones de cadenas que el núcleo verificó en `Const/Articulo230.lean`.
+La reproducción del Art. 230 es grado **Lean**, y está en
+`VenLEAN/Reformas/Enmienda2009.lean` — no aquí.
 -/
 
 #print axioms una_sola_edicion_aplicada
 #print axioms reforma_2007_registrada_sin_aplicar
-#print axioms replay_articulo_230
 
 end VenLEAN.Reformas

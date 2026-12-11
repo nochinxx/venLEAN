@@ -30,8 +30,11 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 >   que parece. Ver [`Casos/002`](Casos/002-referencias-cruzadas.md).
 > - **La Enmienda de 2009 fue exhaustiva:** agotó los cinco artículos del texto
 >   de 1999 que imponían un límite de reelección. Verificado por el núcleo.
-> - **La cadena de ediciones reproduce el Art. 230**: el texto vigente se deriva
->   del de 1999 aplicando la Enmienda, no se afirma por separado.
+> - **Réplica real del Art. 230**: el núcleo recibe el texto de 1999, ejecuta la
+>   supresión y comprueba que el resultado es el texto vigente. No es un teorema
+>   de existencia. Ver [`VenLEAN/Reformas/Enmienda2009.lean`](VenLEAN/Reformas/Enmienda2009.lean).
+> - ⚠ **Y tiene un tope medido:** sólo los artículos cortos. Con los cinco, el
+>   núcleo pasó de 10 minutos y 7,3 GB. El límite está escrito, no disimulado.
 > - Los otros cuatro artículos enmendados (160, 162, 174, 192) **no** se
 >   codifican todavía: las ediciones oficiales disponibles discrepan entre sí y
 >   no hay facsímil que dirima ([issue #5](https://github.com/nochinxx/venLEAN/issues/5)).

@@ -59,11 +59,19 @@ GUIONES = {"–": "-", "—": "-", "‒": "-", "―": "-", "−": "-"}
 def normalizar(texto: str) -> str:
     """Normalización conservadora. Ver docstring del módulo."""
     t = unicodedata.normalize("NFC", texto)
-    # Guionado duro de fin de línea: "requie-\nre" -> "requiere".
-    # DEBE ir ANTES de colapsar espacios. Si no, el salto de línea se convierte
-    # en un espacio y queda "requie- re", que NO está en el documento: lo
-    # fabricaba esta misma función. Causaba 32 palabras partidas en Corpus.lean.
-    t = re.sub(r"(\w)-[ \t]*\n\s*(\w)", r"\1\2", t)
+    # EL ORDEN DE ESTOS TRES PASOS IMPORTA. Se aprendió por las malas.
+    #
+    # 1) Líneas que son solo un número de página. Van PRIMERO porque el PDF del
+    #    TSJ va a dos páginas por hoja y mete DOS folios entre las mitades de
+    #    una palabra partida: "memo- \n\n283 \n\n282 \n\nria".
+    t = re.sub(r"^[ \t]*\d{1,4}[ \t]*$", "", t, flags=re.MULTILINE)
+    # 2) Guionado duro de fin de línea: "requie-\nre" -> "requiere".
+    #    El lado derecho exige una LETRA, no `\w`. Con `\w` el patrón se comía
+    #    el folio y producía "memo283 ria" — una palabra que no existe en el
+    #    documento y que fabricaba esta misma función.
+    #    Y debe ir antes de colapsar espacios: si no, el salto de línea se
+    #    vuelve un espacio y queda "requie- re".
+    t = re.sub(r"(\w)-[ \t]*\n\s*([a-záéíóúüñA-ZÁÉÍÓÚÜÑ])", r"\1\2", t)
     for malo, bueno in {**COMILLAS, **GUIONES}.items():
         t = t.replace(malo, bueno)
     # Marcadores de énfasis de Markdown.
@@ -76,8 +84,6 @@ def normalizar(texto: str) -> str:
     # Marcadores de encabezado de Markdown (#, ##, ...) que el extractor
     # intercala según el tamaño de letra del PDF. No son texto del documento.
     t = re.sub(r"(?:^|\s)#{1,6}(?=\s|$)", " ", t, flags=re.MULTILINE)
-    # Números de página sueltos en su propia línea.
-    t = re.sub(r"^\s*\d{1,3}\s*$", " ", t, flags=re.MULTILINE)
     # Espacios.
     t = re.sub(r"\s+", " ", t)
     return t.strip()
