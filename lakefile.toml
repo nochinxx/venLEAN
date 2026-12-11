@@ -1,0 +1,11 @@
+name = "venLEAN"
+version = "0.1.0"
+defaultTargets = ["VenLEAN"]
+
+# Sin dependencias a propósito. En particular, **sin mathlib**: formalizar un
+# texto constitucional no necesita la biblioteca de matemáticas, y añadirla
+# costaría varios GB de descarga y compilación sin aportar nada.
+# Si alguna vez hiciera falta una dependencia, debe justificarse en el PR.
+
+[[lean_lib]]
+name = "VenLEAN"

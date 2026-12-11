@@ -82,6 +82,14 @@ exactamente la versión fijada allí. No cambie esa versión en un *pull request
 salvo que el objetivo del *PR* sea justamente actualizarla: una verificación solo
 es reproducible si se puede ejecutar el mismo núcleo.
 
+**Sin dependencias, y en particular sin mathlib.** Codificar un texto
+constitucional no necesita la biblioteca de matemáticas, y añadirla costaría
+varios GB de descarga y compilación sin aportar nada. Si un *PR* agrega una
+dependencia, tiene que justificar por qué el trabajo es imposible sin ella.
+
+CI ejecuta `lake build` en cada *push* y cada *pull request*. Un *PR* que no
+compila no se revisa hasta que compile.
+
 ---
 
 ## Idioma

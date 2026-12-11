@@ -1,4 +1,6 @@
-# venlean — la Constitución de Venezuela como programa en Lean 4
+# venLEAN — la Constitución de Venezuela como programa en Lean 4
+
+[![Lean Action CI](https://github.com/nochinxx/venLEAN/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/nochinxx/venLEAN/actions/workflows/lean_action_ci.yml)
 
 Este repositorio codifica la **Constitución de la República Bolivariana de
 Venezuela** y la cadena de cambios que ha sufrido, de forma que un computador
@@ -8,9 +10,13 @@ contradigan entre sí.
 Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 (Chile, 1980–2026).
 
-> **Estado actual:** en construcción. Las fuentes de la Vía A ya están
-> establecidas y citadas (ver [`FUENTES.md`](FUENTES.md)). Todavía **no** se ha
-> formalizado ningún artículo.
+> **Estado actual:** en construcción.
+>
+> - Las fuentes de la Vía A están establecidas y citadas (ver [`FUENTES.md`](FUENTES.md)).
+> - La cadena de herramientas compila: Lean **4.36.0**, `lake build` en verde.
+> - Todavía **no** se ha formalizado ningún artículo. `VenLEAN/Prueba.lean` es
+>   desechable: solo comprueba que el núcleo acepta demostraciones válidas y
+>   **rechaza** las inválidas.
 
 ---
 
@@ -118,10 +124,15 @@ segura, porque el Artículo 2 es explícito, pero interpretación.
 ## Estructura prevista
 
 ```
-Const/        el texto como datos, por capítulo
-Reformas/     cada cambio como un paso replicable, con su cita de Gaceta
-Casos/        hallazgos, cada uno etiquetado Lean o Lectura
+VenLEAN/
+  Const/      el texto como datos, por capítulo
+  Reformas/   cada cambio como un paso replicable, con su cita de Gaceta
+  Casos/      hallazgos, cada uno etiquetado Lean o Lectura
 fuentes/      facsímiles de Gaceta Oficial y texto extraído
+
+VenLEAN.lean  raíz de la biblioteca
+lakefile.toml configuración de Lake
+lean-toolchain versión exacta de Lean (no cambiar a la ligera)
 ```
 
 ---
@@ -133,7 +144,7 @@ persona garantice que 350 artículos están codificados fielmente.
 
 Lo más útil que puede hacer alguien que lo revise:
 
-1. **Cuestionar una codificación.** Tomar un artículo de `Const/`, leer el texto
+1. **Cuestionar una codificación.** Tomar un artículo de `VenLEAN/Const/`, leer el texto
    oficial en `fuentes/`, y decir si la traducción formal es infiel. Esto es lo
    más valioso, porque es justo lo que Lean no puede comprobar.
 2. **Cuestionar una etiqueta.** Si algo está marcado **Lean** y en realidad
@@ -157,12 +168,21 @@ reproducir las verificaciones hace falta `elan`, el gestor de versiones de Lean:
 ```sh
 curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
 source $HOME/.elan/env
+git clone https://github.com/nochinxx/venLEAN && cd venLEAN
 lake build
 ```
 
-`elan` lee `lean-toolchain` y cambia automáticamente a la versión fijada. Esto no
-es un detalle administrativo: una afirmación de "el núcleo lo verificó" solo es
-reproducible si otra persona puede ejecutar el mismo núcleo.
+`elan` lee [`lean-toolchain`](lean-toolchain) y cambia automáticamente a la
+versión fijada allí — hoy `leanprover/lean4:v4.36.0`. Esto no es un detalle
+administrativo: una afirmación de "el núcleo lo verificó" solo es reproducible si
+otra persona puede ejecutar el mismo núcleo.
+
+El proyecto **no depende de mathlib** ni de ninguna otra biblioteca. Codificar un
+texto constitucional no la necesita, y añadirla costaría varios GB sin aportar
+nada. Cualquier dependencia nueva debe justificarse en su *pull request*.
+
+Cada *push* y cada *pull request* ejecuta `lake build` en CI, así que el estado de
+la verificación es público y no depende de la máquina de nadie.
 
 ---
 
