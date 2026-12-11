@@ -21,6 +21,8 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 >   de su cotejo. Verificado por el núcleo que la numeración va de 1 a 350 **sin
 >   huecos ni repeticiones**.
 > - **Cero referencias cruzadas rotas** en todo el texto.
+> - **La cadena de ediciones reproduce el Art. 230**: el texto vigente se deriva
+>   del de 1999 aplicando la Enmienda, no se afirma por separado.
 > - Los otros cuatro artículos enmendados (160, 162, 174, 192) **no** se
 >   codifican todavía: las ediciones oficiales disponibles discrepan entre sí y
 >   no hay facsímil que dirima ([issue #5](https://github.com/nochinxx/venLEAN/issues/5)).
@@ -147,7 +149,8 @@ VenLEAN/
     Corpus.lean       los 350 artículos (generado)
     Articulo230.lean  el artículo enmendado, en detalle
     Referencias.lean  las referencias cruzadas
-  Reformas/   cada cambio como un paso replicable, con su cita de Gaceta
+  Reformas/
+    Cadena.lean       la cadena de ediciones, con la no-edición de 2007
 fuentes/      reproducciones oficiales, texto extraído y cotejos
 
 VenLEAN.lean  raíz de la biblioteca
@@ -213,6 +216,7 @@ la verificación es público y no depende de la máquina de nadie.
 | [001](Casos/001-reeleccion-indefinida.md) | La reelección presidencial indefinida es la supresión de cinco palabras del Art. 230 | **Lean** + Lectura |
 | [002](Casos/002-referencias-cruzadas.md) | El texto casi no se cita a sí mismo: 17 referencias numéricas, **ninguna rota** | **Lean** + Lectura |
 | [003](Casos/003-corpus-completo.md) | Los 350 artículos codificados, numeración completa sin huecos, 260 corroborados por dos ediciones | **Lean** + Lectura |
+| [004](Casos/004-la-no-edicion.md) | El texto vigente se **deriva** de la cadena de ediciones; la reforma rechazada de 2007 ocupa un lugar en ella | **Lean** + Lectura |
 
 ---
 
