@@ -122,6 +122,15 @@ la otra parte —`herramientas/cotejar.py` no sabe qué año está comparando—
 produce hallazgos de otra naturaleza: no "esto está verificado", sino "esto es
 lo que el país ha dicho de sí mismo durante dos siglos".
 
+**Las 26 ya están descargadas, extraídas y medidas**, con SHA-256 de cada PDF.
+Ver [`Historico/`](Historico/).
+
+Y el primer resultado contradice el titular que lo motivaba: **"26
+constituciones" cuenta documentos, no rupturas.** Varios de esos textos
+reproducen entre el 55 % y el 78 % del anterior —la mayoría, en el período
+gomecista— mientras que 1947, 1953, 1961 y 1999 son reescrituras reales, por
+debajo del 1,5 % de continuidad literal. El número mezcla dos cosas distintas.
+
 ### Por qué ahora
 
 Venezuela está reconstruyendo instituciones. Cuando un país rehace su Tribunal

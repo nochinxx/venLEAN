@@ -82,6 +82,14 @@ def trocear(texto: str) -> list[str]:
     return unidades
 
 
+def shingles(t: str, n: int = 5) -> set[tuple]:
+    """n-gramas de palabra, normalizados. Base de la similitud de Jaccard."""
+    pal = sin_tildes_min(t).split()
+    if len(pal) < n:
+        return {tuple(pal)} if pal else set()
+    return {tuple(pal[i:i + n]) for i in range(len(pal) - n + 1)}
+
+
 def cargar(corpus: Path) -> dict[int, list[str]]:
     textos: dict[int, list[str]] = {}
     for f in sorted(corpus.glob("*.wiki")) + sorted(corpus.glob("*.txt")):
@@ -100,7 +108,7 @@ def main() -> int:
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--corpus", required=True, type=Path)
     ap.add_argument("--salida", type=Path)
-    ap.add_argument("--umbral", type=float, default=UMBRAL)
+    ap.add_argument("--umbral", type=float, default=0.6)
     args = ap.parse_args()
 
     textos = cargar(args.corpus)
@@ -135,20 +143,34 @@ def main() -> int:
         print(f"    {clave[:150]}")
 
     # Pares consecutivos: continuidad aproximada.
+    #
+    # Comparar cada unidad nueva contra TODAS las viejas con SequenceMatcher es
+    # O(n²) sobre cadenas largas y no termina en tiempo razonable con 26 textos.
+    # Se usa similitud de Jaccard sobre 5-gramas de palabras, con índice
+    # invertido: solo se comparan unidades que comparten al menos un n-grama.
     print(f"\n{'='*72}\nCONTINUIDAD ENTRE TEXTOS CONSECUTIVOS\n{'='*72}")
     print(f"\n{'Par':<14}{'heredadas':>11}{'% del nuevo':>13}")
     pares = []
     for x, y in zip(anios, anios[1:]):
-        viejas = textos[x]
-        clavesv = {sin_tildes_min(u) for u in viejas}
+        viejas = [shingles(u) for u in textos[x]]
+        indice_sh: dict[tuple, list[int]] = {}
+        for i, sh in enumerate(viejas):
+            for g in sh:
+                indice_sh.setdefault(g, []).append(i)
         heredadas = 0
         for u in textos[y]:
-            k = sin_tildes_min(u)
-            if k in clavesv:
-                heredadas += 1
+            sh = shingles(u)
+            if not sh:
                 continue
-            mejor = max((difflib.SequenceMatcher(None, k, kv, autojunk=False).ratio()
-                         for kv in list(clavesv)[:400]), default=0.0)
+            candidatos: dict[int, int] = {}
+            for g in sh:
+                for i in indice_sh.get(g, ()):
+                    candidatos[i] = candidatos.get(i, 0) + 1
+            mejor = 0.0
+            for i, comunes in candidatos.items():
+                union = len(sh) + len(viejas[i]) - comunes
+                if union:
+                    mejor = max(mejor, comunes / union)
             if mejor >= args.umbral:
                 heredadas += 1
         pct = 100.0 * heredadas / max(1, len(textos[y]))

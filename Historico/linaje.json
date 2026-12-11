@@ -1,0 +1,2022 @@
+{
+ "anios": [
+  1811,
+  1819,
+  1821,
+  1830,
+  1857,
+  1858,
+  1864,
+  1874,
+  1881,
+  1891,
+  1893,
+  1901,
+  1904,
+  1909,
+  1914,
+  1922,
+  1925,
+  1928,
+  1929,
+  1931,
+  1936,
+  1945,
+  1947,
+  1953,
+  1961,
+  1999
+ ],
+ "unidades_por_anio": {
+  "1811": 232,
+  "1819": 258,
+  "1821": 194,
+  "1830": 240,
+  "1857": 134,
+  "1858": 170,
+  "1864": 127,
+  "1874": 135,
+  "1881": 133,
+  "1891": 134,
+  "1893": 176,
+  "1901": 178,
+  "1904": 153,
+  "1909": 178,
+  "1914": 243,
+  "1922": 154,
+  "1925": 150,
+  "1928": 155,
+  "1929": 160,
+  "1931": 158,
+  "1936": 176,
+  "1945": 178,
+  "1947": 289,
+  "1953": 145,
+  "1961": 298,
+  "1999": 368
+ },
+ "supervivientes": [
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931,
+    1936,
+    1945
+   ],
+   "texto": "articulo 27.** la nacionalidad venezolana se tiene por el nacimiento y se adquiere por la naturalizacion. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931,
+    1936
+   ],
+   "texto": "articulo 41.** la definicion de atribuciones y facultades senala los limites de los poderes publicos; todo lo que extralimite dicha definicion constituye una usurpacion de atribuciones. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931,
+    1945
+   ],
+   "texto": "articulo 65.** las sesiones seran publicas, pero podran ser secretas cuando lo acuerde la camara. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874,
+    1881,
+    1891
+   ],
+   "texto": "articulo 15.** la presente enumeracion no coarta la facultad a los estados para acordar a sus habitantes otras garantias. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874,
+    1881,
+    1891
+   ],
+   "texto": "articulo 59.** la facultad concedida para sancionar la ley no es delegable. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929,
+    1931,
+    1936
+   ],
+   "texto": "articulo 13.** el gobierno de los estados unidos de venezuela y el de cada uno de los estados de la union es y sera siempre republicano, federal, democratico, electivo, representativo, responsable y alternativo. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 40.** la soberania reside en el pueblo, quien la ejerce por medio de los poderes publicos. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 58.** el distrito federal y los territorios federales que tuvieren o llegaren a tener la base de poblacion establecida en el"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1945
+   ],
+   "texto": "articulo 71.** los miembros de las camaras no son responsables por las opiniones que emitan en ellas. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929,
+    1931,
+    1945
+   ],
+   "texto": "articulo 76.** el congreso sera presidido por el presidente del senado, y el de la camara de diputados hara de vicepresidente. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 87.** las leyes se derogan con las mismas formalidades establecidas para la sancion. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 91.** la facultad de legislar que corresponde al congreso no es delegable. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 116.** el poder judicial de la republica reside en la corte federal y de casacion y en los demas tribunales y juzgados que establezcan las leyes. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 125.** acordada la enmienda o adicion por el congreso nacional, su presidente la sometera a las asambleas legislativas para la ratificacion definitiva. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1936,
+    1945
+   ],
+   "texto": "articulo 3.** el territorio nacional se divide, para los fines de la organizacion interior politica de la republica, en el de los estados, el del distrito federal, el de los territorios federales y el de las dependencias federales. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1936,
+    1945
+   ],
+   "texto": "articulo 24.** ni los estados ni las municipalidades podran negociar emprestitos en el extranjero, y en los contratos que celebren regira lo dispuesto en el"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931,
+    1945
+   ],
+   "texto": "articulo 49.** ningun empleado publico podra admitir, mientras lo sea, dadivas, cargos, honores o recompensas de gobiernos extranjeros sin que preceda la correspondiente autorizacion del senado. los que infringieren esta disposicion seran castigados conforme lo determine la ley. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931,
+    1945
+   ],
+   "texto": "articulo 51.** el poder publico se distribuye entre el poder federal, el de los estados y el municipal, dentro de los limites establecidos por esta constitucion. el poder federal se divide en legislativo, ejecutivo y judicial. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874,
+    1881
+   ],
+   "texto": "articulo 18.** la legislatura nacional se compondra de dos camaras, una de senadores y otra de diputados. **"
+  },
+  {
+   "anios": [
+    1864,
+    1881,
+    1891
+   ],
+   "texto": "articulo 28.** es atribucion del senado sustanciar y resolver los juicios iniciados en la camara de diputados. **"
+  },
+  {
+   "anios": [
+    1864,
+    1881,
+    1891
+   ],
+   "texto": "articulo 50.** la ley que reforma otra se redactara integramente y se derogara la anterior en todas sus partes. **"
+  },
+  {
+   "anios": [
+    1874,
+    1881,
+    1891
+   ],
+   "texto": "articulo 34.** las sesiones seran publicas, y secretas cuando lo acuerde la camara. **"
+  },
+  {
+   "anios": [
+    1874,
+    1881,
+    1891
+   ],
+   "texto": "articulo 39.** el congreso sera presidido por el presidente del senado, y el de la camara de diputados hara de vicepresidente. **"
+  },
+  {
+   "anios": [
+    1909,
+    1914,
+    1922
+   ],
+   "texto": "articulo 63.** al pasarse los proyectos de una a otra camara, se expresaran los dias en que hayan sido discutidos. **"
+  },
+  {
+   "anios": [
+    1909,
+    1914,
+    1922
+   ],
+   "texto": "articulo 67.** la ley que reforme otra se redactara integramente, y se derogara la anterior en todas sus partes. **"
+  },
+  {
+   "anios": [
+    1909,
+    1914,
+    1922
+   ],
+   "texto": "articulo 70.** la facultad de legislar que tiene el congreso no es delegable. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929,
+    1936
+   ],
+   "texto": "articulo 1.** la nacion venezolana es la reunion de todos los venezolanos en un pacto de organizacion politica con el nombre de estados unidos de venezuela. ella es para siempre e irrevocablemente libre e independiente de toda dominacion o proteccion de potencia extranjera. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929,
+    1936
+   ],
+   "texto": "articulo 4.** los estados son: anzoategui, apure, aragua, bolivar, carabobo, cojedes, falcon, guarico, lara, merida, miranda, monagas, nueva esparta, portuguesa, sucre, tachira, trujillo, yaracuy, zamora y zulia. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1931
+   ],
+   "texto": "articulo 22.** los estados no permitiran en su territorio enganches o levas que puedan tener por objeto atacar la paz, libertad o independencia de otras naciones ni perturbar la paz interior de la republica. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929,
+    1936
+   ],
+   "texto": "articulo 28.** son venezolanos por nacimiento: 1. todos los nacidos en el territorio de la republica; 2. los hijos de padres venezolanos, cualquiera que sea el lugar de su nacimiento. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 33.** la precedente enunciacion de derechos no debe entenderse como una negacion de cualesquiera otros que puedan corresponder a los ciudadanos y no esten comprendidos en ella. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1931
+   ],
+   "texto": "articulo 37.** los derechos y deberes de los extranjeros los determina la ley, pero en ningun caso podran ser mayores que los de los venezolanos. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929,
+    1931
+   ],
+   "texto": "articulo 39.** en ningun caso podran pretender ni los nacionales ni los extranjeros que la nacion ni los estados ni las municipalidades les indemnicen danos, perjuicios o expropiaciones, que no se hayan ejecutado por autoridades legitimas obrando en su caracter publico. ### **titulo iv:** ### **de la soberania y del poder publico** **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 42.** la ley determinara todo lo relativo a la nulidad de los actos ejecutados con extralimitacion de facultades. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 52.** en posesion como esta la nacion del derecho de patronato eclesiastico, lo ejercera conforme lo determina la ley de 28 de julio de 1824. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1931
+   ],
+   "texto": "articulo 68.** el ejercicio de cualquier destino publico es incompatible, durante las sesiones, con el cargo de senador o diputado. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 74.** las camaras funcionaran separadamente, pero se reuniran en congreso cuando lo determinen esta constitucion o las leyes y cuando una de las camaras lo crea necesario. si conviene la invitada, toca a esta fijar el dia y la hora de la reunion. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929,
+    1931
+   ],
+   "texto": "articulo 79.** las leyes pueden ser iniciadas en cualquiera de las camaras cuando presenten el proyecto tres por lo menos de los miembros de ella. la iniciativa corresponde tambien al poder ejecutivo por organo del ministro a cuyo despacho competa la materia del proyecto. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 80.** luego que se haya presentado un proyecto se leera y considerara para ser admitido, y si lo fuere se le daran tres discusiones con intervalo de un dia por lo menos una de otra, observandose las reglas que se hayan establecido para los debates. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 83.** los proyectos rechazados en las sesiones de un ano no podran ser presentados de nuevo sino en las del ano siguiente o posteriores. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 86.** la ley que reforme otra se redactara integramente y se derogara la anterior en todas sus partes. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 112.** el ministerio publico federal estara a cargo de un funcionario llamado procurador general de la nacion y de los empleados de su dependencia. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 117.** todos los jueces federales seran nombrados por un periodo determinado durante el cual no podran ser removidos de sus cargos sino en los casos que determine la ley. #### **seccion segunda: de la corte federal y de casacion** **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1931
+   ],
+   "texto": "articulo 122.** la corte federal y de casacion presentara cada ano al congreso nacional una memoria contentiva de sus trabajos, en la cual indicara tambien las reformas legales que a su juicio conviniere introducir. ### **titulo ix:** ### **de las reformas constitucionales** **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 124.** las enmiendas y adiciones constitucionales se haran por el mismo sistema establecido para sancionar las leyes. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928,
+    1929
+   ],
+   "texto": "articulo 127.** bien sean las asambleas legislativas de los estados o las camaras legislativas las que inicien las reformas, el voto definitivo de los estados volvera al congreso, que es a quien toca escrutarlo. ### **disposiciones transitorias** **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 21.** el gobierno federal podra erigir en el territorio de los estados los fuertes, muelles, almacenes, astilleros, penitenciarias, estaciones de cuarentenas y demas obras necesarias para la administracion federal. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 43.** es nula toda decision acordada por requisicion directa o indirecta de la fuerza o de reunion de pueblo en actitud subversiva. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 53.** la ley reglamentara todo lo relativo al juramento de cumplir sus deberes que deben prestar los empleados nacionales al tomar posesion de sus destinos. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 56, elegiran tambien sus diputados por votacion directa y con las formalidades que determine la ley. no se computaran en la base de la poblacion los indigenas no reducidos. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 60.** para formar esta camara la asamblea legislativa de cada estado elegira, de fuera de su seno, dos senadores principales y dos suplentes para llenar las vacantes de aquellos por el orden de su eleccion. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 75.** los actos que sancionen las camaras legislativas funcionando separadamente como cuerpos colegisladores se denominaran \"leyes\", y los que sancionen reunidas en congreso, o separadamente para asuntos privativos de cada una, se llamaran \"acuerdos\". **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 100. #### **seccion sexta:** #### **de las atribuciones comunes a ambas camaras como cuerpos colegisladores** **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 93.** todo lo relativo a la administracion federal, que no este atribuido a otra autoridad por esta constitucion, es de la competencia del poder ejecutivo federal y este se ejerce por un magistrado denominado presidente de los estados unidos de venezuela. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 103.** el presidente de la republica durara en el ejercicio de sus funciones desde que preste el juramento previsto en el"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 120. #### **seccion cuarta: de los ministros del despacho** **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 106.** para ser ministro del despacho se requiere ser venezolano por nacimiento, mayor de treinta anos y estar en posesion de sus derechos civiles y politicos. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 113.** el procurador general de la nacion es de libre eleccion y remocion del presidente de los estados unidos de venezuela. respecto a los empleados de su dependencia la ley determinara lo relativo a su nombramiento. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 115.** el procurador general de la nacion ejercera sus funciones ateniendose a las instrucciones que, de acuerdo con la ley, le comunique el ejecutivo federal por organo del ministerio a cuyo ramo corresponda el asunto. ### **titulo viii: del poder judicial** #### **seccion primera: disposiciones fundamentales** **"
+  },
+  {
+   "anios": [
+    1928,
+    1929,
+    1931
+   ],
+   "texto": "articulo 126.** puede tambien el congreso tomar la iniciativa en las enmiendas o adiciones y acordarlas por el procedimiento indicado en los dos articulos precedentes, las cuales se consideraran sancionadas al ser ratificadas por las dos terceras partes de las asambleas legislativas de los estados. **"
+  },
+  {
+   "anios": [
+    1929,
+    1936,
+    1945
+   ],
+   "texto": "articulo 7.** la ciudad de caracas es la capital de los estados unidos de venezuela y el asiento del gobierno federal, sin perjuicio de lo dispuesto en el inciso b), atribucion 23 del"
+  },
+  {
+   "anios": [
+    1929,
+    1936,
+    1945
+   ],
+   "texto": "articulo 4 forman la union venezolana. ellos reconocen reciprocamente sus autonomias; se declaran iguales en entidad politica; conservan en toda su plenitud la soberania no delegada en esta constitucion y declaran que el primer deber suyo y de la federacion es la conservacion de la independencia y la integridad de la nacion. en consecuencia, los estados jamas podran romper la unidad nacional, ni s"
+  },
+  {
+   "anios": [
+    1830,
+    1909
+   ],
+   "texto": "articulo 1.** la nacion venezolana es la reunion de todos los venezolanos bajo un mismo pacto de asociacion politica para su comun utilidad. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 2.** los limites de cada estado seran los que senalo a las provincias la ley de 28 de abril de 1856, que fijo la ultima division territorial. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 8.** son elegibles los venezolanos varones y mayores de veintiun anos, con las excepciones contenidas en esta constitucion. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 9.** todos los venezolanos tienen el deber de servir a la nacion, conforme lo dispongan las leyes, haciendo el sacrificio de sus bienes y de su vida, si fuere necesario, para defenderla. **"
+  },
+  {
+   "anios": [
+    1864,
+    1891
+   ],
+   "texto": "articulo 24.** la declaratoria de ha lugar suspende de hecho al acusado y le inhabilita para desempenar cualquier cargo publico durante el juicio. #### **seccion tercera: de la camara del senado** **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 42.** tampoco pueden los senadores y diputados hacer contratos con el gobierno general, ni gestionar ante el reclamos de otros. #### **seccion quinta: atribuciones de la legislatura** **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 47.** los proyectos aprobados en la camara en que fueron iniciados, se pasaran a la otra para los efectos del articulo anterior, y si no fueren negados, se devolveran a la camara del origen con las alteraciones que hubieren sufrido. **"
+  },
+  {
+   "anios": [
+    1864,
+    1891
+   ],
+   "texto": "articulo 49.** al pasarse los proyectos de una a otra camara se expresaran los dias en que hayan sido discutidos. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 53.** los proyectos pendientes en una camara, al fin de las sesiones, sufriran las mismas tres discusiones en las legislaturas siguientes. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 58.** las leyes no estaran en observancia, sino despues de publicadas con la solemnidad que se establezca. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 72. cuando el presidente tomare el mando del ejercito, o se ausentare del distrito federal, haciendo uso de la facultad 18 del mismo"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 87.** la ley determinara las diversas funciones de los vocales y de los otros empleados de la alta corte federal. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 105.** se prohibe a toda corporacion o autoridad el ejercicio de cualquier funcion que no le este conferida por la constitucion o las leyes. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 114.** la ley creara y designara los demas tribunales nacionales que sean necesarios. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 116.** la fuerza armada no puede deliberar; ella es pasiva y obediente. ningun cuerpo armado puede hacer requisiciones, ni exigir auxilios de ninguna especie sino a las autoridades civiles, y en el modo y forma que determine la ley. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 117.** la nacion y los estados promoveran la inmigracion y colonizacion de extranjeros con arreglo a sus respectivas leyes. **"
+  },
+  {
+   "anios": [
+    1864,
+    1874
+   ],
+   "texto": "articulo 119.** el ejecutivo nacional tratara con los gobiernos de america sobre pactos de alianza o de confederacion. **"
+  },
+  {
+   "anios": [
+    1874,
+    1881
+   ],
+   "texto": "articulo 49.** al pasarse los proyectos de una a otra camara, se expresaran los dias en que hayan sido discutidos. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 2.** los limites de estos grandes estados se determinan por los que senalo a las antiguas provincias la ley de 28 de abril de 1856, que fijo la ultima division territorial, mientras esta no sea reformada. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 3.** los limites de los estados unidos de la federacion venezolana son los mismos que en el ano de 1810 correspondian a la antigua capitania general de venezuela. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 6.** no pierden el caracter de venezolanos los que fijen su domicilio y adquieran nacionalidad en pais extranjero. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 7.** son elegibles los venezolanos varones y mayores de veintiun anos, con solo las excepciones contenidas en esta constitucion. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 9.** los venezolanos gozaran en todos los estados de la union de los derechos e inmunidades inherentes a su condicion de ciudadanos de la federacion, y ademas tendran en ellos los mismos deberes que los naturales y domiciliados. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 12.** los estados que forman la federacion venezolana reconocen reciprocamente sus autonomias respectivas, se declaran iguales en entidad politica y conservan en toda su plenitud la soberania no delegada expresamente en esta constitucion. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 16.** las leyes en los estados senalaran penas a los infractores de estas garantias, estableciendo tramites para hacerlas efectivas. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 20.** para formar la camara de diputados, cada estado nombrara por eleccion popular, conforme al inciso 22 del"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 13 de esta constitucion, uno por cada treinta y cinco mil habitantes, y otro por un exceso que no baje de quince mil. de la propia manera elegira suplentes en numero igual al de los principales. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 21.** los diputados duraran en sus funciones cuatro anos y se renovaran en su totalidad. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 25.** para formar esta camara, cada estado, por medio de su respectiva legislatura, elegira tres senadores principales, y para llenar las vacantes que ocurran, igual numero de suplentes. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 26.** para ser senador se requiere: 1. ser venezolano por nacimiento; y, 2. tener treinta anos de edad. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 31.** las camaras abriran sus sesiones con las dos terceras partes de sus miembros, por lo menos; y a falta de este numero, los concurrentes se reuniran en comision preparatoria y dictaran medidas para la concurrencia de los ausentes. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 33.** aunque las camaras funcionaran separadamente, se reuniran en congreso cuando lo determinen la constitucion y las leyes, o cuando una de las dos lo crea necesario. si conviniere la invitada, toca a esta fijar el dia y hora de la reunion. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 40.** los miembros de las camaras no son responsables por las opiniones que emitan o discursos que pronuncien en ellas. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 41.** los senadores y diputados que acepten empleos o comisiones del ejecutivo nacional dejan vacante, por el mismo hecho de su aceptacion, el puesto de legisladores que ocupaban en la camara para que fueron elegidos. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 51.** en las leyes se usara de esta forma: \"el congreso de los estados unidos de venezuela decreta\". **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 52.** los proyectos rechazados en una legislatura no podran ser presentados nuevamente sino en otra. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 53.** los proyectos pendientes en una camara al fin de las sesiones sufriran las mismas tres discusiones en las legislaturas siguientes. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 54.** las leyes se derogan con las mismas formalidades establecidas para su sancion. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 56.** en el caso del articulo anterior, cada estado representara un voto, expresado en la mayoria de miembros concurrentes a la legislatura, y el resultado lo enviara a la alta corte federal con esta forma: \"confirmo\" u \"objeto\". **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 57.** si la mayoria de las legislaturas de los estados opinare como el ejecutivo federal, la alta corte federal confirmara la suspension acordada, y el mismo ejecutivo dara cuenta al proximo congreso con relacion de todo lo obrado en el particular. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 60.** ninguna disposicion legislativa tendra efecto retroactivo, excepto en materia de procedimiento judicial y la que imponga menor pena. ### **titulo v:** ### **del poder general de la federacion** **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 64.** el consejo federal reside en el distrito y ejerce las funciones que se le atribuyen en esta constitucion. no puede funcionar con menos de la mayoria absoluta de la totalidad de sus miembros; dicta el reglamento interior que observara en sus trabajos y nombra anualmente el que deba presidirlo en sus sesiones. #### **seccion primera** **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 65.** son atribuciones del presidente de los estados unidos de venezuela: 1. nombrar y remover los ministros del despacho; 2. presidir el gabinete, en cuyas discusiones concurre con su voto, e informar al consejo de todos los asuntos que se refieran a la administracion general; 3. recibir y cumplimentar los ministros publicos; 4. firmar las cartas oficiales a los soberanos o presidentes d"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 66 de esta constitucion; 7. organizar el distrito federal y funcionar en el como primera autoridad civil y politica establecida por esta constitucion; 8. expedir patentes sobre navegacion a los buques nacionales; 9. dar cuenta al congreso, dentro de los ocho primeros dias de su reunion anual, de los casos en que con aprobacion del consejo federal haya hecho uso de todas o de algunas de la"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 66 de este pacto; 10. desempenar las demas funciones que le atribuyan las leyes nacionales. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 67.** el presidente de los estados unidos de venezuela tendra para su despacho los ministros que senale la ley. esta determinara sus funciones y deberes y organizara las secretarias. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 70.** todos los actos de los ministros deben arreglarse a esta constitucion y a las leyes; su responsabilidad personal no se salva por la orden del presidente, aunque la reciban escrita. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 74.** los ministros tienen derecho de palabra en las camaras y estan obligados a concurrir cuando sean llamados a informar. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 76.** la alta corte federal se compondra de tantos vocales cuantos sean los estados de la federacion y con las cualidades que se expresan: 1. ser venezolano por nacimiento; 2. haber cumplido treinta anos de edad. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 77.** para el nombramiento de vocales de la alta corte federal, el congreso se reunira el decimoquinto dia de sus sesiones ordinarias y procedera la agrupacion de la representacion de cada estado a formar una lista de tantos candidatos para vocales principales e igual numero de suplentes cuantos sean los estados de la federacion. el congreso, en la misma sesion o en la siguiente, hara el "
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 78.** la ley determinara las diversas funciones de los vocales y de los otros empleados de la alta corte federal. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 84.** el consejo federal, luego que haya recibido las presentaciones de todos los estados, procedera en sesion publica a verificar la eleccion, formando enseguida una lista de los letrados que queden sin ser elegidos, a efecto de que de esa lista general, que se publicara en el periodico oficial, se llenen por sorteo las faltas absolutas que puedan ocurrir en la corte de casacion. las fal"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 66 de la constitucion. cuando el presidente, con aprobacion del consejo, tomare el mando del ejercito o salga del distrito porque lo exijan asuntos de interes publico, no podra ejercer otras funciones y sera reemplazado por el consejo federal, con arreglo al"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 88.** todo lo que no este expresamente atribuido a la administracion general de la nacion en esta constitucion es de la competencia de los estados. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 89.** los tribunales de justicia en los estados son independientes; las causas en ellos iniciadas terminaran en los mismos estados, sin mas examen que el de la corte de casacion, en los casos que la ley lo permite. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 95.** la autoridad militar y la civil nunca seran ejercidas por una misma persona o corporacion. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 96.** en posesion como esta la nacion del derecho de patronato eclesiastico, lo ejercera como lo determine la ley de la materia. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 101.** la exportacion es libre en venezuela y no podra imponerse sobre ella ningun derecho que la grave. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 105.** no se hara del tesoro nacional ningun gasto para el cual no se haya aplicado expresamente una suma por el congreso en el presupuesto anual, y los que infringieren esta disposicion seran civilmente responsables al tesoro nacional por las cantidades que hubieren pagado. en toda erogacion del tesoro publico se preferiran los gastos ordinarios a los extraordinarios. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 107.** cuando por cualquier motivo deje de votarse el presupuesto correspondiente a un periodo fiscal, continuara rigiendo el del periodo inmediatamente anterior. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 108.** en los periodos eleccionarios, la fuerza publica nacional o de los mismos estados permanecera rigurosamente acuartelada durante el lapso de las elecciones populares. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 110.** ningun individuo podra desempenar mas de un destino de nombramiento del congreso y del ejecutivo nacional. la aceptacion de cualquiera otro equivale a la renuncia del primero. los empleados amovibles cesan en sus destinos al admitir el cargo de senador o diputado, cuando son dependientes del ejecutivo nacional. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 111.** la ley creara y designara los demas tribunales nacionales que sean necesarios. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 112.** los empleados nacionales no podran admitir dadivas, cargos, honores o recompensas de naciones extranjeras sin el permiso de la legislatura nacional. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 115.** una ley reglamentara la manera como los empleados nacionales, al posesionarse de sus destinos, han de prestar juramento de cumplir sus deberes. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 116.** el ejecutivo nacional tratara con los gobiernos de america sobre pactos de alianza o confederacion. **"
+  },
+  {
+   "anios": [
+    1881,
+    1891
+   ],
+   "texto": "articulo 117.** el derecho de gentes hace parte de la legislacion nacional; sus disposiciones regiran especialmente en los casos de guerra civil. en consecuencia, puede ponerse termino a esta por medio de tratados entre los beligerantes, quienes deberan respetar las practicas humanitarias de las naciones cristianas y civilizadas, siendo en todo caso inviolable la garantia de la vida. **"
+  },
+  {
+   "anios": [
+    1893,
+    1901
+   ],
+   "texto": "articulo 91.** para poder ser ministro del despacho se requiere haber cumplido veinticinco anos de edad y ser venezolano por nacimiento. **"
+  },
+  {
+   "anios": [
+    1901,
+    1904
+   ],
+   "texto": "articulo 24.** toda autoridad usurpada es ineficaz y sus actos son nulos. **"
+  },
+  {
+   "anios": [
+    1909,
+    1914
+   ],
+   "texto": "articulo 66.** en las leyes se usara esta formula: \"el congreso de los estados unidos de venezuela, decreta:\" **"
+  },
+  {
+   "anios": [
+    1909,
+    1922
+   ],
+   "texto": "articulo 68.** las leyes se derogan con las mismas formalidades establecidas para su sancion. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 3.** las controversias existentes entre los estados, por razon de sus limites, y las que en lo sucesivo surgieren por la misma causa, seran sometidas por la camara del senado, a solicitud de uno o mas de los estados respectivos, para su decision, a un tribunal de arbitros arbitradores de libre nombramiento del ejecutivo federal. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 4.** el distrito federal, que sera organizado por ley especial, se compondra de la ciudad de caracas junto con sus parroquias foraneas: el recreo, el valle, la vega, antimano, macarao, macuto y el departamento vargas. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 7.** el territorio de la nacion no podra ser enajenado, ni arrendado, ni cedido de modo alguno a potencia extranjera. #### **seccion segunda: de los venezolanos** **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 8.** la nacion venezolana es la reunion de todos los venezolanos en un pacto de asociacion politica con el nombre de estados unidos de venezuela. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 9.** la nacion venezolana es para siempre e irrevocablemente libre e independiente de toda potencia o dominacion extranjera; y en ningun caso y por ningun acto podra autoridad, congreso o poder alguno cambiar la forma de gobierno, que es y sera siempre republicano, federal, democratico, electivo, representativo, responsable y alternativo. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 12.** son electores y elegibles los venezolanos mayores de veintiun anos, que tengan las condiciones requeridas por esta constitucion. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 14.** los venezolanos gozaran en todo el territorio de la union de iguales derechos y tendran iguales deberes, sin mas condiciones que las establecidas en esta constitucion y las leyes. #### **seccion tercera: de los extranjeros** **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 15.** los derechos y deberes de los extranjeros los determina la ley; pero en ningun caso podran ser mayores que los de los venezolanos. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 16.** los extranjeros domiciliados o transeuntes que tomaren parte en las contiendas politicas, quedaran sometidos a las mismas responsabilidades que los venezolanos y a lo dispuesto en la atribucion 23 del"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 21.** los estados que hagan uso de la facultad que les confiere el articulo anterior, conservaran los derechos consignados en los articulos 39 y 95 de esta constitucion para la eleccion de senadores y presentacion de vocales de la corte federal y de casacion. ### **titulo iii:** ### **garantias de los venezolanos** **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 25.** los que expidieren, firmaren, ejecutaren o mandaren ejecutar decretos, ordenes o resoluciones que violen cualquiera de los derechos garantizados a los venezolanos, son culpables, y seran castigados conforme a la ley. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 27.** la soberania reside en el pueblo, quien la ejerce por medio de los poderes publicos. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 29.** toda autoridad usurpada es ineficaz y sus actos son nulos. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 30.** toda decision acordada por requisicion directa o indirecta de la fuerza o de reunion de pueblo en actitud subversiva, es nula de derecho y carece de eficacia. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 32.** el poder publico se distribuye entre el poder federal y el poder de los estados, en los limites establecidos en esta constitucion. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 36.** para ser elegible diputado se requiere ser venezolano por nacimiento y haber cumplido veintiun anos. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 39.** para formar esta camara, la asamblea legislativa de cada estado elegira de fuera de su seno dos senadores principales y dos suplentes para llenar las vacantes de aquellos por el orden de su eleccion. § unico. los senadores duraran en sus funciones tres anos y se renovaran en su totalidad. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 40.** para poder ser senador se requiere ser venezolano por nacimiento y haber cumplido treinta anos. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 41.** son atribuciones de la camara del senado: 1. someter a arbitros arbitradores, con arreglo al"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 45.** las sesiones seran publicas; pero podran ser secretas cuando lo acuerde la camara. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 51.** los miembros de las camaras no son responsables por el voto ni por las opiniones que emitan en ellas. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 52.** los senadores y diputados no podran celebrar con el ejecutivo federal contratos propios ni ajenos, ni gestionar ante el reclamo de otro. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 54.** las camaras funcionaran separadamente; pero se reuniran en congreso cuando lo determine esta constitucion o las leyes, o cuando una de las dos camaras lo crea necesario. si conviene la invitada, toca a esta fijar el dia y la hora de la reunion. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 5. de esta constitucion. #### **seccion sexta:** #### **de las atribuciones comunes a ambas camaras como cuerpos colegisladores** **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 64.** los proyectos rechazados en las sesiones de un ano, no podran ser presentados de nuevo, sino en las del ano siguiente. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 83.** el presidente de la republica cesa en el ejercicio de sus funciones el dia 19 de abril del ano en que termine el periodo presidencial; y en el mismo dia se encargara del poder ejecutivo el presidente de la corte federal y de casacion, hasta tanto tome posesion el nuevo presidente electo. **seccion cuarta: de los ministros del despacho** **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 87.** todos los actos de los ministros deben arreglarse a esta constitucion y a las leyes; su responsabilidad personal no se salva por la orden del presidente, aunque la reciban escrita. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 88.** la responsabilidad de los actos del presidente resueltos en consejo de ministros, corresponde a estos solidariamente. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 92.** el poder judicial de la republica reside en la corte federal y de casacion y en los demas tribunales y juzgados que establezcan las leyes. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 94.** la corte federal y de casacion es el tribunal supremo de la federacion y de los estados y se compondra de siete vocales que elegira el congreso y que duraran en sus funciones siete anos. § unico. los vocales de la corte federal y de casacion deberan ser venezolanos por nacimiento, mayores de treinta anos, de estado seglar y abogados de la republica. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 100.** los vocales de la corte federal y de casacion que hayan entrado a ejercer sus funciones, mientras ejerzan estas, no podran admitir empleo alguno dependiente del ejecutivo federal. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 103.** para ser procurador se requiere ser venezolano por nacimiento, mayor de treinta anos y abogado de la republica. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 109.** la fuerza publica nacional se divide en naval y terrestre, y se compondra de las milicias de ciudadanos que se organicen conforme a la ley. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 111.** la autoridad militar y la civil nunca seran ejercidas simultaneamente por una misma persona o corporacion, excepto en los casos de perturbacion del orden publico. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 112.** en posesion como esta la nacion del derecho de patronato eclesiastico, lo ejercera conforme lo determina la ley de 28 de julio de 1824. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 114.** los empleados nacionales no podran admitir dadivas, cargos, honores ni recompensas de naciones extranjeras, sin el consentimiento del senado. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 115.** todos los elementos de guerra pertenecen a la nacion. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 116.** cualquier ciudadano podra acusar a los empleados nacionales y de los estados ante los tribunales o autoridades superiores que las leyes designen. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 117.** la exportacion es libre en venezuela y no podra establecerse ningun derecho que la grave. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 122.** ningun individuo podra desempenar a la vez mas de un destino publico lucrativo. la aceptacion de un segundo destino cualquiera equivale a la renuncia del primero, excepto para los profesores en la ensenanza publica y los empleados en academias y hospitales. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 123.** todos los venezolanos pueden elegir y ser elegidos para los destinos publicos, si estan en el goce de los derechos de ciudadano. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 124.** en los periodos electorales, los individuos de la fuerza publica nacional que esten de faccion, permaneceran acuartelados durante las votaciones. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 127.** para todos los actos de la vida civil y politica de los estados, la base de poblacion sera la que determine el ultimo censo de la republica aprobado por el congreso. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 131.** las enmiendas y adiciones constitucionales se haran por el mismo procedimiento establecido para sancionar las leyes. **"
+  },
+  {
+   "anios": [
+    1914,
+    1922
+   ],
+   "texto": "articulo 132.** acordada la enmienda o adicion por el congreso nacional, su presidente la sometera a las asambleas legislativas de los estados para su ratificacion definitiva. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929
+   ],
+   "texto": "articulo 16.** los estados se obligan a cumplir y hacer cumplir y ejecutar la constitucion y las leyes de la union y los decretos, ordenes y resoluciones que los poderes federales expidieren en uso de sus atribuciones y facultades legales en las materias de la competencia federal enumeradas en el articulo precedente. **"
+  },
+  {
+   "anios": [
+    1925,
+    1928
+   ],
+   "texto": "articulo 17 y, ademas, la de no establecer patentes sobre la agricultura, la cria ni la pesqueria de peces comestibles. estas industrias no podran tampoco ser gravadas con patentes nacionales ni de los estados. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929
+   ],
+   "texto": "articulo 23.** tampoco podran los estados declararse ni hacerse la guerra en ningun caso, debiendo siempre guardar estricta neutralidad en las disensiones que ocurran entre otros estados, mientras no sean requeridos a obrar por el gobierno federal, al cual deben obedecer en las medidas que dicte para el restablecimiento de la paz. **"
+  },
+  {
+   "anios": [
+    1925,
+    1929
+   ],
+   "texto": "articulo 47.** la fuerza armada no puede deliberar; ella es pasiva y obediente. ningun cuerpo armado puede hacer requisiciones ni exigir auxilio de ninguna clase sino a las autoridades civiles y en el modo y forma que determine la ley. en los periodos electorales las tropas permaneceran acuarteladas. los jefes de fuerzas que infrinjan estas disposiciones seran juzgados y castigados conforme a las "
+  },
+  {
+   "anios": [
+    1925,
+    1931
+   ],
+   "texto": "articulo 85.** en las leyes se usara de esta formula: \"el congreso de los estados unidos de venezuela, decreta:\". **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 2.** el territorio de los estados unidos de venezuela es el que antes de la transformacion politica de 1810 correspondia a la capitania general de venezuela, con las modificaciones que resulten de los tratados celebrados por la republica. este territorio no podra jamas ser cedido, traspasado, arrendado ni en ninguna forma enajenado a potencia extranjera, ni aun por tiempo limitado. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 14.** los estados se dividiran en distritos que gozaran de autonomia municipal y seran independientes del poder politico del estado en lo concerniente a su regimen administrativo, con las restricciones que en esta constitucion se pautan; pero en caso de guerra exterior o interior el poder ejecutivo del estado podra asumir tambien la administracion de los distritos conforme en la constituc"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 18. b. no pueden pechar el transito de ganados, artefactos o producciones de otros estados, ni las cosas, cualquiera que sea su procedencia, que pasen para otro estado. c. no pueden pechar los ganados, frutos, artefactos, productos u otra clase de mercancias nacionales o extranjeras antes de ofrecerse al consumo; ni prohibir el consumo de las cosas que se produzcan fuera del estado, ni gr"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 19.** los estados y las municipalidades daran entera fe a los actos publicos y de procedimiento judicial emanados de las autoridades federales, de los otros estados o del distrito federal y haran que se cumplan y ejecuten. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 35.** los que expidieren, firmaren, ejecutaren o mandaren ejecutar decretos, ordenanzas o resoluciones que violen cualesquiera de los derechos garantizados a los ciudadanos, son culpables, y seran castigados conforme a la ley, salvo que se tratare de las medidas dirigidas a la defensa de la republica o a la conservacion o restablecimiento de la paz, dictadas por funcionarios publicos comp"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 102, el ejercicio del poder publico acarrea a todos los funcionarios federales, de los estados y municipales responsabilidad individual, con la sancion que la ley establezca, por extralimitacion de las facultades que la constitucion les otorga o por quebrantamiento de la ley que organiza las funciones del respectivo cargo. todos los funcionarios publicos quedan, ademas, sujetos a pena, co"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 45.** la autoridad militar y la civil nunca seran ejercidas simultaneamente por un mismo funcionario, excepto el presidente de la republica, o en caso de guerra, cuando conforme a la ley se atribuyan funciones militares a un empleado civil. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 48.** no podra cobrarse ningun impuesto que no este autorizado por la ley ni se hara del tesoro nacional ningun gasto para el cual no se haya aplicado una cantidad por el congreso en la ley de presupuesto general de rentas y gastos publicos, a menos que previamente al gasto se acordare un credito adicional mediante decreto ejecutivo. los que infringieren esta disposicion seran civilmente "
+  },
+  {
+   "anios": [
+    1928,
+    1931
+   ],
+   "texto": "articulo 57.** para ser diputado se requiere ser venezolano por nacimiento y haber cumplido veintiun anos. **"
+  },
+  {
+   "anios": [
+    1928,
+    1931
+   ],
+   "texto": "articulo 55.** el poder legislativo se ejerce por una asamblea que se denomina \"congreso de los estados unidos de venezuela\", compuesta de dos camaras, una de diputados y otra de senadores. estos y aquellos duraran en sus funciones tres anos. #### **seccion segunda: de la camara de diputados** **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 64.** las camaras abriran sus sesiones con las dos terceras partes de sus miembros, por lo menos, y a falta de este numero los concurrentes se declararan en comision preparatoria y dictaran las medidas que fueren convenientes para la asistencia de los ausentes. despues de la sesion de apertura las siguientes podran celebrarse con la asistencia de la mayoria absoluta de los miembros de la "
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 66.** las camaras tienen el derecho: 1. de dictar su respectivo reglamento interior y de debates y de acordar la correccion de quienes lo infrinjan. 2. de establecer la policia del edificio donde celebren sus sesiones. 3. de corregir o castigar a los espectadores que falten al orden establecido. 4. de remover los obstaculos que se opongan al ejercicio legal de sus funciones. 5. de mandar "
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 67.** las camaras funcionaran en una misma poblacion, abriran y cerraran sus sesiones en un mismo dia y a la misma hora y ninguna de las dos podra suspenderlas ni mudar de residencia sin el consentimiento de la otra. en caso de divergencia se reuniran en congreso y se efectuara lo que este resuelva. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 69.** la ley designara los emolumentos que hayan de recibir, por sus servicios, los miembros del congreso, emolumentos que no podran aumentarse sino para el periodo inmediato siguiente. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 81.** el proyecto aprobado en la camara en que fuere iniciado se pasara a la otra para que se discuta en ella en la misma forma pautada en el articulo anterior. si no fuere negado se devolvera a la camara de origen con las alteraciones que hubiere sufrido. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 84.** los proyectos que quedaren pendientes en cualquiera de las camaras, al fin de las sesiones, no podran volver a discutirse sino mediante nueva presentacion en las sesiones del ano siguiente o de los posteriores, y entonces deberan sufrir las mismas discusiones que si fueran nuevos. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 92.** ninguna disposicion legislativa tendra efecto retroactivo excepto cuando imponga menor pena. las leyes de procedimiento se aplicaran desde que entren en vigencia, aun en los procesos que se hallaren en curso; pero en este caso las pruebas que estuvieren evacuadas se estimaran, en cuanto sea en beneficio del reo, siendo penal el juicio, conforme a la ley vigente cuando se promovieron"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 94.** el poder ejecutivo hara cumplir sus determinaciones y ejercera la administracion general que le esta encomendada por medio de los empleados y agentes federales que determinen las leyes, sin perjuicio de reclamar la asistencia de los gobiernos de los estados en los casos permitidos por esta constitucion. #### **seccion segunda: del presidente de los estados unidos de venezuela** **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 95.** el presidente de los estados unidos de venezuela debe ser venezolano por nacimiento, mayor de treinta anos, de estado seglar y estar en posesion de todos sus derechos civiles y politicos. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 100, podra comunicar sus instrucciones a los ministros del despacho para las resoluciones que sea menester expedir en la capital. tambien podra el presidente ejercer, en cualquier punto de la republica donde se encontrare, la atribucion 2 del"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 103 este mensaje se presentara el dia 19 de abril, o, si no estuvieren reunidas aun las camaras legislativas, el presidente saliente lo dejara, firmado, en poder del encargado de la presidencia, a fin de que este lo remita al congreso al instalarse. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 99 hasta el 19 de abril del ano en que termine el periodo respectivo; y el mismo dia entregara el poder ejecutivo al vocal de la corte federal y de casacion que esta designare de conformidad con el numero 17 del"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 104.** el presidente de los estados unidos de venezuela ejercera las atribuciones que le da esta constitucion por medio de los ministros del despacho que senale la ley. esta determinara sus funciones y deberes y organizara sus departamentos. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 105.** los ministros son los organos legales unicos y precisos del presidente de los estados unidos de venezuela. todos los decretos de este seran refrendados por el ministro o ministros a cuyos ramos correspondan, y ellos expediran las resoluciones y ordenes que les mande dictar el presidente, dentro de sus atribuciones. las disposiciones del presidente careceran de eficacia sin el expre"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 100. en lo relativo a la administracion del distrito federal el organo legal del presidente sera un gobernador, de su libre eleccion y remocion. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 107.** las decisiones del presidente de los estados unidos de venezuela, en el ejercicio de sus atribuciones legales, seran acordadas en gabinete, esto es, en junta o consejo de todos los ministros del despacho, cuando en esta constitucion o las leyes se requiera dicha reunion, o cuando el presidente crea conveniente convocar el gabinete, segun la entidad o importancia de las materias que"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 108.** todos los actos de los ministros deben arreglarse a esta constitucion y las leyes; su responsabilidad personal no se salva por la orden del presidente, aunque la reciban escrita. dicha responsabilidad es solidaria para todos los ministros en cuanto a los actos del presidente resueltos en gabinete. **"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 109.** los ministros daran cuenta al congreso, cada ano, dentro de los diez primeros dias de sus sesiones, en memorias razonadas y documentadas, de lo que hubieren hecho y crean conveniente que se haga en sus respectivos ramos. presentaran tambien la cuenta de los fondos que hubieren manejado. en especial, el ministro a cuyo despacho corresponda la administracion general de las rentas de "
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 103 los ministros presentaran sus memorias y cuentas el dia 19 de abril, y si aun no se hubieren instalado las camaras legislativas las dejaran en poder del encargado de la presidencia de la republica a fin de que este las remita al congreso al reunirse. **"
+  },
+  {
+   "anios": [
+    1928,
+    1931
+   ],
+   "texto": "articulo 118.** la corte federal y de casacion se compondra de siete vocales, que deben ser venezolanos por nacimiento, mayores de treinta anos y abogados de la republica, los cuales duraran en sus funciones siete anos, pero al vencimiento de estos seguiran en el ejercicio de las mismas mientras no tomaren posesion los que hayan de reemplazarlos. la corte actuara constituida en salas conforme lo d"
+  },
+  {
+   "anios": [
+    1928,
+    1929
+   ],
+   "texto": "articulo 123.** esta constitucion es susceptible de reformas totales o parciales, pero ni unas ni otras se declararan sino por el congreso nacional, en sus sesiones ordinarias, y cuando sean solicitadas por las tres cuartas partes de las asambleas legislativas de los estados reunidas en sesiones ordinarias. no se haran las enmiendas o adiciones sino en los puntos en que coincidiere la mayoria de l"
+  },
+  {
+   "anios": [
+    1928,
+    1931
+   ],
+   "texto": "articulo 129.** seguiran en vigencia las actuales constituciones de los estados mientras ellos no las derogaren. ### **disposiciones finales** **"
+  },
+  {
+   "anios": [
+    1929,
+    1931
+   ],
+   "texto": "articulo 8.** los territorios federales son el amazonas y el delta amacuro. se organizaran por leyes especiales con los limites que respectivamente tienen en la actualidad. los limites de dichos territorios y los del distrito federal con los estados vecinos podran ser modificados mediante convenios que con los gobiernos de estos celebre el poder ejecutivo federal y aprueben el congreso nacional y "
+  },
+  {
+   "anios": [
+    1929,
+    1931
+   ],
+   "texto": "articulo 54.** los periodos constitucionales federales se contaran desde el 19 de abril de 1929 y duraran siete anos; dentro de ellos se renovara el poder legislativo, como se determina en esta constitucion. ### **titulo v: del poder legislativo** #### **seccion primera: del congreso** **"
+  },
+  {
+   "anios": [
+    1929,
+    1945
+   ],
+   "texto": "articulo 59.** son atribuciones privativas de la camara de diputados: 1. dar voto de censura a los ministros del despacho cuyos actos lo merecieren, a juicio de la camara; pero el presidente de la republica no estara obligado a removerlos mientras la corte federal y de casacion no declare que hay motivo legal para someterlos a juicio; 2. las demas que le senalen las leyes. #### **seccion tercera: "
+  },
+  {
+   "anios": [
+    1929,
+    1931
+   ],
+   "texto": "articulo 72.** los senadores y diputados no podran celebrar con el ejecutivo federal contratos propios ni ajenos, ni gestionar ante el reclamaciones de otro. **"
+  },
+  {
+   "anios": [
+    1929,
+    1931
+   ],
+   "texto": "articulo 90.** la ley entrara en vigencia en la fecha que ella misma senale, y si no la indicare entrara a regir desde su publicacion en la gaceta oficial de los estados unidos de venezuela. **"
+  },
+  {
+   "anios": [
+    1929,
+    1931
+   ],
+   "texto": "articulo 102.** el presidente de la republica solo es responsable por traicion a la patria y por delitos comunes. **"
+  },
+  {
+   "anios": [
+    1929,
+    1931
+   ],
+   "texto": "articulo 11; 17. designar el 19 de abril del ano en que comience cada periodo constitucional federal el vocal de la misma corte que haya de encargarse del poder ejecutivo al tenor del"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 99 fue ratificada por dieciocho asambleas legislativas; el congreso de los estados unidos de venezuela ### **considerando** que escrutado el voto de las asambleas legislativas de los estados sobre las enmiendas y adiciones a la constitucion propuestas por el congreso y sometidas a la deliberacion de aquellas, de conformidad con el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 130 fue ratificada por dieciocho asambleas legislativas; 17. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 5 fue ratificada por dieciocho asambleas legislativas; 2. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 17 fue ratificada por catorce asambleas legislativas; 3. que la adicion propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 18 no fue ratificada sino por trece asambleas legislativas; 4. que la enmienda propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 33 fue ratificada por catorce asambleas legislativas; 5. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 35 fue ratificada por dieciocho asambleas legislativas; 6. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 37 fue ratificada por dieciocho asambleas legislativas; 7. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 54 fue ratificada por dieciocho asambleas legislativas; 8. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 55 fue ratificada por catorce asambleas legislativas; 9. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 56 fue ratificada por dieciseis asambleas legislativas; 10. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 57 fue ratificada por dieciocho asambleas legislativas; 11. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 61 fue ratificada por dieciocho asambleas legislativas; 12. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 76 fue ratificada por dieciocho asambleas legislativas; 13. que la propuesta en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 1.** se declara sancionada la presente constitucion de los estados unidos de venezuela con las enmiendas y adiciones propuestas por el congreso nacional, excepto la enmienda contenida en el"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 2.** la presente constitucion sera firmada por todos los miembros del congreso nacional y se presentara al ciudadano presidente de los estados unidos de venezuela para el ejecutese de ley. **"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 10.** son dependencias federales las islas venezolanas del mar de las antillas, excepto las de margarita y coche que constituyen el estado nueva esparta. estas dependencias pueden ser elevadas a la categoria de territorios federales. el gobierno y administracion de dichas dependencias corresponden directamente al ejecutivo federal. **"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 11.** las controversias existentes entre los estados por razon de sus limites, y las que en lo sucesivo surgieren por la misma causa, entre ellos o con el distrito federal o los territorios federales, seran decididas por la corte federal y de casacion, mediante el procedimiento que paute la ley. #### **seccion segunda: bases de la union** **"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 17. los productos de la agricultura, la cria y la pesqueria de peces comestibles, solo estaran sujetos a los impuestos municipales sobre detalles de comercio, sin que puedan dichos productos gravarse con impuestos especiales ni gravarse desigualmente su venta al detalle. **"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 21.** el gobierno federal podra erigir en el territorio de los estados, los fuertes, muelles, almacenes, astilleros, aerodromos, penitenciarias, estaciones de cuarentenas y demas obras necesarias para la administracion federal. **"
+  },
+  {
+   "anios": [
+    1936,
+    1945
+   ],
+   "texto": "articulo 22.** los estados no permitiran en su territorio enganches o levas que puedan tener por objeto atacar la paz, la libertad o independencia de otras naciones ni perturbar la paz interna de la republica. **"
+  }
+ ],
+ "continuidad": [
+  {
+   "de": 1811,
+   "a": 1819,
+   "heredadas": 1,
+   "total_nuevo": 258,
+   "pct": 0.4
+  },
+  {
+   "de": 1819,
+   "a": 1821,
+   "heredadas": 2,
+   "total_nuevo": 194,
+   "pct": 1.0
+  },
+  {
+   "de": 1821,
+   "a": 1830,
+   "heredadas": 0,
+   "total_nuevo": 240,
+   "pct": 0.0
+  },
+  {
+   "de": 1830,
+   "a": 1857,
+   "heredadas": 4,
+   "total_nuevo": 134,
+   "pct": 3.0
+  },
+  {
+   "de": 1857,
+   "a": 1858,
+   "heredadas": 1,
+   "total_nuevo": 170,
+   "pct": 0.6
+  },
+  {
+   "de": 1858,
+   "a": 1864,
+   "heredadas": 0,
+   "total_nuevo": 127,
+   "pct": 0.0
+  },
+  {
+   "de": 1864,
+   "a": 1874,
+   "heredadas": 50,
+   "total_nuevo": 135,
+   "pct": 37.0
+  },
+  {
+   "de": 1874,
+   "a": 1881,
+   "heredadas": 22,
+   "total_nuevo": 133,
+   "pct": 16.5
+  },
+  {
+   "de": 1881,
+   "a": 1891,
+   "heredadas": 94,
+   "total_nuevo": 134,
+   "pct": 70.1
+  },
+  {
+   "de": 1891,
+   "a": 1893,
+   "heredadas": 13,
+   "total_nuevo": 176,
+   "pct": 7.4
+  },
+  {
+   "de": 1893,
+   "a": 1901,
+   "heredadas": 21,
+   "total_nuevo": 178,
+   "pct": 11.8
+  },
+  {
+   "de": 1901,
+   "a": 1904,
+   "heredadas": 17,
+   "total_nuevo": 153,
+   "pct": 11.1
+  },
+  {
+   "de": 1904,
+   "a": 1909,
+   "heredadas": 33,
+   "total_nuevo": 178,
+   "pct": 18.5
+  },
+  {
+   "de": 1909,
+   "a": 1914,
+   "heredadas": 44,
+   "total_nuevo": 243,
+   "pct": 18.1
+  },
+  {
+   "de": 1914,
+   "a": 1922,
+   "heredadas": 96,
+   "total_nuevo": 154,
+   "pct": 62.3
+  },
+  {
+   "de": 1922,
+   "a": 1925,
+   "heredadas": 5,
+   "total_nuevo": 150,
+   "pct": 3.3
+  },
+  {
+   "de": 1925,
+   "a": 1928,
+   "heredadas": 86,
+   "total_nuevo": 155,
+   "pct": 55.5
+  },
+  {
+   "de": 1928,
+   "a": 1929,
+   "heredadas": 124,
+   "total_nuevo": 160,
+   "pct": 77.5
+  },
+  {
+   "de": 1929,
+   "a": 1931,
+   "heredadas": 96,
+   "total_nuevo": 158,
+   "pct": 60.8
+  },
+  {
+   "de": 1931,
+   "a": 1936,
+   "heredadas": 23,
+   "total_nuevo": 176,
+   "pct": 13.1
+  },
+  {
+   "de": 1936,
+   "a": 1945,
+   "heredadas": 118,
+   "total_nuevo": 178,
+   "pct": 66.3
+  },
+  {
+   "de": 1945,
+   "a": 1947,
+   "heredadas": 1,
+   "total_nuevo": 289,
+   "pct": 0.3
+  },
+  {
+   "de": 1947,
+   "a": 1953,
+   "heredadas": 2,
+   "total_nuevo": 145,
+   "pct": 1.4
+  },
+  {
+   "de": 1953,
+   "a": 1961,
+   "heredadas": 0,
+   "total_nuevo": 298,
+   "pct": 0.0
+  },
+  {
+   "de": 1961,
+   "a": 1999,
+   "heredadas": 0,
+   "total_nuevo": 368,
+   "pct": 0.0
+  }
+ ]
+}
