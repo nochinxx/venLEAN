@@ -15,3 +15,6 @@ build/
 
 # Figuras extraídas automáticamente de los PDF: se regeneran, no se versionan
 fuentes/**/*-figures/
+
+# Notas internas de trabajo (no forman parte del proyecto publico)
+CLAUDE.md
