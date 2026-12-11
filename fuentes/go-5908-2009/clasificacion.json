@@ -1,0 +1,3069 @@
+{
+ "seguros": [
+  1,
+  3,
+  4,
+  7,
+  8,
+  10,
+  11,
+  12,
+  13,
+  14,
+  17,
+  19,
+  20,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  34,
+  35,
+  36,
+  37,
+  38,
+  40,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  57,
+  59,
+  60,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  90,
+  92,
+  93,
+  94,
+  95,
+  96,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  128,
+  130,
+  131,
+  133,
+  134,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  157,
+  159,
+  161,
+  163,
+  164,
+  165,
+  166,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  175,
+  176,
+  177,
+  180,
+  181,
+  182,
+  183,
+  186,
+  189,
+  190,
+  191,
+  193,
+  195,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  209,
+  210,
+  211,
+  212,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  225,
+  226,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  236,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  245,
+  247,
+  248,
+  249,
+  250,
+  251,
+  253,
+  254,
+  255,
+  257,
+  258,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  268,
+  269,
+  271,
+  273,
+  274,
+  276,
+  278,
+  280,
+  281,
+  282,
+  285,
+  287,
+  288,
+  289,
+  290,
+  292,
+  294,
+  295,
+  297,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  308,
+  310,
+  311,
+  312,
+  313,
+  314,
+  316,
+  317,
+  318,
+  319,
+  322,
+  324,
+  326,
+  328,
+  330,
+  333,
+  334,
+  335,
+  337,
+  340,
+  344,
+  345,
+  347,
+  348,
+  349
+ ],
+ "filas": [
+  {
+   "num": 1,
+   "cat": "IDENTICO",
+   "apar": 2,
+   "todas": [
+    "IDENTICO",
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 2,
+   "cat": "SUSTANTIVA",
+   "apar": 2,
+   "todas": [
+    "IDENTICO",
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 3,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 4,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 5,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 6,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 7,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 8,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 9,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 10,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 11,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 12,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 13,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 14,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 15,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 16,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 17,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 18,
+   "cat": "TILDES",
+   "apar": 1,
+   "todas": [
+    "TILDES"
+   ]
+  },
+  {
+   "num": 19,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 20,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 21,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 22,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 23,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 24,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 25,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 26,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 27,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 28,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 29,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 30,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 31,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 32,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 33,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 34,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 35,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 36,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 37,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 38,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 39,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 40,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 41,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 42,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 43,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 44,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 45,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 46,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 47,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 48,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 49,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 50,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 51,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 52,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 53,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 54,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 55,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 56,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 57,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 58,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 59,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 60,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 61,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 62,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 63,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 64,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 65,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 66,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 67,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 68,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 69,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 70,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 71,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 72,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 73,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 74,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 75,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 76,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 77,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 78,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 79,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 80,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 81,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 82,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 83,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 84,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 85,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 86,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 87,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 88,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 89,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 90,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 91,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 92,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 93,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 94,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 95,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 96,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 97,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 98,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 99,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 100,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 101,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 102,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 103,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 104,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 105,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 106,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 107,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 108,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 109,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 110,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 111,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 112,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 113,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 114,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 115,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 116,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 117,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 118,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 119,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 120,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 121,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 122,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 123,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 124,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 125,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 126,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 127,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 128,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 129,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 130,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 131,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 132,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 133,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 134,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 135,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 136,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 137,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 138,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 139,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 140,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 141,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 142,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 143,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 144,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 145,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 146,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 147,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 148,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 149,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 150,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 151,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 152,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 153,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 154,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 155,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 156,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 157,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 158,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 159,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 160,
+   "cat": "MAYUSCULAS",
+   "apar": 2,
+   "todas": [
+    "TIPOGRAFIA",
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 161,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 162,
+   "cat": "PUNTUACION",
+   "apar": 2,
+   "todas": [
+    "TIPOGRAFIA",
+    "PUNTUACION"
+   ]
+  },
+  {
+   "num": 163,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 164,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 165,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 166,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 167,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 168,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 169,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 170,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 171,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 172,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 173,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 174,
+   "cat": "PUNTUACION",
+   "apar": 2,
+   "todas": [
+    "TIPOGRAFIA",
+    "PUNTUACION"
+   ]
+  },
+  {
+   "num": 175,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 176,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 177,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 178,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 179,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 180,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 181,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 182,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 183,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 184,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 185,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 186,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 187,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 188,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 189,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 190,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 191,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 192,
+   "cat": "TIPOGRAFIA",
+   "apar": 2,
+   "todas": [
+    "TIPOGRAFIA",
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 193,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 194,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 195,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 196,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 197,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 198,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 199,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 200,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 201,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 202,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 203,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 204,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 205,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 206,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 207,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 208,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 209,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 210,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 211,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 212,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 213,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 214,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 215,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 216,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 217,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 218,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 219,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 220,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 221,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 222,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 223,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 224,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 225,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 226,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 227,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 228,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 229,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 230,
+   "cat": "IDENTICO",
+   "apar": 2,
+   "todas": [
+    "IDENTICO",
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 231,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 232,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 233,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 234,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 235,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 236,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 237,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 238,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 239,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 240,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 241,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 242,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 243,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 244,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 245,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 246,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 247,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 248,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 249,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 250,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 251,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 252,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 253,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 254,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 255,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 256,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 257,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 258,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 259,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 260,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 261,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 262,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 263,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 264,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 265,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 266,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 267,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 268,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 269,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 270,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 271,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 272,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 273,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 274,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 275,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 276,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 277,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 278,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 279,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 280,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 281,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 282,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 283,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 284,
+   "cat": "AUSENTE",
+   "apar": 1
+  },
+  {
+   "num": 285,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 286,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 287,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 288,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 289,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 290,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 291,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 292,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 293,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 294,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 295,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 296,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 297,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 298,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 299,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 300,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 301,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 302,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 303,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 304,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 305,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 306,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 307,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 308,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 309,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 310,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 311,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 312,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 313,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 314,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 315,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 316,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 317,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 318,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 319,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 320,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 321,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 322,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 323,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 324,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 325,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 326,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 327,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 328,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 329,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 330,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 331,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 332,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 333,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 334,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 335,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 336,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 337,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 338,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 339,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 340,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 341,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 342,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 343,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  },
+  {
+   "num": 344,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 345,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 346,
+   "cat": "MAYUSCULAS",
+   "apar": 1,
+   "todas": [
+    "MAYUSCULAS"
+   ]
+  },
+  {
+   "num": 347,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 348,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 349,
+   "cat": "IDENTICO",
+   "apar": 1,
+   "todas": [
+    "IDENTICO"
+   ]
+  },
+  {
+   "num": 350,
+   "cat": "SUSTANTIVA",
+   "apar": 1,
+   "todas": [
+    "SUSTANTIVA"
+   ]
+  }
+ ]
+}

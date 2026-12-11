@@ -17,6 +17,9 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 > - La cadena de herramientas compila: Lean **4.36.0**, `lake build` en verde.
 > - **Primer artículo formalizado:** el **230**, con cuatro enunciados
 >   verificados por el núcleo. Ver [`Casos/001-reeleccion-indefinida.md`](Casos/001-reeleccion-indefinida.md).
+> - **Cotejo completo del cuerpo:** 259 de los 350 artículos coinciden
+>   exactamente entre dos ediciones oficiales. **Cero referencias cruzadas
+>   rotas** — ver [`Casos/002-referencias-cruzadas.md`](Casos/002-referencias-cruzadas.md).
 > - Los otros cuatro artículos enmendados (160, 162, 174, 192) **no** se
 >   codifican todavía: las ediciones oficiales disponibles discrepan entre sí y
 >   no hay facsímil que dirima ([issue #5](https://github.com/nochinxx/venLEAN/issues/5)).
@@ -196,6 +199,15 @@ nada. Cualquier dependencia nueva debe justificarse en su *pull request*.
 
 Cada *push* y cada *pull request* ejecuta `lake build` en CI, así que el estado de
 la verificación es público y no depende de la máquina de nadie.
+
+---
+
+## Hallazgos hasta ahora
+
+| Caso | Hallazgo | Etiqueta |
+|---|---|---|
+| [001](Casos/001-reeleccion-indefinida.md) | La reelección presidencial indefinida es la supresión de cinco palabras del Art. 230 | **Lean** + Lectura |
+| [002](Casos/002-referencias-cruzadas.md) | El texto casi no se cita a sí mismo: 17 referencias numéricas, **ninguna rota** | **Lean** + Lectura |
 
 ---
 

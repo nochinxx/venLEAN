@@ -32,9 +32,19 @@ import sys
 import unicodedata
 from pathlib import Path
 
-# Encabezado de artículo: tolera negritas/cursivas de Markdown alrededor.
+# Encabezado de artículo.
+#
+# EXIGE negrita (`**`). Sin esa exigencia, las referencias cruzadas en prosa
+# corrida ("...del artículo 1º del Estatuto...") se tomaban por encabezados y se
+# tragaban decenas de miles de caracteres hasta el siguiente encabezado real.
+# Eso inflaba las discrepancias de forma masiva: la primera pasada dio 113
+# artículos "con diferencias sustantivas", casi todas falsas.
+#
+# NO se ancla a principio de línea: la extracción a dos columnas del TSJ pega
+# los encabezados del anexo en medio de la línea. La negrita basta para
+# distinguirlos, porque las referencias en prosa nunca van en negrita.
 PATRON_ARTICULO = re.compile(
-    r"(?:\*\*|__|\*|_)*\s*Art[íi]culo\s+(\d+)\s*\.?\s*(?:\*\*|__|\*|_)*",
+    r"\*\*[_*\s]*Art[ÍIíi]culo\s+(\d+)[.\s_*]*\*\*[ \t]*\.?",
     re.IGNORECASE,
 )
 
@@ -55,6 +65,9 @@ def normalizar(texto: str) -> str:
     t = re.sub(r"(\*\*|__|\*|_)", "", t)
     # Imágenes/enlaces de Markdown que mete el extractor.
     t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", t)
+    # Marcadores de encabezado de Markdown (#, ##, ...) que el extractor
+    # intercala según el tamaño de letra del PDF. No son texto del documento.
+    t = re.sub(r"(?:^|\s)#{1,6}(?=\s|$)", " ", t, flags=re.MULTILINE)
     # Números de página sueltos en su propia línea.
     t = re.sub(r"^\s*\d{1,3}\s*$", " ", t, flags=re.MULTILINE)
     # Espacios.
@@ -81,6 +94,8 @@ def extraer_articulos(ruta: Path, numeros: set[int]) -> dict[int, list[str]]:
             continue
         fin = coincidencias[i + 1].start() if i + 1 < len(coincidencias) else len(texto)
         cuerpo = normalizar(texto[m.end():fin])
+        # Algunos documentos separan el punto del encabezado: "**_Artículo 1_** ."
+        cuerpo = cuerpo.lstrip(". ").strip()
         if cuerpo:
             resultado[num].append(cuerpo)
 

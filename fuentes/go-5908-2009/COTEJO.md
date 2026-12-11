@@ -130,6 +130,63 @@ detectar discrepancias, nada más.
    se dirima la cuestión de mayúsculas.
 4. **Falta un facsímil de la 5.908**, no solo de la 36.680. Issue nuevo.
 
+---
+
+## Segunda pasada — los 350 artículos (10-12-2026)
+
+Tras el cotejo de los cinco artículos enmendados se corrió el contraste completo
+sobre **todo el cuerpo**, con `herramientas/clasificar.py`, que ordena las
+diferencias por gravedad en vez de limitarse a "igual / distinto".
+
+| Categoría | Artículos | Qué significa |
+|---|---|---|
+| **IDÉNTICO** | **259** | Coinciden tras normalizar espacios y énfasis |
+| MAYÚSCULAS | 39 | Solo difiere el uso de mayúsculas |
+| PUNTUACIÓN | 2 | Solo difiere puntuación |
+| TIPOGRAFÍA | 1 | Solo signos (`º`/`°`) |
+| TILDES | 1 | Solo tildes |
+| **Sin resolver** | **47** | El cotejo automático no concluye |
+| Ausente | 1 | No se extrajo de una de las copias |
+
+**259 de 350 artículos coinciden exactamente entre las dos ediciones.**
+
+### Sobre los 47 "sin resolver"
+
+⚠ **No son 47 artículos que difieran en su texto.** Son 47 que la comparación
+automática no resuelve. Las revisiones manuales hechas resultaron artefactos:
+
+- el **último artículo absorbe el pie del documento** (firmas, disposiciones,
+  índice), así que su longitud difiere sin que difiera el artículo;
+- las **Disposiciones Transitorias** se le pegan al Art. 350;
+- la extracción a dos columnas del TSJ une encabezados en una sola línea.
+
+Ejemplo comprobado: el **Art. 2** aparecía como "sustantiva". Su cuerpo es
+idéntico (363 caracteres en ambas); la discrepancia estaba en el *Artículo 2 de
+la Enmienda*, cuyo texto arrastra el cierre del documento (2.988 frente a 11.501
+caracteres).
+
+**Por eso se publica como "sin resolver" y no como "difieren".** La diferencia
+entre esas dos palabras es la diferencia entre un dato y una acusación.
+
+### La herramienta estaba mal, y se arregló
+
+La primera ejecución dio **113 artículos con diferencias sustantivas**. Falso.
+Dos errores propios:
+
+1. El patrón de encabezado **no exigía negrita**. Una referencia en prosa
+   —`...del artículo 1º del Estatuto de Funcionamiento...`— pasaba por
+   encabezado y **se tragaba 42.751 caracteres**.
+2. Marcadores `###` de Markdown y un punto suelto se colaban en el cuerpo.
+
+Corregido: 113 → 47, y los revisados resultaron artefactos. El `Art. 230` siguió
+dando idéntico antes y después del arreglo, así que el Caso 001 no se vio
+afectado.
+
+Esto queda escrito porque **es el riesgo del proyecto hecho visible**: una
+expresión regular mal puesta produce cifras con aspecto de hallazgo.
+
+---
+
 ## Lo que este cotejo NO demuestra
 
 - No demuestra que el texto base sea el de la Gaceta impresa. Solo que dos
