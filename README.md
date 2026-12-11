@@ -15,9 +15,11 @@ Inspirado en [`maria-rcks/chiLEAN`](https://github.com/maria-rcks/chiLEAN)
 > - Las fuentes de la Vía A están establecidas y citadas (ver [`FUENTES.md`](FUENTES.md)),
 >   y cotejadas contra copias independientes (ver [`COTEJO.md`](fuentes/go-5908-2009/COTEJO.md)).
 > - La cadena de herramientas compila: Lean **4.36.0**, `lake build` en verde.
-> - Todavía **no** se ha formalizado ningún artículo. `VenLEAN/Prueba.lean` es
->   desechable: solo comprueba que el núcleo acepta demostraciones válidas y
->   **rechaza** las inválidas.
+> - **Primer artículo formalizado:** el **230**, con cuatro enunciados
+>   verificados por el núcleo. Ver [`Casos/001-reeleccion-indefinida.md`](Casos/001-reeleccion-indefinida.md).
+> - Los otros cuatro artículos enmendados (160, 162, 174, 192) **no** se
+>   codifican todavía: las ediciones oficiales disponibles discrepan entre sí y
+>   no hay facsímil que dirima ([issue #5](https://github.com/nochinxx/venLEAN/issues/5)).
 
 ---
 
@@ -131,13 +133,14 @@ Artículo 2 — segura, porque el Artículo 2 es explícito, pero interpretació
 
 ---
 
-## Estructura prevista
+## Estructura
 
 ```
+Casos/        hallazgos en prosa, cada uno etiquetado Lean o Lectura
+herramientas/ utilidades de cotejo y verificación
 VenLEAN/
-  Const/      el texto como datos, por capítulo
+  Const/      el texto como datos, por artículo
   Reformas/   cada cambio como un paso replicable, con su cita de Gaceta
-  Casos/      hallazgos, cada uno etiquetado Lean o Lectura
 fuentes/      reproducciones oficiales, texto extraído y cotejos
 
 VenLEAN.lean  raíz de la biblioteca
