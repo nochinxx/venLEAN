@@ -31,6 +31,7 @@
   37,
   38,
   40,
+  41,
   42,
   43,
   44,
@@ -45,6 +46,7 @@
   54,
   55,
   57,
+  58,
   59,
   60,
   61,
@@ -75,6 +77,7 @@
   87,
   88,
   90,
+  91,
   92,
   93,
   94,
@@ -115,6 +118,7 @@
   131,
   133,
   134,
+  135,
   136,
   137,
   138,
@@ -152,6 +156,7 @@
   175,
   176,
   177,
+  179,
   180,
   181,
   182,
@@ -193,6 +198,7 @@
   224,
   225,
   226,
+  227,
   228,
   229,
   230,
@@ -220,6 +226,7 @@
   253,
   254,
   255,
+  256,
   257,
   258,
   260,
@@ -262,6 +269,7 @@
   304,
   305,
   306,
+  307,
   308,
   310,
   311,
@@ -279,6 +287,7 @@
   326,
   327,
   328,
+  329,
   330,
   331,
   333,
@@ -622,10 +631,10 @@
   },
   {
    "num": 41,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -758,10 +767,10 @@
   },
   {
    "num": 58,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -1022,10 +1031,10 @@
   },
   {
    "num": 91,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -1374,10 +1383,10 @@
   },
   {
    "num": 135,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -1729,10 +1738,10 @@
   },
   {
    "num": 179,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -2114,10 +2123,10 @@
   },
   {
    "num": 227,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -2347,10 +2356,10 @@
   },
   {
    "num": 256,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -2752,10 +2761,10 @@
   },
   {
    "num": 307,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {
@@ -2928,10 +2937,10 @@
   },
   {
    "num": 329,
-   "cat": "SUSTANTIVA",
+   "cat": "IDENTICO",
    "apar": 1,
    "todas": [
-    "SUSTANTIVA"
+    "IDENTICO"
    ]
   },
   {

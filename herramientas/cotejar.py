@@ -59,6 +59,11 @@ GUIONES = {"–": "-", "—": "-", "‒": "-", "―": "-", "−": "-"}
 def normalizar(texto: str) -> str:
     """Normalización conservadora. Ver docstring del módulo."""
     t = unicodedata.normalize("NFC", texto)
+    # Guionado duro de fin de línea: "requie-\nre" -> "requiere".
+    # DEBE ir ANTES de colapsar espacios. Si no, el salto de línea se convierte
+    # en un espacio y queda "requie- re", que NO está en el documento: lo
+    # fabricaba esta misma función. Causaba 32 palabras partidas en Corpus.lean.
+    t = re.sub(r"(\w)-[ \t]*\n\s*(\w)", r"\1\2", t)
     for malo, bueno in {**COMILLAS, **GUIONES}.items():
         t = t.replace(malo, bueno)
     # Marcadores de énfasis de Markdown.

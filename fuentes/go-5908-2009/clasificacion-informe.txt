@@ -2,7 +2,7 @@
 CLASIFICACIÓN  tsj-texto.md  vs  cebm-texto.md
 ======================================================================
 
-IDENTICO      296 artículos
+IDENTICO      305 artículos
 
 TIPOGRAFIA      1 artículos
   192
@@ -16,14 +16,14 @@ TILDES          1 artículos
 PUNTUACION      2 artículos
   162, 174
 
-SUSTANTIVA     43 artículos
-  2, 5, 9, 16, 21, 32-33, 41, 49, 58, 75, 89, 91, 110, 127, 132, 135, 145, 156, 178-179, 184, 187, 194, 208, 213, 227, 244, 256, 259, 270, 275, 293, 296, 307, 309, 320, 323, 329, 332, 338, 342-343
+SUSTANTIVA     34 artículos
+  2, 5, 9, 16, 21, 32-33, 49, 75, 89, 110, 127, 132, 145, 156, 178, 184, 187, 194, 208, 213, 244, 259, 270, 275, 293, 296, 309, 320, 323, 332, 338, 342-343
 
 SIN_BASE        1 artículos
   284
 
 ======================================================================
-CODIFICABLES SIN DECISIÓN HUMANA: 296 de 350
+CODIFICABLES SIN DECISIÓN HUMANA: 305 de 350
 ======================================================================
 
 JSON -> fuentes/go-5908-2009/clasificacion.json
