@@ -176,9 +176,21 @@ def main() -> int:
 
         ok, motivo = descargar(url, destino, args.tope_archivo_mb)
         if not ok:
-            print(f"  FALLO   {url[:60]} — {motivo}")
+            # DESCONOCIDO no es lo mismo que VACÍO.
+            #
+            # Un 429, un 000 o un timeout son una CAÍDA, no una ausencia. Si se
+            # registran como "no existe", el método fabrica un hallazgo
+            # negativo: concluye que no hay material sobre alguien cuando lo
+            # que hubo fue un servidor caído. En un perfil de persona eso es
+            # sesgo por omisión producido por la propia herramienta.
+            caida = any(x in motivo for x in ("rc=28", "rc=7", "rc=6", "rc=35",
+                                              "timeout", "429", "503"))
+            estado = "INACCESIBLE" if caida else "FALLO"
+            print(f"  {estado:<7} {url[:58]} — {motivo}")
             manifiesto["fuentes"].append(
-                {"url": url, "tipo": tipo, "estado": "FALLO", "motivo": motivo})
+                {"url": url, "tipo": tipo, "estado": estado, "motivo": motivo,
+                 "nota": ("no se pudo acceder; NO significa que la fuente no "
+                          "exista") if caida else None})
             continue
 
         n = destino.stat().st_size

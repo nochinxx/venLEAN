@@ -44,10 +44,32 @@ anotar la diferencia aquí.
 | Tope de fuentes por sujeto | 150 |
 | Tope de disco por sujeto | 600 MB |
 | Consultas | las mismas cadenas de búsqueda para todos, registradas aquí |
+| **Variantes del nombre** | **todas**, declaradas por sujeto: con y sin guion, uno y dos apellidos, orden invertido |
 
 **El esfuerzo gastado en cada sujeto se publica.** Si uno acumula 140
 afirmaciones y otro 12, esa asimetría es el mejor indicador de omisión que se
 puede obtener de forma mecánica, y el lector tiene derecho a verla.
+
+## Huecos de archivo conocidos
+
+No son fallos del método: son ausencias del mundo, y condicionan qué puede
+documentarse de cualquier trayectoria venezolana.
+
+| Banda | Estado |
+|---|---|
+| hasta 1922 | CIDEP, *Recopilación de Leyes y Decretos* |
+| **1923–2001** | **ningún archivo institucional la cubre** |
+| 2002 en adelante | Library of Congress |
+| 2011 en adelante | portal oficial |
+
+El hueco de 1923-2001 sólo lo cubren operadores privados: Pandectas Digital
+—gratuito pero con descarga bloqueada— y `gacetaoficial.org`, que indexa gratis
+y vende los facsímiles.
+
+**Es más ancho que el 1923-1998 registrado en `FUENTES-LEYES.md`**, y es el
+hueco que sostiene el peso: para un proyecto cuya afirmación entera descansa en
+procedencia replicable, ochenta años sin archivo institucional es la limitación
+estructural, no una lista de tareas.
 
 ## Coste
 

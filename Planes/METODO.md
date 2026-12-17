@@ -64,6 +64,24 @@ No se interpreta nada en esta etapa; sólo se guarda y se identifica.
 Formatos aceptados: PDF, HTML, transcripción de vídeo. **Nunca audio ni vídeo
 descargados** — ver *Disciplina de recursos*.
 
+> ### ⚠ Desconocido no es lo mismo que vacío
+>
+> Un servidor caído, un 429 o un timeout **no son una ausencia de material**.
+> Registrarlos como "no hay nada" fabrica un hallazgo negativo: el método
+> concluiría que sobre alguien no consta nada cuando lo que ocurrió fue que el
+> archivo estaba fuera de servicio.
+>
+> `acopiar.py` distingue `FALLO` de `INACCESIBLE`, y el segundo lleva anotado
+> que no implica inexistencia. **El sesgo por omisión también se produce por
+> accidente técnico**, no sólo por decisión editorial.
+>
+> Lo mismo con las **variantes del nombre**. En los archivos venezolanos un
+> mismo nombre aparece con y sin guion, con uno o dos apellidos, invertido.
+> Una consulta con una sola forma produce falsos negativos, y la forma de la
+> consulta —no la profundidad del rastreo— determina el resultado. El protocolo
+> de [`REGISTRO.md`](REGISTRO.md) exige declarar **todas** las variantes
+> buscadas.
+
 ### 2. Perfil documentado
 
 Extraer afirmaciones sobre la persona. Cada afirmación es un registro con
