@@ -1,0 +1,39 @@
+[
+ {
+  "id": "ejemplo-0001",
+  "tipo": "dijo",
+  "sujeto": "Sujeto de Ejemplo",
+  "fecha_hecho": "2026-12",
+  "texto": "En su documento publico afirma que la herramienta formal no interpreta el derecho.",
+  "cita_textual": "Lean no entiende de derecho. No demuestra nada sobre el significado de la ley.",
+  "contexto": "(https://github.com/nochinxx/venLEAN/issues/5)). --- ## ⚠ Lo único que hay que entender antes de leer cualquier cifra **Lean no entiende de derecho. No demuestra nada sobre el significado de la ley.** Un artículo se codifica **a mano** como un enunciado formal — por ejemplo, `periodoPresidencial = 6`. Esa codificació",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": true,
+   "hecho_en_ejercicio": true,
+   "relevancia_publica": "El alcance que un metodo de verificacion se atribuye a si mismo condiciona como debe leerse todo lo que publique."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://github.com/nochinxx/venLEAN/blob/main/README.md",
+   "no_confirmado": null
+  },
+  "aviso_previo": {
+   "enviado": true,
+   "fecha": "2026-12-17",
+   "via": "correo electronico",
+   "respuesta": "sin respuesta al 2026-12-17"
+  },
+  "fuente": {
+   "url": "https://github.com/nochinxx/venLEAN/blob/main/README.md",
+   "tipo": "documento-propio",
+   "medio": "Repositorio venLEAN",
+   "recuperado": "2026-12-17",
+   "cache_local": "README.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "228cedb45684dd6b5082010f6f7bb362c6dacd9fb2057514113b15830b7b12b2",
+   "archivo_web": "https://web.archive.org/web/2026/https://github.com/nochinxx/venLEAN"
+  }
+ }
+]

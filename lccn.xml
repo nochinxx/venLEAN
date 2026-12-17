@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">El  </nonSort>
+    <title>VIII plan de la nación</title>
+    <subTitle>el gran viraje</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Smith Perera, Roberto.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ve</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Mérida, Venezuela</placeTerm>
+    </place>
+    <agent>
+      <namePart>Acción Democrática</namePart>
+    </agent>
+    <agent>
+      <namePart>Universidad Popular Alberto Carnevali</namePart>
+    </agent>
+    <dateIssued>1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>26 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Roberto Smith Perera.</note>
+  <classification authority="lcc">MLCS 98/10460 (H)</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Colección Seminarios</title>
+      <partNumber>7</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">98127350</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980318</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161612.2</recordChangeDate>
+    <recordIdentifier>4039292</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

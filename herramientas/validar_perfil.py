@@ -64,13 +64,25 @@ VALORATIVAS = {
     "pretendia", "buscaba beneficiarse", "con la intencion de",
 }
 
-TIPO_A_ETIQUETA = {
-    "dijo": "Documentado",
-    "hizo": "Documentado",
-    "atribuido": "Atribuido",
-}
+def etiqueta_esperada(tipo: str, relacion: str) -> str:
+    """
+    La etiqueta depende del tipo Y de quién produce la fuente.
 
-OBLIGATORIOS = ["id", "tipo", "sujeto", "texto", "cita_textual", "contexto", "fuente"]
+    La primera versión era una tabla `tipo -> etiqueta`, y eso hacía que una
+    cita de la propia web del sujeto saliera como `Documentado`. Lo detectó el
+    primer ejemplo completo que se intentó construir con el esquema.
+    """
+    if tipo == "atribuido":
+        return "Atribuido"
+    if relacion and relacion != "independiente":
+        return "Autodeclarado"
+    return "Documentado"
+
+
+TIPOS = {"dijo", "hizo", "atribuido"}
+
+OBLIGATORIOS = ["id", "tipo", "sujeto", "texto", "cita_textual", "contexto",
+                "fuente", "interes_publico", "diligencia", "aviso_previo"]
 
 # Qué clase de fuente puede sostener qué clase de afirmación.
 # Sin esta tabla, `hizo` + fuente del propio sujeto producía etiqueta
@@ -121,14 +133,15 @@ def validar(af: dict, origen: str, vistos: set[str]) -> list[str]:
         fallos.append(f"{pre}: fuente.recuperado ausente o mal formada")
 
     tipo = af["tipo"]
-    if tipo not in TIPO_A_ETIQUETA:
+    if tipo not in TIPOS:
         fallos.append(f"{pre}: tipo «{tipo}» desconocido")
     else:
-        esperada = TIPO_A_ETIQUETA[tipo]
+        esperada = etiqueta_esperada(tipo, f.get("relacion_con_el_sujeto", ""))
         if af.get("etiqueta") and af["etiqueta"] != esperada:
             fallos.append(
-                f"{pre}: tipo «{tipo}» exige etiqueta «{esperada}», "
-                f"no «{af['etiqueta']}»")
+                f"{pre}: con tipo «{tipo}» y fuente "
+                f"«{f.get('relacion_con_el_sujeto')}» la etiqueta es "
+                f"«{esperada}», no «{af['etiqueta']}»")
 
     # La regla antidifamación: si lo afirma un tercero, hay que nombrarlo.
     if tipo == "atribuido" and not f.get("medio"):
@@ -159,13 +172,62 @@ def validar(af: dict, origen: str, vistos: set[str]) -> list[str]:
     rel = f.get("relacion_con_el_sujeto")
     if not rel:
         fallos.append(f"{pre}: falta fuente.relacion_con_el_sujeto")
-    elif rel != "independiente" and af.get("etiqueta") == "Documentado":
+
+
+    # --- Defensa del Art. 443.1 CP / Álvarez Ramos §113 ---
+    #
+    # En Venezuela la verdad NO es defensa por defecto: el Art. 443 del Código
+    # Penal prohíbe probarla salvo en tres casos tasados. El único utilizable
+    # aquí es que el ofendido sea funcionario público y el hecho se relacione
+    # con su cargo. Si eso no consta, no hay defensa que construir.
+    ip = af.get("interes_publico") or {}
+    for c in ("sujeto_era_funcionario", "hecho_en_ejercicio"):
+        if c not in ip:
+            fallos.append(f"{pre}: falta interes_publico.{c}")
+    if not (ip.get("relevancia_publica") or "").strip():
+        fallos.append(f"{pre}: falta interes_publico.relevancia_publica")
+    elif len(ip["relevancia_publica"]) < 20:
+        fallos.append(f"{pre}: relevancia_publica demasiado genérica")
+    if ip.get("sujeto_era_funcionario") is False and tipo != "dijo":
         fallos.append(
-            f"{pre}: fuente «{rel}» no es independiente; la etiqueta es "
-            f"«Autodeclarado», no «Documentado»")
+            f"{pre}: el sujeto NO era funcionario y el tipo es «{tipo}». "
+            f"Fuera del Art. 443.1 CP no hay prueba de la verdad admisible: "
+            f"esta afirmación no es defendible y no se publica")
+
+    # Rastro de diligencia: la SC 1013/2001 valora el contraste PREVIO.
+    dil = af.get("diligencia") or {}
+    if "segunda_fuente" not in dil or "no_confirmado" not in dil:
+        fallos.append(f"{pre}: falta el rastro de diligencia (segunda_fuente / no_confirmado)")
+    elif not dil.get("segunda_fuente") and not dil.get("no_confirmado"):
+        fallos.append(
+            f"{pre}: sin segunda fuente y sin declarar qué no se pudo confirmar. "
+            f"Para una persona viva, publicar sin segunda copia no es admisible")
+
+    # Aviso previo al sujeto.
+    av = af.get("aviso_previo") or {}
+    if "enviado" not in av:
+        fallos.append(f"{pre}: falta aviso_previo.enviado")
+    elif av.get("enviado") and not av.get("fecha"):
+        fallos.append(f"{pre}: aviso_previo enviado sin fecha")
+    elif not av.get("enviado") and tipo != "dijo":
+        fallos.append(
+            f"{pre}: tipo «{tipo}» sin aviso previo al sujeto. Sólo las citas "
+            f"de lo que la propia persona dijo públicamente se eximen")
+
+    # Terceros nombrados en la cita.
+    if af.get("terceros_anonimizados") is False:
+        fallos.append(
+            f"{pre}: hay terceros nombrados sin anonimizar. Quien no es el "
+            f"sujeto no tiene condición de figura pública ni el escudo del "
+            f"Art. 443.1")
 
     # Atribuido: estado procesal y respuesta del sujeto, o se imprime la ausencia.
     if tipo == "atribuido":
+        fallos.append(
+            f"{pre}: las afirmaciones «atribuido» se registran pero NO se "
+            f"publican (METODO.md). Repetir una imputación es publicarla: "
+            f"nombrar al tercero no traslada la responsabilidad "
+            f"(Art. 57 CRBV, TSJ/SC 1013-2001)")
         if not af.get("estado_procesal"):
             fallos.append(
                 f"{pre}: imputación sin «estado_procesal». Una denuncia, un "

@@ -11,7 +11,10 @@
     "cita_textual",
     "contexto",
     "fuente",
-    "fecha_hecho"
+    "fecha_hecho",
+    "interes_publico",
+    "diligencia",
+    "aviso_previo"
   ],
   "additionalProperties": false,
   "properties": {
@@ -58,7 +61,9 @@
         "medio",
         "recuperado",
         "cache_local",
-        "relacion_con_el_sujeto"
+        "relacion_con_el_sujeto",
+        "sha256",
+        "archivo_web"
       ],
       "additionalProperties": false,
       "properties": {
@@ -92,7 +97,7 @@
             "null"
           ],
           "pattern": "^[a-f0-9]{64}$",
-          "description": "Hash del documento descargado, cuando se conserva copia."
+          "description": "Hash del documento. OBLIGATORIO: sin copia conservada no hay prueba de la verdad, y con el Art. 443 CP eso significa que no hay defensa. Es un campo probatorio, no archivistico."
         },
         "localizador": {
           "type": [
@@ -106,7 +111,7 @@
             "string",
             "null"
           ],
-          "description": "URL en archive.org. Las fuentes venezolanas desaparecen; sin copia archivada una cita puede volverse incomprobable."
+          "description": "URL en archive.org. OBLIGATORIO por el mismo motivo que sha256: una fuente caida convierte una afirmacion defendible en indefendible."
         },
         "cache_local": {
           "type": "string",
@@ -178,6 +183,95 @@
         null
       ],
       "description": "Obligatorio para toda imputacion de hecho punible. Una denuncia y una condena firme no son lo mismo."
+    },
+    "interes_publico": {
+      "type": "object",
+      "description": "Los tres elementos de Corte IDH, Alvarez Ramos vs. Venezuela (2019), parrafo 113. Coinciden casi exactamente con el supuesto del Art. 443.1 del Codigo Penal, que es la UNICA via fiable por la que la verdad se admite como prueba en una causa por difamacion en Venezuela. Sin estos campos no hay defensa que construir.",
+      "required": [
+        "sujeto_era_funcionario",
+        "hecho_en_ejercicio",
+        "relevancia_publica"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "sujeto_era_funcionario": {
+          "type": "boolean",
+          "description": "Elemento subjetivo: la persona era funcionario publico en la epoca del hecho."
+        },
+        "hecho_en_ejercicio": {
+          "type": "boolean",
+          "description": "Elemento funcional: el hecho se relaciona con el ejercicio de ese cargo."
+        },
+        "relevancia_publica": {
+          "type": "string",
+          "minLength": 20,
+          "description": "Elemento material: por que el tema es de relevancia publica. En una frase, no generica."
+        }
+      }
+    },
+    "diligencia": {
+      "type": "object",
+      "description": "Rastro de la verificacion. TSJ/SC 1013-2001 dice que el juez valora si hubo contraste previo suficiente. El metodo producia el RESULTADO de la diligencia (cita, URL, hash) sin producir su RASTRO.",
+      "required": [
+        "segunda_fuente",
+        "no_confirmado"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "segunda_fuente": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "URL de la segunda copia independiente que corrobora. null si no se encontro."
+        },
+        "no_confirmado": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Que no se pudo confirmar y por que. Se publica."
+        }
+      }
+    },
+    "aviso_previo": {
+      "type": "object",
+      "description": "Aviso al sujeto ANTES de publicar. Es la medida de mayor efecto por unidad de esfuerzo: satisface el contraste previo de la SC 1013-2001, anticipa el Art. 58 CRBV y es el estandar periodistico que el metodo solo cumplia despues.",
+      "required": [
+        "enviado",
+        "fecha",
+        "respuesta"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "enviado": {
+          "type": "boolean"
+        },
+        "fecha": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "via": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "respuesta": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "La respuesta del sujeto, o 'sin respuesta al YYYY-MM-DD'. Se publica junto a la afirmacion."
+        }
+      }
+    },
+    "terceros_anonimizados": {
+      "type": "boolean",
+      "description": "Toda persona nombrada dentro de la cita que NO sea el sujeto va anonimizada: no tiene condicion de figura publica y por tanto no tiene el escudo del Art. 443.1 ni el del interes publico. Es el eslabon mas debil."
     }
   }
 }
