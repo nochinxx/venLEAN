@@ -28,9 +28,26 @@ Heredadas del resto del proyecto, con una añadida que aquí hace falta.
 | **Lectura** | Una lectura de lo que un documento dice | Las citas verificadas; la interpretación no |
 | **Ensayo** | Análisis, comparación, opinión | Decir desde qué supuesto se habla |
 
-**`Atribuido` es la etiqueta que evita la difamación.** Que un medio publique
-que alguien hizo algo no lo convierte en hecho. Se registra que *ese medio lo
-publicó*, con su cita y su fecha, y ahí termina la afirmación del proyecto.
+### ⚠ `Atribuido` se recoge pero **no se publica**
+
+La primera versión de este método decía que `Atribuido` *"es la etiqueta que
+evita la difamación"*. **Eso era falso**, y lo señaló la revisión adversarial
+encargada antes de ejecutar nada.
+
+Como higiene epistémica la distinción es correcta. Como protección no lo es:
+**repetir una imputación es publicarla.** Decir "el medio X afirmó que Y" no
+traslada la responsabilidad a X; crea una publicación nueva. Y este método
+declara explícitamente que no entrevista ni pide la versión del sujeto — que es
+la definición de falta de diligencia.
+
+Por eso, decisión tomada: **las afirmaciones de tipo `atribuido` se registran y
+no entran en el perfil publicado.** Las imputaciones de terceros ya están
+publicadas por sus autores; republicarlas no añade verificación, añade alcance.
+
+Si alguna vez se publicaran, el validador ya exige lo que haría falta:
+`estado_procesal` —una denuncia, un sobreseimiento y una condena firme no son
+lo mismo— y `respuesta_del_sujeto`, que admite "no solicitada" pero **imprime la
+ausencia** en vez de omitirla.
 
 Lo que **no tiene fuente no existe** para este método. No hay categoría para
 "se dice que", "es sabido que" ni "todo el mundo recuerda".
@@ -76,12 +93,46 @@ puede contrastar.
 Dos niveles, y **la distinción entre ellos no es negociable**.
 
 **Nivel 1 — coherencia interna.** ¿La propuesta se contradice a sí misma?
-Dos compromisos incompatibles, cifras que no suman, un plazo que depende de algo
-programado después. Esto es lógica sobre un solo documento, y es lo más
-defendible que produce el método.
+
+En 710 páginas **siempre** hay tensiones, y el número de "contradicciones" que
+salga dependerá de lo agresivo que sea el detector, no de la calidad del plan.
+Este proyecto ya vivió ese desastre: publicó *113 artículos con diferencias
+sustantivas* que eran un fallo de expresión regular (ver
+[`CORRECCIONES.md`](../CORRECCIONES.md)). Un PDF de 710 páginas es un entorno
+**peor** que aquél.
+
+Así que ninguna contradicción se publica sin pasar cinco filtros, declarados en
+el propio hallazgo:
+
+1. **Verificación visual** de las dos páginas en conflicto, abiertas como
+   imagen. El hallazgo dice qué páginas se abrieron.
+2. **Alcance** — ¿rigen al mismo actor, plazo y ámbito?
+3. **Jerarquía** — ¿una es meta y la otra instrumento? Eso es un plan, no una
+   contradicción.
+4. **Prelación** — ¿el documento trae su propia regla de qué prevalece?
+5. **Modelo nulo** — correr el mismo detector sobre un **documento de control**
+   de extensión parecida y **publicar su tasa junto a la del objetivo**. Si el
+   control da 40, encontrar 40 no es un hallazgo. Es lo más barato y lo más
+   valioso de la lista.
+
+**Nada de `Planes/` puede llevar nunca la etiqueta Lean.** Formalizar prosa de
+política pública no es viable, y el esquema ya lo impide. El techo permanente
+de esta etapa es **Lectura**.
 
 **Nivel 2 — propuesta frente a registro.** ¿Lo que propone hoy difiere de lo que
 dijo o hizo antes?
+
+Un cambio de posición es un objeto derivado de dos afirmaciones y tiene **su
+propio esquema** ([`esquema/cambio.json`](esquema/cambio.json)), porque es el
+artefacto más peligroso que produce el método. Exige una `proposicion` única que
+las dos citas afirmen o nieguen —si no se puede escribir, no hay cambio—, los
+dos contextos completos, qué circunstancias cambiaron entre ambas fechas, y la
+explicación del sujeto o la constancia de que no consta.
+
+Y los cambios **nunca se publican solos**: van en una tabla junto a las
+continuidades y con el denominador en la cabecera. Nueve filas sueltas son un
+pliego de cargos; "de 140 posiciones contrastables, 118 se mantienen, 9
+cambiaron, 13 no tienen registro comparable" es información. Cuesta lo mismo.
 
 > ⚠ **Un cambio de posición no es una contradicción, y menos una falta.**
 > Las personas cambian de opinión, y en política suele ser señal de aprendizaje.
@@ -92,11 +143,22 @@ dijo o hizo antes?
 > Publicar "dijo A en 2012 y propone no-A en 2026" es información. Añadir "luego
 > miente" es difamación con pasos previos.
 
-### 5. Síntesis
+### 5. Síntesis — **se genera, no se redacta**
 
-Hacerlo legible para quien no va a leer 710 páginas. La síntesis **no puede
-introducir afirmaciones nuevas**: cada frase remite a un registro de las etapas
-anteriores, o no entra.
+Hacerlo legible para quien no va a leer 710 páginas.
+
+El validador protege un JSON; **el daño se produce en la prosa**. Si la síntesis
+se escribe a mano, toda la contención del método se aplica al insumo de un
+proceso cuyo producto nadie inspecciona: la selección, la yuxtaposición y el
+orden hacen el trabajo que los adjetivos tenían prohibido.
+
+Así que el perfil **lo emite un generador** a partir de los registros, igual que
+`Corpus.lean` se genera y no se teclea:
+
+- orden fijo y cronológico, secciones separadas por tipo;
+- cada frase lleva visible el `id` del registro del que sale;
+- una frase sin `id` no existe, porque el perfil no se escribe a mano;
+- prosa a mano bajo `Planes/` sólo con cabecera `Ensayo` firmada.
 
 ---
 
@@ -133,8 +195,24 @@ Eso impone tres cosas:
 
 > **El sesgo por omisión es el riesgo principal.** Analizar un plan con rigor y
 > no analizar los demás produce un resultado injusto aunque cada afirmación sea
-> cierta. Por eso el primer entregable es la plantilla, y por eso el coste
-> importa tanto como la calidad.
+> cierta.
+
+Admitirlo no basta: un lector no puede descontar un sesgo cuya magnitud
+desconoce. Tres medidas, todas baratas:
+
+1. **Preinscripción** en [`REGISTRO.md`](REGISTRO.md): a quién se piensa
+   analizar, con qué protocolo, y en qué estado va cada uno — **declarado antes
+   de los resultados**. Si un sujeto se abandona, la línea sigue ahí.
+2. **Esfuerzo simétrico y publicado.** El sesgo no se mide; la asimetría de
+   esfuerzo sí. Si un sujeto tiene 140 afirmaciones y otro 12, eso se imprime.
+3. **Denominadores en todo.** "De los N compromisos contrastables, M difieren,
+   K coinciden, P no tienen registro comparable." `K` y `P` salen de la misma
+   pasada y son lo que impide que el perfil se lea como un pliego de cargos.
+
+> **Y si sólo se corre una vez, el título no lleva el nombre de la persona.**
+> Se publica como *"Demostración del método sobre un caso"*, con el sujeto en el
+> subtítulo y el registro de cobertura a la vista. El generador estampa él mismo
+> la advertencia: si es 1 de 4, lo dice en la primera línea.
 
 ## Derecho de réplica
 

@@ -3,7 +3,16 @@
   "title": "Afirmación sobre una persona pública",
   "description": "Unidad mínima del perfil documentado. Toda afirmación publicada por este método es un objeto de este tipo. Si no encaja aquí, no se publica.",
   "type": "object",
-  "required": ["id", "tipo", "sujeto", "texto", "cita_textual", "fuente"],
+  "required": [
+    "id",
+    "tipo",
+    "sujeto",
+    "texto",
+    "cita_textual",
+    "contexto",
+    "fuente",
+    "fecha_hecho"
+  ],
   "additionalProperties": false,
   "properties": {
     "id": {
@@ -12,7 +21,11 @@
       "description": "Identificador estable, p. ej. 'smith-0001'."
     },
     "tipo": {
-      "enum": ["dijo", "hizo", "atribuido"],
+      "enum": [
+        "dijo",
+        "hizo",
+        "atribuido"
+      ],
       "description": "dijo = la persona pronunció/escribió estas palabras. hizo = un registro oficial recoge el acto. atribuido = UN TERCERO lo afirma; se publica como afirmación de ese tercero, nunca como hecho."
     },
     "sujeto": {
@@ -26,17 +39,27 @@
     },
     "cita_textual": {
       "type": "string",
-      "minLength": 15,
-      "description": "Las palabras EXACTAS de la fuente, en su idioma original. Obligatoria sin excepción."
+      "minLength": 60,
+      "description": "Las palabras EXACTAS de la fuente, en su idioma original. Obligatoria sin excepción. Minimo 60 caracteres: tres palabras no son una cita."
     },
     "fecha_hecho": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
-      "description": "Cuándo se dijo o se hizo. null si la fuente no lo precisa."
+      "description": "Cuándo se dijo o se hizo. null si la fuente no lo precisa. Obligatoria para dijo/hizo. Precision mensual minima si el registro va a usarse en un contraste cronologico."
     },
     "fuente": {
       "type": "object",
-      "required": ["url", "tipo", "recuperado"],
+      "required": [
+        "url",
+        "tipo",
+        "medio",
+        "recuperado",
+        "cache_local",
+        "relacion_con_el_sujeto"
+      ],
       "additionalProperties": false,
       "properties": {
         "url": {
@@ -64,27 +87,97 @@
           "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
         },
         "sha256": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "pattern": "^[a-f0-9]{64}$",
           "description": "Hash del documento descargado, cuando se conserva copia."
         },
         "localizador": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "description": "Página, minuto del vídeo, número de artículo."
         },
         "archivo_web": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "description": "URL en archive.org. Las fuentes venezolanas desaparecen; sin copia archivada una cita puede volverse incomprobable."
+        },
+        "cache_local": {
+          "type": "string",
+          "description": "Ruta en el repositorio a la copia del documento. OBLIGATORIA: es lo que permite comprobar que la cita existe. Sin copia local la cita no es verificable por maquina."
+        },
+        "relacion_con_el_sujeto": {
+          "enum": [
+            "independiente",
+            "institucion_dirigida_por_el_sujeto",
+            "del_sujeto"
+          ],
+          "description": "Quien produce la fuente. Cuando no es independiente, la etiqueta derivada es Autodeclarado, no Documentado: el curriculum de alguien no es registro oficial."
         }
       }
     },
     "etiqueta": {
-      "enum": ["Documentado", "Atribuido", "Lectura", "Ensayo"],
+      "enum": [
+        "Documentado",
+        "Autodeclarado",
+        "Atribuido",
+        "Lectura",
+        "Ensayo"
+      ],
       "description": "Se deriva de 'tipo' y la comprueba el validador: dijo/hizo -> Documentado, atribuido -> Atribuido."
     },
     "notas": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "description": "Contexto necesario para no citar fuera de contexto. Nunca valoración."
+    },
+    "contexto": {
+      "type": "string",
+      "minLength": 80,
+      "description": "El parrafo completo que rodea la cita, verificado contra la copia local y que DEBE contener la cita_textual. Obligatorio: impide el recorte que invierte el sentido quitando una negacion."
+    },
+    "estado": {
+      "enum": [
+        "vigente",
+        "corregido",
+        "retirado"
+      ],
+      "description": "Una afirmacion corregida deja rastro en el dato, no solo en CORRECCIONES.md."
+    },
+    "sustituye_a": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "respuesta_del_sujeto": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Solo para atribuido. Cita con URL del desmentido, o 'solicitada el YYYY-MM-DD, sin respuesta al YYYY-MM-DD', o 'no solicitada'. La ausencia se imprime."
+    },
+    "estado_procesal": {
+      "enum": [
+        "denuncia",
+        "investigacion",
+        "imputacion",
+        "acusacion",
+        "condena_firme",
+        "sobreseimiento",
+        "absolucion",
+        "sin_proceso_conocido",
+        null
+      ],
+      "description": "Obligatorio para toda imputacion de hecho punible. Una denuncia y una condena firme no son lo mismo."
     }
   }
 }
