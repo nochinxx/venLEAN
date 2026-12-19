@@ -1,0 +1,184 @@
+{
+ "articulos": {
+  "1": {
+   "titulo": "Form of State and its foundation.",
+   "texto": "The United States of Venezuela constitutes a free, sovereign, independent and organized republic, founded on the Rule of Law that promotes the dignity of the human person to achieve the Common Good."
+  },
+  "2": {
+   "titulo": "National territory and historical continuity.",
+   "texto": "The territory of Venezuela corresponds to that occupied by the Captaincy General of Venezuela in 1810, with the modifications resulting from validly signed international treaties and includes the Essequibo territory, according to its historical titles."
+  },
+  "3": {
+   "titulo": "Ownership and exercise of sovereignty.",
+   "texto": "Sovereignty resides inalienably in the Nation, and is exercised directly or through the bodies established in this Statute. No authority may assume powers or exercise competencies that have not been expressly granted to it."
+  },
+  "4": {
+   "titulo": "Venezuelan Nationality.",
+   "texto": "Venezuelans by birth are those born within the territory of the Republic and those born abroad to a Venezuelan father or mother. Venezuelans by naturalization are those who obtain nationality in accordance with the law. Venezuelan nationality is not lost by acquiring another nationality, except for legal limitations on holding public office."
+  },
+  "5": {
+   "titulo": "Fundamental rights of the human person.",
+   "texto": "Everyone has the right, without any distinction, to the full enjoyment and exercise of the fundamental rights inherent in their human dignity."
+  },
+  "6": {
+   "titulo": "Political Rights and Universal Suffrage",
+   "texto": "Sovereignty resides inalienably in the people, who exercise it through suffrage. The following principles are recognized for political participation:"
+  },
+  "7": {
+   "titulo": "Legal enforceability of rights and prohibition of fictitious rights.",
+   "texto": "The rights recognized in this Statute constitute directly enforceable subjective rights that impose specific obligations on public or private subjects and are judicially protected."
+  },
+  "8": {
+   "titulo": "Action for constitutional protection.",
+   "texto": "Any person may file an urgent and summary amparo action for the immediate protection of their fundamental rights. The procedure will be regulated by law, under the principles of expediency, informality, free access, and effectiveness."
+  },
+  "10": {
+   "titulo": "Private Property and Economic Freedom",
+   "texto": "Private property and economic freedom are recognized as pillars of the constitutional order. Every person has the right to freely produce, exchange, and dispose of goods, services, capital, and ideas, within the limits of the law and public morality."
+  },
+  "11": {
+   "titulo": "Public Utility, Expropriation and Patrimonial Guarantees.",
+   "texto": "The State exercises only powers of organization and regulation over the territory, without this implying ownership or direct economic interest over the assets."
+  },
+  "12": {
+   "titulo": "Constitutional monetary regime.",
+   "texto": "The legal tender of the Republic is the United States dollar."
+  },
+  "13": {
+   "titulo": "Natural resources of the subsoil.",
+   "texto": "The natural resources of the subsoil form part of the original heritage of the Nation and will be administered by the State as trustee for the exclusive benefit of all Venezuelans."
+  },
+  "14": {
+   "titulo": "Hydrocarbons and Energy Regime.",
+   "texto": "In exercising the fiduciary function established in the preceding article, the Republic adopts a model for the exploitation of natural resources based on technical efficiency and economic freedom. Exploration and exploitation are carried out through mineral rights lease agreements that grant ownership of the produced hydrocarbons to the investor, upon payment of the Sovereign National Royalty."
+  },
+  "15": {
+   "titulo": "Of the Royalty and the Citizen's Heritage.",
+   "texto": "The Sovereign National Royalty is established as a direct property right of citizens over the gross value of extracted hydrocarbons. This resource is inalienable by the State and will be automatically transferred to individual accounts in the Savings and Prosperity Fund."
+  },
+  "16": {
+   "titulo": "Sovereign Savings and Prosperity Fund",
+   "texto": "The Venezuelan Savings and Prosperity Fund (FAP) is created as a permanent, automatic and non-political constitutional institution, intended to transform oil revenue into individual savings and intergenerational assets."
+  },
+  "17": {
+   "titulo": "Legal stability of investments.",
+   "texto": "The State guarantees to all productive investment made in accordance with this Constitution and the law, the stability of the legal regime applicable at the time of its realization, in relation to property rights, essential conditions of exploitation, substantive tax regime and dispute resolution mechanisms."
+  },
+  "18": {
+   "titulo": "Fiscal discipline and intergenerational responsibility",
+   "texto": "The State manages public finances under the principle of budgetary balance. The issuance of public debt and the approval of deficits will be exceptional and will only be permitted in cases of war, serious public calamity, or national emergency, with qualified legislative approval. No debt may be incurred that will burden future generations."
+  },
+  "19": {
+   "titulo": "Separation and independence of public powers.",
+   "texto": "The Government of the Republic is exercised through three separate and independent powers: Executive, Legislative and Judicial."
+  },
+  "20": {
+   "titulo": "Executive Power.",
+   "texto": "Executive power is exercised jointly by the President and the Prime Minister, in order to guarantee institutional stability, political accountability, and the balance of powers."
+  },
+  "21": {
+   "titulo": "Of the President of the Republic",
+   "texto": "The President of the Republic is the Head of State and a symbol of national unity. He is elected by direct, free, and secret universal suffrage, with a runoff election if no candidate achieves an absolute majority in the first round. His term is five years, renewable only"
+  },
+  "22": {
+   "titulo": "Of the Prime Minister and the Executive Power",
+   "texto": "The Prime Minister is the Head of Government and leads the Executive Branch. Appointed by the President, the Prime Minister must have the confidence of the legislature, to which they are politically accountable. They can be removed by a vote of no confidence passed by an absolute majority of the legislature. Their responsibilities include:"
+  },
+  "23": {
+   "titulo": "Bicameral Legislative Power and Federal Representation.",
+   "texto": "The Legislative Branch represents the Nation and the States, enacts laws, and exercises political control over the Prime Minister through interpellation, motions of censure, and removal, as provided in this Constitution. Its members shall be elected by universal, single-member district suffrage with runoff elections, free, periodic, and competitive."
+  },
+  "24": {
+   "titulo": "Presidential Veto.",
+   "texto": "The President may veto laws passed by the Legislative Branch, in whole or in part, through a suspensive veto. The veto must be exercised within fifteen days of receiving the text. The"
+  },
+  "25": {
+   "titulo": "Motion of censure against the Prime Minister.",
+   "texto": "The motion of censure against the Prime Minister will require the affirmative vote of two-thirds of the members of Congress meeting in a joint session."
+  },
+  "26": {
+   "titulo": "Judicial Power.",
+   "texto": "Judicial power is exercised by the Supreme Court of Justice and the other courts established by law. The Supreme Court of Justice is the highest judicial authority in the Republic, responsible for ensuring uniformity in the interpretation of the law, the protection of fundamental rights, and the observance of constitutional principles. It is the supreme interpreter of this Constitution and the arbiter of conflicts between the various branches of government and between the different levels of territorial authority. It shall be composed of nine (9) justices of recognized legal experience, proven integrity, and no ties to political parties."
+  },
+  "27": {
+   "titulo": "Of the National Court of the Republic",
+   "texto": "The National Court is created as a permanent jurisdictional body of national competence, integrated into the Judicial Power, with specialized jurisdiction in matters that, by their"
+  },
+  "28": {
+   "titulo": "Territorial organization and municipal principle",
+   "texto": "The Republic is territorially organized on the basis of the Municipality as the original political unit, the State as the territorial coordination entity, and the Federation as the order of national powers."
+  },
+  "29": {
+   "titulo": "Distribution of responsibilities",
+   "texto": "Responsibilities are distributed according to the following principles:"
+  },
+  "30": {
+   "titulo": "Municipal autonomy and powers",
+   "texto": "Municipalities enjoy political, administrative, regulatory and financial autonomy, and exercise their own, non-delegated powers in matters of local interest, including municipal public order, basic public services, urban planning, culture, early childhood education, citizen participation and municipal finance."
+  },
+  "31": {
+   "titulo": "Municipal capacity and territorial reorganization",
+   "texto": "The Municipality will fully exercise its autonomy when it has sufficient functional, fiscal and administrative capacity for the effective exercise of local self-government."
+  },
+  "32": {
+   "titulo": "Resolution of conflicts of competence.",
+   "texto": "In case of conflict of powers, the decision will be made by the superior judicial body established in this Statute, guaranteeing the principle of subsidiarity in favor of the municipalities."
+  },
+  "33": {
+   "titulo": "Principle of control and public responsibility",
+   "texto": "The exercise of public power is subject to control, oversight, and accountability. The State shall have autonomous oversight bodies responsible for protecting legality, public assets, the general interest, and fundamental rights, with functional independence from the other branches of government."
+  },
+  "34": {
+   "titulo": "Nature",
+   "texto": "The Public Responsibility Tribunal of the Republic is an autonomous constitutional body and the Supreme Authority for Anti-Corruption Control and Public Spending Accountability, composed of three (3) members. It exercises external, technical, and independent control over the economic, financial, and asset management of the State at all levels and entities."
+  },
+  "35": {
+   "titulo": "Nature",
+   "texto": "The Public Prosecutor's Office is an autonomous constitutional body responsible for prosecuting crimes on behalf of the State, directing criminal investigations, and ensuring respect for the rule of law. It is responsible for guaranteeing due process, the effective protection of human rights and constitutional guarantees, and defending the general interests of society. In carrying out its functions, it will act especially against corruption, organized crime, and all forms of crime that seriously affect the public interest, without prejudice to the other powers conferred upon it by the Constitution and the law."
+  },
+  "36": {
+   "titulo": "Nature",
+   "texto": "The Office of the Attorney General of the Republic is the highest body for the representation, defense, and legal counsel of the State, with a technical, professional, and independent character, distinct and separate from the Public Prosecutor's Office, and does not exercise criminal prosecution functions. It is responsible for representing the Republic in and out of court, defending public assets and the legal interests of the State, issuing legal opinions on matters determined by law, and acting, in accordance with the"
+  },
+  "37": {
+   "titulo": "Regime of the authorities of the control bodies",
+   "texto": "The law will regulate their appointment, term of office, incompatibilities, removal, and accountability, ensuring merit, suitability, independence from political or economic interests, transparency, and democratic oversight. These officials may not engage in partisan activities, receive instructions from authorities not provided for in the Constitution and the law, or hold positions incompatible with their independence."
+  },
+  "38": {
+   "titulo": "Guiding principles of foreign policy.",
+   "texto": "The Republic directs its foreign policy towards the defense of freedom, democracy, security and national prosperity."
+  },
+  "39": {
+   "titulo": "Hispanic Community",
+   "texto": "The Republic recognizes its membership in the Hispanic historical and cultural community and will promote its integration on the basis of shared values and sovereign cooperation."
+  },
+  "40": {
+   "titulo": "Hemispheric strategic alliances.",
+   "texto": "The United States of Venezuela will orient its foreign policy towards building preferential strategic alliances with the States of the Western Hemisphere that share values of freedom, market economy, collective security and respect for the rule of law, with special emphasis on economic, institutional, security and defense cooperation, based on sovereignty, reciprocity and common interest."
+  },
+  "41": {
+   "titulo": "Constitutional Supremacy.",
+   "texto": "The Constitution is the supreme law of the legal system; all organs of public power are subject to its authority and to the law, and any act contrary to it is null and void."
+  },
+  "42": {
+   "titulo": "Procedure for constitutional amendment.",
+   "texto": "Reform of this Statute will require approval by a four-fifths majority of the members of each Chamber of Congress, adopted in separate sessions of each Chamber, followed by its ratification in a joint session of both Chambers."
+  },
+  "43": {
+   "titulo": "Material limits to constitutional amendment.",
+   "texto": "The fundamental rights enshrined in this Statute, essential economic freedom, the republican and federal form of government, the separation of powers, and constitutional supremacy may not be subject to reform."
+  }
+ },
+ "titulos": [
+  "TITLE I FUNDAMENTAL PRINCIPLES",
+  "TITLE II RIGHTS, FREEDOMS AND DUTIES",
+  "TITLE III THE ECONOMIC ORDER",
+  "TITLE IV THE ORGANIZATION OF PUBLIC POWER",
+  "TITLE V THE STATE CONTROL BODIES",
+  "TITLE VI FOREIGN POLICY AND ALLIANCES",
+  "TITLE VII SUPREMACY AND REFORM"
+ ],
+ "huecos": [
+  9
+ ]
+}
