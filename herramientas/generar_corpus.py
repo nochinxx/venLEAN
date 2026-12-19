@@ -44,9 +44,13 @@ RAIZ = Path(__file__).resolve().parent.parent
 # La edición del TSJ no pierde texto. Es la base correcta.
 BASE = RAIZ / "fuentes/go-5908-2009/tsj-texto.md"
 CONTRA = RAIZ / "fuentes/go-5908-2009/cebm-texto.md"
-# Artículos cuyo ENCABEZADO no se extrae del texto base (el cuerpo sí está en el
-# documento, pero el patrón no lo encuentra). Se toman de la otra edición y se
-# marcan como tales, en vez de publicarlos ausentes.
+# Artículos que se toman de la edición de respaldo.
+#
+# El 284 se registró durante semanas como "el patrón no encuentra el
+# encabezado". **Era falso.** La edición del TSJ imprime ese artículo como
+# «Artículo 384» — verificado visualmente en la página 154 del PDF, donde la
+# secuencia es 283 → 384 → 285. El patrón funcionaba; el documento está mal.
+# Ver `Casos/007-la-otra-edicion-tambien-falla.md`.
 RESPALDO = {284}
 SALIDA = RAIZ / "VenLEAN/Const/Corpus.lean"
 TOTAL = 350

@@ -146,7 +146,7 @@ diferencias por gravedad en vez de limitarse a "igual / distinto".
 | TIPOGRAFÍA | 1 | Solo signos (`º`/`°`) |
 | TILDES | 1 | Solo tildes |
 | **Sin resolver** | **47** | El cotejo automático no concluye |
-| Ausente | 1 | No se extrajo de una de las copias |
+| Ausente | 1 | El Art. 284, que la edición del TSJ imprime como «384» — ver [Caso 007](../../Casos/007-la-otra-edicion-tambien-falla.md) |
 
 **259 de 350 artículos coinciden exactamente entre las dos ediciones.**
 

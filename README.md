@@ -297,6 +297,7 @@ incluidas las veces que este proyecto se equivocó solo.
 | [004](Casos/004-la-no-edicion.md) | El texto vigente se **deriva** de la cadena de ediciones; la reforma rechazada de 2007 ocupa un lugar en ella | **Lean** + Lectura |
 | [005](Casos/005-la-enmienda-fue-exhaustiva.md) | La Enmienda de 2009 **agotó** los cinco límites de reelección del texto; el sexto artículo ya no tenía ninguno | **Lean** + Lectura |
 | [006](Casos/006-una-edicion-oficial-defectuosa.md) | A una edición oficial en `.gob.ve` **le falta texto**: el Art. 49 sin el derecho a intérprete, el Art. 33 sin el plazo de residencia | **Lectura** |
+| [007](Casos/007-la-otra-edicion-tambien-falla.md) | La **otra** edición oficial imprime el Art. 284 como «384». Cotejadas dos, un defecto en cada una | **Lectura** |
 
 Y una crítica encargada contra el propio proyecto:
 [`Analisis/revision-adversarial.md`](Analisis/revision-adversarial.md) — encontró
