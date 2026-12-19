@@ -18,7 +18,7 @@ abandona, la línea sigue aquí y el abandono es público.
 
 | Sujeto | Plan | Estado | Afirmaciones | Horas |
 |---|---|---|---|---|
-| Roberto Smith Perera | *Venezuela First World* v1.0 (710 pp, mayo 2026) | **en curso** — 22 afirmaciones, todas `Autodeclarado` | 22 | sin cronometrar |
+| Roberto Smith Perera | *Venezuela First World* v1.0 (710 pp, mayo 2026) | **plan analizado** (Nivel 1) · perfil **sin corroborar** | 22 | sin cronometrar |
 | *(pendiente de declarar)* | | | | |
 | *(pendiente de declarar)* | | | | |
 
@@ -49,6 +49,18 @@ anotar la diferencia aquí.
 **El esfuerzo gastado en cada sujeto se publica.** Si uno acumula 140
 afirmaciones y otro 12, esa asimetría es el mejor indicador de omisión que se
 puede obtener de forma mecánica, y el lector tiene derecho a verla.
+
+### Lo producido hasta ahora
+
+| Entregable | Estado |
+|---|---|
+| [`smith-vfw/ANALISIS-ESTATUTO.md`](smith-vfw/ANALISIS-ESTATUTO.md) | Nivel 1 completo: 14 tensiones candidatas, 9 rechazadas con su motivo, 5 publicadas. Modelo nulo sobre 27 textos de control. 17 páginas abiertas como imagen. **Cero afirmaciones sobre personas.** |
+| [`smith-vfw/PERFIL.md`](smith-vfw/PERFIL.md) | Generado. 22 afirmaciones, **todas `Autodeclarado`**, ninguna corroborada por fuente independiente |
+
+**El análisis del plan es el entregable fuerte; el perfil es el débil**, y la
+diferencia no es de esfuerzo sino de material disponible. Analizar un documento
+público se puede hacer entero; documentar una trayectoria exige archivos que
+para la banda 1923-2001 no existen.
 
 ## Estado del sujeto en curso
 
