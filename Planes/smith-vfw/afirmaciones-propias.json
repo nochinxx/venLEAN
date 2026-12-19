@@ -1,0 +1,850 @@
+[
+ {
+  "id": "smith-0001",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "En la sección de autoría de su propio plan se describe como empresario venezolano y estratega de políticas públicas con más de 35 años de experiencia en el gobierno y el sector privado.",
+  "cita_textual": "Roberto Smith Perera is Venezuelan businessman and public policy strategist with over 35 years of experience across government and the private sector.",
+  "contexto": "_Roberto Smith Perera is Venezuelan businessman and public policy strategist with over 35 years of experience across government and the private sector. He was the author of Venezuela’s_ **_8th National Development Plan, El Gran Viraje_** _. He served as Minister of Transport and Communications, managing 120,000 people and 12 of the country’s largest infrastructure and service enterprises and leading the largest and most successful privatization program in Venezuela’s history. He also served as Ambassador to the European Union, Belgium, and Luxembourg._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "La trayectoria que alguien se atribuye condiciona cómo debe leerse el plan de gobierno que firma."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 5/710, sección ABOUT THE AUTHOR",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La sección «ABOUT THE AUTHOR» del propio documento está redactada en tercera persona, pero es texto publicado por el sujeto."
+ },
+ {
+  "id": "smith-0002",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Declara haber sido el autor del Octavo Plan de Desarrollo de la Nación, El Gran Viraje.",
+  "cita_textual": "He was the author of Venezuela’s_ **_8th National Development Plan, El Gran Viraje",
+  "contexto": "_Roberto Smith Perera is Venezuelan businessman and public policy strategist with over 35 years of experience across government and the private sector. He was the author of Venezuela’s_ **_8th National Development Plan, El Gran Viraje_** _. He served as Minister of Transport and Communications, managing 120,000 people and 12 of the country’s largest infrastructure and service enterprises and leading the largest and most successful privatization program in Venezuela’s history. He also served as Ambassador to the European Union, Belgium, and Luxembourg._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "La autoría de un plan nacional anterior es el antecedente más directo para contrastar con el plan que propone ahora."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 5/710, sección ABOUT THE AUTHOR",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La sección «ABOUT THE AUTHOR» del propio documento está redactada en tercera persona, pero es texto publicado por el sujeto. Los marcadores «_» y «**» que aparecen dentro de la cita proceden de la extracción automática del PDF a texto y no figuran en el documento original: allí el pasaje va en cursiva y negrita."
+ },
+ {
+  "id": "smith-0003",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Declara haberse desempeñado como Ministro de Transporte y Comunicaciones, con 120.000 personas y 12 empresas de infraestructura y servicios a su cargo, y haber dirigido el que describe como el mayor programa de privatización de la historia de Venezuela.",
+  "cita_textual": "He served as Minister of Transport and Communications, managing 120,000 people and 12 of the country’s largest infrastructure and service enterprises and leading the largest and most successful privatization program in Venezuela’s history.",
+  "contexto": "_Roberto Smith Perera is Venezuelan businessman and public policy strategist with over 35 years of experience across government and the private sector. He was the author of Venezuela’s_ **_8th National Development Plan, El Gran Viraje_** _. He served as Minister of Transport and Communications, managing 120,000 people and 12 of the country’s largest infrastructure and service enterprises and leading the largest and most successful privatization program in Venezuela’s history. He also served as Ambassador to the European Union, Belgium, and Luxembourg._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "Haber ejercido un ministerio y dirigido un programa de privatización es registro de gestión pública contrastable con lo que el plan propone."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 5/710, sección ABOUT THE AUTHOR",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La sección «ABOUT THE AUTHOR» del propio documento está redactada en tercera persona, pero es texto publicado por el sujeto."
+ },
+ {
+  "id": "smith-0004",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Declara haberse desempeñado como Embajador ante la Unión Europea, Bélgica y Luxemburgo.",
+  "cita_textual": "He also served as Ambassador to the European Union, Belgium, and Luxembourg.",
+  "contexto": "_Roberto Smith Perera is Venezuelan businessman and public policy strategist with over 35 years of experience across government and the private sector. He was the author of Venezuela’s_ **_8th National Development Plan, El Gran Viraje_** _. He served as Minister of Transport and Communications, managing 120,000 people and 12 of the country’s largest infrastructure and service enterprises and leading the largest and most successful privatization program in Venezuela’s history. He also served as Ambassador to the European Union, Belgium, and Luxembourg._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El ejercicio de una representación diplomática es un cargo público verificable en el registro oficial."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 5/710, sección ABOUT THE AUTHOR",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La sección «ABOUT THE AUTHOR» del propio documento está redactada en tercera persona, pero es texto publicado por el sujeto."
+ },
+ {
+  "id": "smith-0005",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Declara ser fundador y antiguo director ejecutivo de DIGITEL Venezuela y DIGICEL El Salvador, y antiguo consultor de McKinsey & Company.",
+  "cita_textual": "In the private sector, he is founder and former CEO of leading cellular companies_ **_DIGITEL Venezuela_** _and_ **_DIGICEL El Salvador_** _, and a former consultant at_ **_McKinsey & Company.",
+  "contexto": "_In the private sector, he is founder and former CEO of leading cellular companies_ **_DIGITEL Venezuela_** _and_ **_DIGICEL El Salvador_** _, and a former consultant at_ **_McKinsey & Company._** _Throughout his career, he has led and invested in companies across infrastructure, telecommunications, agriculture, and hospitality. His intellectual work has focused extensively on economic reform, energy strategy, and private-sector–led development in resource-rich economies. He is the author of_ **_Venezuela Visión o Caos_** _._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El plan asigna el papel principal al capital privado, y la experiencia empresarial que su autor se atribuye es parte de su fundamento."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 5/710, sección ABOUT THE AUTHOR",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La sección «ABOUT THE AUTHOR» del propio documento está redactada en tercera persona, pero es texto publicado por el sujeto. Los marcadores «_» y «**» que aparecen dentro de la cita proceden de la extracción automática del PDF a texto y no figuran en el documento original: allí el pasaje va en cursiva y negrita."
+ },
+ {
+  "id": "smith-0006",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Declara que su trabajo intelectual se ha centrado en reforma económica, estrategia energética y desarrollo liderado por el sector privado, y que es autor de Venezuela Visión o Caos.",
+  "cita_textual": "His intellectual work has focused extensively on economic reform, energy strategy, and private-sector–led development in resource-rich economies. He is the author of_ **_Venezuela Visión o Caos",
+  "contexto": "_In the private sector, he is founder and former CEO of leading cellular companies_ **_DIGITEL Venezuela_** _and_ **_DIGICEL El Salvador_** _, and a former consultant at_ **_McKinsey & Company._** _Throughout his career, he has led and invested in companies across infrastructure, telecommunications, agriculture, and hospitality. His intellectual work has focused extensively on economic reform, energy strategy, and private-sector–led development in resource-rich economies. He is the author of_ **_Venezuela Visión o Caos_** _._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "Una obra previa del mismo autor es material comparable con el plan actual y permite contrastar continuidades."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 5/710, sección ABOUT THE AUTHOR",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La sección «ABOUT THE AUTHOR» del propio documento está redactada en tercera persona, pero es texto publicado por el sujeto. Los marcadores «_» y «**» que aparecen dentro de la cita proceden de la extracción automática del PDF a texto y no figuran en el documento original: allí el pasaje va en cursiva y negrita."
+ },
+ {
+  "id": "smith-0007",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Declara tener una licenciatura en Matemáticas de la Universidad Simón Bolívar y un doctorado en Políticas Públicas de la Universidad de Harvard.",
+  "cita_textual": "He holds a B.S. in Mathematics from Universidad Simón Bolívar and a Ph.D. in Public Policy from Harvard University.",
+  "contexto": "_He holds a B.S. in Mathematics from Universidad Simón Bolívar and a Ph.D. in Public Policy from Harvard University._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "Las credenciales académicas que alguien se atribuye al firmar un plan técnico son parte de lo que el lector pondera."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 5/710, sección ABOUT THE AUTHOR",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La sección «ABOUT THE AUTHOR» del propio documento está redactada en tercera persona, pero es texto publicado por el sujeto."
+ },
+ {
+  "id": "smith-0008",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Escribe que durante décadas ha estudiado y experimentado profesionalmente la relación entre desempeño institucional, mercados de capitales y desarrollo nacional en países ricos en recursos.",
+  "cita_textual": "For decades, I have studied and professionally experienced the relationship between institutional performance, capital markets, and national development in resource-rich countries.",
+  "contexto": "This Blueprint is written for that moment.\nFor decades, I have studied and professionally experienced the relationship between institutional performance, capital markets, and national development in resource-rich countries.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "Es la base de experiencia que el autor invoca en primera persona para sostener el diagnóstico del plan."
+  },
+  "diligencia": {
+   "segunda_fuente": "https://venezuelafirstworld.com/",
+   "no_confirmado": "Los cargos, empresas y títulos citados son declaración del propio sujeto. La segunda copia (su sitio web, versión en español) también es suya, así que no es corroboración independiente: no se han cotejado contra Gaceta Oficial ni contra registros de las universidades mencionadas."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 3/710, sección WHY THIS BLUEPRINT",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0009",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "Afirma que el plan no es un documento político y que no defiende a ningún partido, facción ni actor externo.",
+  "cita_textual": "This Blueprint is not a political document. It does not advocate for any party, faction, or external actor.",
+  "contexto": "This Blueprint is not a political document. It does not advocate for any party, faction, or external actor. It is a technical, financial, and operational program designed to convert Venezuela’s exceptional resource base into sustained national prosperity — under republican democracy governance, constitutional rule of law, and a fully market-based economy.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El propio documento declara su naturaleza, y esa declaración delimita con qué criterio pide ser leído."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 3/710, sección WHY THIS BLUEPRINT",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0010",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan anuncia un programa soberano de reconstrucción e inversión de 6 billones de dólares a diez años, basado principalmente en inversión privada.",
+  "cita_textual": "Venezuela will execute a_ **_USD 6 trillion, 10-year sovereign reconstruction and investment program primarily based on private investment_** _— the most comprehensive national transformation undertaken in the 21st century.",
+  "contexto": "### **THE $6 TRILLION OPPORTUNITY**\n_Venezuela will execute a_ **_USD 6 trillion, 10-year sovereign reconstruction and investment program primarily based on private investment_** _— the most comprehensive national transformation undertaken in the 21st century._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "Es la cifra y el plazo que encabezan todo el plan y de los que dependen las demás cifras sectoriales."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 8/710, sección THE $6 TRILLION OPPORTUNITY",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "Los marcadores «_» y «**» que aparecen dentro de la cita proceden de la extracción automática del PDF a texto y no figuran en el documento original: allí el pasaje va en cursiva y negrita."
+ },
+ {
+  "id": "smith-0011",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan afirma que el programa se autofinancia con las reservas probadas de petróleo y gas y que está diseñado para entregar una economía global de primera clase en 2036.",
+  "cita_textual": "It is_ **_self-financed by the largest proven oil and gas reserves in the world_** _, structured for global private capital under constitutional investor protections, and designed to deliver a_ **_first-class global economy by 2036",
+  "contexto": "_It is_ **_self-financed by the largest proven oil and gas reserves in the world_** _, structured for global private capital under constitutional investor protections, and designed to deliver a_ **_first-class global economy by 2036_** _._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El autofinanciamiento y la fecha de 2036 son los dos supuestos que sostienen la viabilidad declarada del programa."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 8/710, sección THE $6 TRILLION OPPORTUNITY",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "Los marcadores «_» y «**» que aparecen dentro de la cita proceden de la extracción automática del PDF a texto y no figuran en el documento original: allí el pasaje va en cursiva y negrita."
+ },
+ {
+  "id": "smith-0012",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan fija una producción de 10 millones de barriles diarios con ingresos petroleros superiores a 300.000 millones de dólares anuales como fuente de financiamiento del programa.",
+  "cita_textual": "At a production level of 10 million barrels per day, oil revenues alone exceed USD 300 billion annually under moderate price assumptions. This single income stream is sufficient to fund the reconstruction program in full, while simultaneously seeding a national sovereign wealth fund.",
+  "contexto": "The program is internally financed.\nVenezuela’s proven oil and gas reserves — approximately 300 billion barrels and 200 TCF of natural gas, the largest in the world — provide a strong  financial foundation for the entire reconstruction. At a production level of 10 million barrels per day, oil revenues alone exceed USD 300 billion annually under moderate price assumptions. This single income stream is sufficient to fund the reconstruction program in full, while simultaneously seeding a national sovereign wealth fund.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "La meta de producción petrolera es la variable de la que depende el financiamiento declarado de todo el programa."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 9/710, THE SELF-FINANCING FOUNDATION",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0013",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan cifra la intensidad de inversión del programa en más de 160.000 dólares por venezolano a lo largo de diez años.",
+  "cita_textual": "Measured on a per capita basis, the investment intensity of the program exceeds USD 160,000 per Venezuelan over ten years, a level that surpasses the historical transformation benchmarks of economies such as South Korea, Singapore, or the United Arab Emirates.",
+  "contexto": "exceeding USD 300 billion annually at full production — places Venezuela among the largest income-generating energy systems in the world.\nMeasured on a per capita basis, the investment intensity of the program exceeds USD 160,000 per Venezuelan over ten years, a level that surpasses the historical transformation benchmarks of economies such as South Korea, Singapore, or the United Arab Emirates. This reflects not only the depth of Venezuela’s current infrastructure capital deficit, but the exceptional capacity of its endowment to sustain accelerated development.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "La cifra por habitante es la forma en que el propio plan pide que se compare su escala con la de otras transformaciones nacionales."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 10/710, THE SCALE OF THE OPPORTUNITY",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0014",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan define el éxito de la Visión 2036 como el logro simultáneo de diez resultados medibles en diez ámbitos.",
+  "cita_textual": "By 2036, Venezuela operates as a first-class global economy — defined not by a single metric but by the simultaneous achievement of 10 measurable outcomes across energy, infrastructure, cities, human capital, governance, finance, technology, environment, geopolitics, and democratic legitimacy.",
+  "contexto": "**THE VISION**\n_By 2036, Venezuela operates as a first-class global economy — defined not by a single metric but by the simultaneous achievement of 10 measurable outcomes across energy, infrastructure, cities, human capital, governance, finance, technology, environment, geopolitics, and democratic legitimacy. Every investment in every sector chapter of this Blueprint is evaluated against its contribution to these 10 outcomes. Vision 2036 is not aspiration — it is the specification against which this program is designed._",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "Es el criterio de exito que el propio plan se fija y contra el cual dice evaluar cada inversion sectorial."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 57/710, cap. 7 Vision 2036",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0015",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan atribuye al Consejo de Reconstrucción Nacional la función de concentrar la autoridad ejecutiva durante un periodo constitucionalmente limitado, antes de que opere un gobierno democrático pleno.",
+  "cita_textual": "The Consejo de Reconstrucción Nacional (NRC) exists to resolve this sequence problem. It provides, for a defined and constitutionally limited period, the concentrated executive authority necessary to reset institutions, restore security, restart the economy, and create the conditions under which genuine democratic governance can function.",
+  "contexto": "A fully functioning democratic government — with elected legislature, independent judiciary, accountable executive, and competitive politics — is the objective of Venezuela's reconstruction, not its starting point. The prior regime left Venezuela without credible institutions in any branch of government: courts that reliably applied law, prosecutors who independently pursued corruption, legislators who represented their constituents, or civil servants who performed their functions without political direction. Rebuilding all of these simultaneously while also executing a $6 trillion investment program would be impossible through normal governance processes.\nThe Consejo de Reconstrucción Nacional (NRC) exists to resolve this sequence problem. It provides, for a defined and constitutionally limited period, the concentrated executive authority necessary to reset institutions, restore security, restart the economy, and create the conditions under which genuine democratic governance can function. The NRC's",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El plan propone que la autoridad ejecutiva se concentre en un órgano no electo antes de las elecciones, lo que afecta el ejercicio de derechos políticos."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 521/710, cap. 30.1",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0016",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan describe el mandato del Consejo de Reconstrucción Nacional como limitado a la reconstrucción y la transición y con una duración de 36 meses.",
+  "cita_textual": "mandate is explicitly narrow — reconstruction and transition — and explicitly temporary — 36 months. It is granted extraordinary authority precisely because that authority is time-limited and bounded by constitutional rights protections that it cannot override.",
+  "contexto": "The Consejo de Reconstrucción Nacional (NRC) exists to resolve this sequence problem. It provides, for a defined and constitutionally limited period, the concentrated executive authority necessary to reset institutions, restore security, restart the economy, and create the conditions under which genuine democratic governance can function. The NRC's\n© 2026 Roberto Smith Perera · All Rights Reserved  - Version 1.0\n521/710\n###### **The Sovereign Reconstruction Blueprint**\nmandate is explicitly narrow — reconstruction and transition — and explicitly temporary — 36 months. It is granted extraordinary authority precisely because that authority is time-limited and bounded by constitutional rights protections that it cannot override.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "La duración y el alcance del órgano de transición determinan cuánto tiempo se ejerce el poder sin elección."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 521/710, cap. 30.1",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "La cita empieza a mitad de frase porque el salto de página del PDF original parte la oración: el sujeto gramatical, «The NRC's», queda al final de la página 520 y el contexto recogido abarca ambas páginas."
+ },
+ {
+  "id": "smith-0017",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan establece que al término de 36 meses el Consejo de Reconstrucción Nacional debe convocar elecciones generales y someter el Estatuto a referendo de ratificación.",
+  "cita_textual": "The 36-month transition period is the most important constraint in the entire NRC architecture. It is not a target or an aspiration — it is a constitutional obligation under CSRR Transitional Provision TWELFTH. At the end of 36 months, when security conditions permit, the NRC must call general elections for the legislature and the presidency, and submit the CSRR to a ratification referendum.",
+  "contexto": "#### **30.5 The Timeline: 36 Months to Democratic Normalization**\nThe 36-month transition period is the most important constraint in the entire NRC architecture. It is not a target or an aspiration — it is a constitutional obligation under CSRR Transitional Provision TWELFTH. At the end of 36 months, when security conditions permit, the NRC must call general elections for the legislature and the presidency, and submit the CSRR to a ratification referendum.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El plazo para convocar elecciones y el referendo de ratificación son el límite temporal del gobierno de transición que el plan propone."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 527/710, cap. 30.5",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0018",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan establece que el dólar estadounidense pasa a ser la única moneda de curso legal desde el primer día de vigencia del Estatuto y que el bolívar se retira.",
+  "cita_textual": "The CSRR enacts the constitutional dollar standard on Day 1 — the US dollar becomes the sole legal tender, the bolivar is retired, and the BCV's mandate shifts from monetary issuance to financial system oversight, reserve management, and banking supervision.",
+  "contexto": "The BCV's primary task in Year 1 is to complete and formalize what the Venezuelan economy has already done informally: full dollarization. The bolivar hyperinflation that destroyed savings, distorted price signals, and drove the economy to dollar cash as the only store of value is ended not through monetary gradualism but through structural replacement. The CSRR enacts the constitutional dollar standard on Day 1 — the US dollar becomes the sole legal tender, the bolivar is retired, and the BCV's mandate shifts from monetary issuance to financial system oversight, reserve management, and banking supervision. The goal in Year 1 is not to stabilize the bolivar — it is to replace it with a currency that is already trusted, already in use, and already providing the monetary anchor that reconstruction requires.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "La sustitución de la moneda de curso legal afecta a los ahorros, los contratos y los salarios de toda la población."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 492/710, cap. 29",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0019",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan propone un sistema tributario de tres tasas del 10 %: renta personal, impuesto al valor agregado sobre el consumo interno y banda arancelaria externa general.",
+  "cita_textual": "The public anchor of the VFW tax system will be the 10–10–10 Fiscal Compact:\n**10% flat personal income tax.**\n**10% value-added tax on domestic consumption.**\n###### **10% maximum general external tariff band.**",
+  "contexto": "#### **28.2. The 10–10–10 Fiscal Compact**\nThe public anchor of the VFW tax system will be the 10–10–10 Fiscal Compact:\n**10% flat personal income tax.**\n**10% value-added tax on domestic consumption.**\n###### **10% maximum general external tariff band.**",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "Las tasas de los impuestos principales determinan la carga fiscal de cada contribuyente y los ingresos del Estado propuesto."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 497/710, cap. 28.2",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "Los marcadores «**» y «######» proceden de la extracción automática del PDF a texto y no figuran en el documento original: allí las tres tasas aparecen como tres líneas destacadas."
+ },
+ {
+  "id": "smith-0020",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El plan destina el 35 % del ingreso bruto de petróleo y gas a cuentas individuales de los ciudadanos en el FPAP, en sustitución de cualquier otro gravamen estatal sobre esa producción.",
+  "cita_textual": "Under the VFW model, **35% of gross oil and gas income** will be transferred directly into FPAP accounts. This contribution will substitute for all other forms of State taxation on oil and gas production.",
+  "contexto": "The cornerstone of the VFW fiscal system is the FPAP: the Fondo Patrimonial de Ahorro Popular. The FPAP is not a government fund. It is not a sovereign wealth fund controlled by politicians. It is not a discretionary stabilization account. It is a system of individual property accounts owned by each citizen, similar in spirit to a 401(k)-type savings architecture, but rooted in the ownership of national hydrocarbon income.\nUnder the VFW model, **35% of gross oil and gas income** will be transferred directly into FPAP accounts. This contribution will substitute for all other forms of State taxation on oil and gas production. There will be no additional royalties, income taxes, windfall taxes, extraordinary levies, export taxes, discretionary bonuses, or hidden charges imposed on hydrocarbon production. The hydrocarbon fiscal regime will be radically simple: one contribution, one rule, one citizen-owned destination.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El porcentaje de la renta petrolera que se transfiere a los ciudadanos y la eliminación del resto de gravámenes definen el régimen fiscal de hidrocarburos propuesto."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 498/710, cap. 28.3",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  },
+  "notas": "Los marcadores «_» y «**» que aparecen dentro de la cita proceden de la extracción automática del PDF a texto y no figuran en el documento original: allí el pasaje va en cursiva y negrita."
+ },
+ {
+  "id": "smith-0021",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El preámbulo del estatuto constitucional propuesto lo adopta como ley fundamental de los Estados Unidos de Venezuela.",
+  "cita_textual": "The Venezuelan Nation, recognizing that life, liberty, private property and the pursuit of personal fulfillment are natural rights inherent in human dignity, prior to and superior to all forms of political power; affirming its republican, civil and democratic tradition; and determined to ensure a stable, just and free political, economic and social order for present and future generations, adopts this Constitutional Statute as the fundamental law of the United States of Venezuela.",
+  "contexto": "###### **PREAMBLE**\nThe Venezuelan Nation, recognizing that life, liberty, private property and the pursuit of personal fulfillment are natural rights inherent in human dignity, prior to and superior to all forms of political power; affirming its republican, civil and democratic tradition; and determined to ensure a stable, just and free political, economic and social order for present and future generations, adopts this Constitutional Statute as the fundamental law of the United States of Venezuela.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "El plan propone sustituir la Constitución vigente por un estatuto que cambia incluso la denominación oficial del Estado."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 611/710, apéndice, PREAMBLE",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ },
+ {
+  "id": "smith-0022",
+  "tipo": "dijo",
+  "sujeto": "Roberto Smith Perera",
+  "fecha_hecho": "2026-05-01",
+  "texto": "El artículo 2 del estatuto propuesto define el territorio por referencia a la Capitanía General de Venezuela de 1810 e incluye el territorio Esequibo.",
+  "cita_textual": "The territory of Venezuela corresponds to that occupied by the Captaincy General of Venezuela in 1810, with the modifications resulting from validly signed international treaties and includes the Essequibo territory, according to its historical titles.",
+  "contexto": "#### **Article 2. National territory and historical continuity.**\nThe territory of Venezuela corresponds to that occupied by the Captaincy General of Venezuela in 1810, with the modifications resulting from validly signed international treaties and includes the Essequibo territory, according to its historical titles.",
+  "etiqueta": "Autodeclarado",
+  "terceros_anonimizados": true,
+  "estado": "vigente",
+  "interes_publico": {
+   "sujeto_era_funcionario": false,
+   "hecho_en_ejercicio": false,
+   "relevancia_publica": "La delimitación territorial propuesta incluye un territorio en controversia internacional ante la Corte Internacional de Justicia."
+  },
+  "diligencia": {
+   "segunda_fuente": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "no_confirmado": "La copia local es una extracción a texto del PDF original; la segunda copia es el mismo PDF en archive.org, no una fuente independiente. No se ha cotejado página por página contra el facsímil."
+  },
+  "aviso_previo": {
+   "enviado": false,
+   "fecha": null,
+   "via": null,
+   "respuesta": null
+  },
+  "fuente": {
+   "url": "https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf",
+   "tipo": "documento-propio",
+   "medio": "Venezuela First World — publicación del propio autor",
+   "recuperado": "2026-12-19",
+   "localizador": "p. 612/710, apéndice, art. 2",
+   "cache_local": "Planes/smith-vfw/fuentes/vfw-texto.md",
+   "relacion_con_el_sujeto": "del_sujeto",
+   "sha256": "823aa593edd5b7db8ad5142bdb0643aca50282a7c63bc74d0748bf2bbb591358",
+   "archivo_web": "http://web.archive.org/web/20260510052855/https://venezuelafirstworld.com/VenezuelaFirstWorld.pdf"
+  }
+ }
+]

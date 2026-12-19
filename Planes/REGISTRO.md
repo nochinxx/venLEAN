@@ -14,11 +14,11 @@ abandona, la línea sigue aquí y el abandono es público.
 
 ## Estado
 
-**Ningún perfil ejecutado. Ningún sujeto analizado.**
+**Un sujeto en curso. Ningún perfil publicado.**
 
 | Sujeto | Plan | Estado | Afirmaciones | Horas |
 |---|---|---|---|---|
-| Roberto Smith Perera | *Venezuela First World* v1.0 (710 pp, mayo 2026) | **no iniciado** | 0 | 0 |
+| Roberto Smith Perera | *Venezuela First World* v1.0 (710 pp, mayo 2026) | **en curso** — 22 afirmaciones, todas `Autodeclarado` | 22 | sin cronometrar |
 | *(pendiente de declarar)* | | | | |
 | *(pendiente de declarar)* | | | | |
 
@@ -49,6 +49,19 @@ anotar la diferencia aquí.
 **El esfuerzo gastado en cada sujeto se publica.** Si uno acumula 140
 afirmaciones y otro 12, esa asimetría es el mejor indicador de omisión que se
 puede obtener de forma mecánica, y el lector tiene derecho a verla.
+
+## Estado del sujeto en curso
+
+Las 22 afirmaciones de Roberto Smith Perera son **todas de tipo `dijo` y todas
+`Autodeclarado`**: proceden de un único documento que él mismo publica.
+
+**Cero afirmaciones corroboradas por fuente independiente. Cero de registro
+oficial.** Los cargos y titulaciones que menciona no se han contrastado contra
+*Gaceta Oficial* ni registros universitarios, y eso está escrito en cada
+registro, no sólo aquí.
+
+Es el núcleo más defendible y también el más estrecho. Ampliarlo exige fuentes
+independientes, y ahí empieza a aplicar el aviso previo al sujeto.
 
 ## Huecos de archivo conocidos
 
